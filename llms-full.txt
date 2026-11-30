@@ -303,6 +303,15 @@ Qué incluye: Web con diseño fluido: Hecha según el manual de marca de The Ski
 
 ## Guías
 
+### Marketing digital para clínicas estéticas en Colombia
+URL: https://posicion-seo.com/blog/marketing-digital-clinicas-esteticas/
+Google, Instagram y pauta no hacen el mismo trabajo en una clínica estética. Una tabla para repartir tareas, las reglas de Colombia, Meta y Google que limitan tus anuncios, y cómo medir cuántas pacientes escriben.
+- ¿Qué es el marketing digital para una clínica estética? Es el conjunto de canales con los que una paciente te encuentra y te escribe: Google (búsqueda orgánica y ficha de Maps), Instagram y otras redes, y anuncios pagados. Cada canal atiende un momento distinto, y lo que importa es contar cuántas pacientes terminan escribiéndote por WhatsApp.
+- ¿Por dónde empiezo si mi clínica estética casi no tiene presencia digital? Por lo que toda paciente revisa antes de escribirte: una ficha de Google completa y una página por cada tratamiento principal. Con eso ya tienes dónde mandar a quien llegue desde Instagram o desde un anuncio.
+- ¿Puedo hacer anuncios de tratamientos estéticos en Meta y Google? Sí, con límites. Meta pide dirigirlos a mayores de 18 años y prohíbe declaraciones de inferioridad sobre el aspecto físico. Google restringe los anuncios de procedimientos estéticos para cuentas de menores de 18. Además, la Ley 1799 de 2016 prohíbe la publicidad de procedimientos estéticos dirigida a menores.
+- ¿El marketing digital garantiza más pacientes? No. Ningún canal garantiza un número de pacientes ni una posición en Google. Puedes medir cada mes cuántas personas llegan desde cada canal y dejar el trabajo en los que traen conversaciones reales.
+- ¿Cuánto tarda en notarse? La pauta se nota en días porque deja de verse cuando dejas de pagar. El SEO y la ficha de Google se miden en meses, y Google no da plazos fijos.
+
 ### GEO para clínicas: qué es y qué exigirle a quien lo vende
 URL: https://posicion-seo.com/blog/geo-para-clinicas/
 Qué significa GEO, de dónde salió el término, lo que Google dice de venderlo como servicio aparte y seis preguntas para exigirle pruebas a quien promete que ChatGPT recomiende tu clínica.

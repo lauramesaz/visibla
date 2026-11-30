@@ -111,7 +111,7 @@
 | que chatgpt recomiende mi clínica | /blog/aparecer-en-chatgpt-clinica/ | informativa | — |
 | posicionamiento en chatgpt para clínicas | /posicionamiento-chatgpt-clinicas/ | compra | — (publicada 29-nov-2026) |
 | agencia para aparecer en chatgpt | /posicionamiento-chatgpt-clinicas/ | compra | — (publicada 29-nov-2026) |
-| marketing digital para clínicas estéticas | (tema 23 de la cola, guía por escribir) | informativa | — |
+| marketing digital para clínicas estéticas | /blog/marketing-digital-clinicas-esteticas/ | informativa | — |
 | cómo saber si chatgpt recomienda mi clínica | (tema 24 de la cola, guía por escribir) | informativa | — |
 | contenido con ia google | /blog/contenido-ia-google/ | informativa | — |
 | ymyl salud | /blog/ymyl-salud/ | informativa | — |
