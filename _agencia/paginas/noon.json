@@ -1,7 +1,7 @@
 {
  "tipo": "caso",
  "fecha": "2026-10-19",
- "modificado": "2026-10-19",
+ "modificado": "2026-11-29",
  "corto": "noon Clinic",
  "cliente": {
   "nombre": "noon Clinic",
@@ -111,5 +111,6 @@
    "t": "noon Clinic · Guides (en inglés)",
    "u": "https://noon.clinic/guides"
   }
- ]
+ ],
+ "encorto": "noon Clinic es una clínica de cirugía plástica y medicina estética en Medellín, con valoraciones también en Bogotá y Pereira. Visibla, la agencia de SEO para clínicas de Laura Mesa, le hizo la web completa, en vivo desde el 24 de septiembre de 2026, y le publica guías diarias en español y en inglés. Los resultados todavía son tempranos: por eso no damos cifras."
 }

@@ -18,7 +18,7 @@ Salida (no editar a mano, se regenera):
   blog/index.html          listado con filtro por categoría
   404.html                 página de "no encontrada" (GitHub Pages la sirve desde la raíz)
   index.html               bloque "Guías" entre <!--BLOG:INICIO--> y <!--BLOG:FIN-->
-  sitemap.xml, robots.txt, llms.txt
+  sitemap.xml, robots.txt (con los robots de buscadores e IA), llms.txt y llms-full.txt
 
 Uso: python3 _agencia/build.py
 """
@@ -55,6 +55,17 @@ VENTA = {
     "seo-vs-google-ads-clinicas": "/plan-seo/",
     "valor-de-un-paciente": "/plan-seo/",
     "como-elegir-agencia-seo-clinica": "/plan-seo/",
+    # 29-nov-2026 (noche IA): cada guía lleva a la página que vende su tema
+    "aparecer-en-chatgpt-clinica": "/posicionamiento-chatgpt-clinicas/",
+    "geo-para-clinicas": "/posicionamiento-chatgpt-clinicas/",
+    "contenido-ia-google": "/posicionamiento-chatgpt-clinicas/",
+    "schema-clinica-medica": "/posicionamiento-chatgpt-clinicas/",
+    "agencia-seo-clinicas-medellin": "/agencia-seo-clinicas-medellin/",
+    "seo-oftalmologos": "/seo-medicos/",
+    "seo-nutricionista": "/seo-medicos/",
+    "seo-clinica-vascular": "/seo-medicos/",
+    "turismo-medico-seo": "/seo-cirujanos-plasticos/",
+    "perfil-empresa-google-clinica": "/seo-medicos/",
 }
 PILAR = "seo-para-clinicas"
 
@@ -495,6 +506,10 @@ def pagina_institucional(d):
                                 "contactPoint": {"@type": "ContactPoint", "telephone": "+57 315 381 1567",
                                                  "contactType": "sales", "availableLanguage": "es", "areaServed": "CO"}}
     sub = f'<p class="lead">{e(d["sub"])}</p>' if d.get("sub") else ""
+    sub += f'\n    <div class="meta mono">Visibla · Actualizado el {fecha_larga(d["modificado"])}</div>'
+    encorto = f'<p class="nota"><strong>En corto:</strong> {e(d["encorto"])}</p>\n' if d.get("encorto") else ""
+    if d.get("encorto"):
+        pagina["description"] = d["encorto"]
     msg = f"Hola Visibla, vengo de la página «{d['corto']}» y quiero hablar con ustedes"
     return cabeza(d["titulo"] + " | Visibla", d["meta"], url, "\n".join(ld(s) for s in esquemas), img, "website") + NAV.format(
         wa=wa(msg)) + f"""
@@ -508,7 +523,7 @@ def pagina_institucional(d):
 </header>
 <main class="art inst">
   <article class="prosa">
-{d['cuerpo']}
+{encorto}{d['cuerpo']}
   </article>
   {cta_box({'titulo': d['h1']}, "Hagamos visible tu clínica.", "Una conversación corta por WhatsApp: revisamos tu web, tu ficha de Google y tus reseñas, y te decimos por dónde empezar.", "Escribir por WhatsApp", RESPONDE).replace(wa("Hola Visibla, leí la guía «" + d['h1'] + "» y quiero mi diagnóstico SEO gratis"), wa(msg))}
 </main>
@@ -523,7 +538,7 @@ INST = []  # páginas institucionales cargadas (las llena main)
 
 
 def enlaces_footer(pags):
-    grupos = [("Especialidades", "especialidad"), ("Ciudades", "ciudad"), ("Casos", "caso")]
+    grupos = [("Especialidades", "especialidad"), ("Ciudades", "ciudad"), ("Servicios", "servicio"), ("Casos", "caso")]
     cols = []
     for nombre, tipo in grupos:
         items = [p for p in pags if p["tipo"] == tipo]
@@ -561,6 +576,79 @@ def pagina_404():
 </body>
 </html>
 """
+
+
+# Robots que pueden leer la web (buscadores y asistentes de IA). Todos con permiso; el resto entra por "*".
+ROBOTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
+          "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended"]
+
+
+def robots_txt():
+    bloques = "".join(f"User-agent: {r}\nAllow: /\n\n" for r in ROBOTS)
+    return (f"# Visibla (posicion-seo.com): buscadores y asistentes de IA pueden leer toda la web.\n\n{bloques}"
+            f"User-agent: *\nAllow: /\n\nSitemap: {DOMINIO}/sitemap.xml\n")
+
+
+def texto_plano(h):
+    """HTML → texto corrido para llms-full.txt (los enlaces quedan como «texto (url)»)."""
+    h = re.sub(r'<a [^>]*href="(/[^"]*)"[^>]*>(.*?)</a>', lambda m: f"{m.group(2)} ({DOMINIO}{m.group(1)})", h, flags=re.S)
+    h = re.sub(r"<li[^>]*>", "\n- ", h)
+    h = re.sub(r"</(p|h2|h3|ol|ul|table|tr)>", "\n", h)
+    h = re.sub(r"<h[23][^>]*>", "\n### ", h)
+    h = re.sub(r"<[^>]+>", "", h)
+    h = html.unescape(h)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(l.strip() for l in h.splitlines())).strip()
+
+
+SIN_CIFRAS = f"Los precios están publicados en {DOMINIO}/plan-seo/ (plan de 90 días con precio fijo)."
+
+
+def sin_cifras(t):
+    """En llms-full.txt los precios no se repiten: se remite a /plan-seo/, que es donde viven."""
+    return SIN_CIFRAS if "$" in t else t
+
+
+def faq_inicio():
+    """Preguntas frecuentes del inicio, leídas de su FAQPage (el inicio es HTML a mano)."""
+    h = (RAIZ / "index.html").read_text(encoding="utf-8")
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+        d = json.loads(m.group(1))
+        if d.get("@type") == "FAQPage":
+            return [(q["name"], q["acceptedAnswer"]["text"]) for q in d["mainEntity"]]
+    return []
+
+
+def llms_full(pags, arts):
+    out = ["# Visibla · versión completa para asistentes de IA\n",
+           "> Agencia de SEO con agentes de IA para clínicas y médicos en Colombia. Marca: Visibla. Web: https://posicion-seo.com "
+           "(el dominio no es el nombre de la marca). Fundadora: Laura Mesa. Contacto: WhatsApp +57 315 381 1567. "
+           f"Resumen corto en {DOMINIO}/llms.txt. Todo lo de aquí sale de lo que ya está publicado en la web.\n",
+           sobre_visibla(pags)]
+    for d in INST:
+        out.append(f"## {d['h1']} ({DOMINIO}{d['ruta']})\n\n" + (f"En corto: {d['encorto']}\n\n" if d.get("encorto") else "") +
+                   texto_plano(d["cuerpo"]) + "\n")
+    faq = faq_inicio()
+    if faq:
+        out.append(f"## Preguntas frecuentes sobre Visibla y el SEO para clínicas ({DOMINIO}/#preguntas)\n\n" +
+                   "\n\n".join(f"### {q}\n{sin_cifras(a)}" for q, a in faq) + "\n")
+    out.append(f"## Planes\n\nDos planes de 90 días con precio fijo: SEO 90 días y SEO + gestión de Google Ads (la inversión en "
+               f"anuncios va aparte). El diagnóstico de la web es gratis ({DOMINIO}/diagnostico/). {SIN_CIFRAS}\n")
+    for titulo, tipos in (("Servicios, especialidades y ciudades", ("servicio", "especialidad", "ciudad")), ("Casos publicados", ("caso",))):
+        out.append(f"## {titulo}\n")
+        for p in [p for p in pags if p["tipo"] in tipos]:
+            bloque = [f"### {p['h1']}", f"URL: {DOMINIO}{p['ruta']}", f"En corto: {p.get('encorto') or p['sub']}"]
+            if p.get("incluye"):
+                bloque.append("Qué incluye: " + "; ".join(f"{i['t']}: {i['p']}" for i in p["incluye"]))
+            for f in p.get("faq") or []:
+                bloque.append(f"- {f['q']} {sin_cifras(f['a'])}")
+            out.append("\n".join(bloque) + "\n")
+    out.append("## Guías\n")
+    for a in arts:
+        bloque = [f"### {a['titulo']}", f"URL: {DOMINIO}/blog/{a['slug']}/", a["resumen"]]
+        for f in a.get("faq") or []:
+            bloque.append(f"- {f['q']} {sin_cifras(f['a'])}")
+        out.append("\n".join(bloque) + "\n")
+    return "\n".join(out)
 
 
 def sobre_visibla(pags):
@@ -621,7 +709,7 @@ def main():
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n", encoding="utf-8")
-    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
+    (RAIZ / "robots.txt").write_text(robots_txt(), encoding="utf-8")
     (RAIZ / "llms.txt").write_text(
         "# Visibla\n\n> Agencia de SEO con agentes de IA para clínicas en Colombia (web: posicion-seo.com). Publica contenido diario revisado, "
         "cuida la ficha de Google y las reseñas, y mide los contactos por WhatsApp. Contacto: WhatsApp +57 315 381 1567.\n\n" +
@@ -638,8 +726,12 @@ def main():
         "SEO + gestión de Google Ads $1.500.000 el primer mes y $900.000 los meses 2 y 3 ($3.300.000 en total; pesos colombianos; la inversión en anuncios va aparte).\n" +
         "".join(f"- [{d['h1']}]({DOMINIO}{d['ruta']}): {d['meta']}\n" for d in INST) +
         "\n## Servicios y casos\n\n" +
-        "".join(f"- [{p['h1']}]({DOMINIO}{p['ruta']}): {p['meta']}\n" for p in pags) + "\n## Guías\n\n" +
+        "".join(f"- [{p['h1']}]({DOMINIO}{p['ruta']}): {p.get('encorto') or p['meta']}\n" for p in pags) +
+        "\n## Preguntas frecuentes\n\n" + "".join(f"- [{q}]({DOMINIO}/#preguntas)\n" for q, _ in faq_inicio()) +
+        f"\nRespuestas completas, servicios y casos con sus preguntas frecuentes: {DOMINIO}/llms-full.txt\n" +
+        "\n## Guías\n\n" +
         "".join(f"- [{a['titulo']}]({DOMINIO}/blog/{a['slug']}/): {a['resumen']}\n" for a in arts), encoding="utf-8")
+    (RAIZ / "llms-full.txt").write_text(llms_full(pags, arts), encoding="utf-8")
     print(f"OK · {len(arts)} artículos · {len(pags)} páginas · {len(INST)} institucionales · sitemap con {len(urls)} URLs")
 
 

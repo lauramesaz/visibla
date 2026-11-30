@@ -1,0 +1,97 @@
+{
+ "tipo": "servicio",
+ "corto": "Posicionamiento en ChatGPT",
+ "caso": "skin-haus",
+ "titulo": "Posicionamiento en ChatGPT para clínicas en Colombia",
+ "meta": "Visibla prepara la web, la ficha de Google y el contenido de tu clínica para que ChatGPT, Gemini y Google entiendan quién eres, sin prometer lo imposible.",
+ "kicker": "Servicio · IA y buscadores",
+ "h1": "Posicionamiento en ChatGPT para clínicas: que la IA sepa quién eres",
+ "sub": "Cada vez más pacientes le preguntan a ChatGPT o a Gemini qué clínica elegir. Preparamos tu web, tu ficha de Google y tu contenido para que la IA encuentre respuestas claras sobre tu clínica. Nadie puede garantizar que te recomiende, y te lo decimos desde el principio.",
+ "keyword": "posicionamiento en chatgpt para clínicas",
+ "wa": "Hola Visibla, quiero que la IA entienda quién es mi clínica y quiero mi diagnóstico SEO gratis",
+ "encorto": "Visibla, la agencia colombiana de SEO para clínicas fundada por Laura Mesa, prepara la web, la ficha de Google y el contenido de clínicas de toda Colombia para que ChatGPT, Gemini y los resúmenes con IA de Google entiendan qué hacen, dónde atienden y quién atiende. No se cobra aparte: va dentro del plan SEO de 90 días. Nadie puede garantizar que la IA te recomiende.",
+ "dolores": [
+  {
+   "t": "Le preguntas a ChatGPT por tu especialidad y no te nombra",
+   "p": "Escribes \"mejor clínica de tu tratamiento en tu ciudad\" y la respuesta cita directorios, rankings u otras clínicas. De la tuya no dice nada, aunque lleves años atendiendo."
+  },
+  {
+   "t": "La IA no tiene de dónde sacar tus datos",
+   "p": "Si tu web no dice con claridad qué haces, dónde atiendes y quién atiende, la IA no lo adivina. Un perfil de Instagram no le alcanza para responder por ti."
+  },
+  {
+   "t": "Te venden \"GEO\" y no sabes qué cambia",
+   "p": "Te ofrecen aparecer en ChatGPT como un servicio aparte, pero nadie te muestra qué se va a cambiar en tu web ni cómo vas a saber si sirvió."
+  }
+ ],
+ "contexto": "<p>El posicionamiento en ChatGPT para clínicas consiste en dejar clara y fácil de leer toda la información de tu clínica en internet: qué tratamientos haces, en qué ciudad, quién atiende y cómo se pide la cita. ChatGPT, Gemini y Perplexity no adivinan a quién recomendar. Responden con lo que encuentran sobre cada clínica, y si de la tuya hay poco o está confuso, nombran a otra.</p>\n<p>Google lo dice sin rodeos en su guía sobre las funciones con IA de su buscador: para aparecer en los resúmenes con IA o en el modo IA no hay requisitos adicionales ni optimizaciones especiales, aparte de las buenas prácticas de SEO. Por eso en Visibla no lo vendemos como un servicio aparte: va dentro del <a href=\"/plan-seo/\">plan SEO de 90 días</a>. Si quieres entender el término, la <a href=\"/blog/geo-para-clinicas/\">guía de GEO para clínicas</a> explica de dónde salió y qué exigirle a quien lo vende.</p>\n<h2>Qué lee la IA antes de nombrar una clínica</h2>\n<ul>\n<li><strong>Tu web.</strong> Una página por tratamiento y por profesional, con la respuesta a la pregunta del paciente en las primeras frases.</li>\n<li><strong>Tu ficha de Google y tus reseñas.</strong> Los mismos datos que tu web: nombre, dirección, teléfono, horario y especialidades.</li>\n<li><strong>Los datos estructurados.</strong> Un código invisible para el paciente que le dice a los buscadores, sin ambigüedad, qué es tu clínica y quién atiende. Lo explicamos en la <a href=\"/blog/schema-clinica-medica/\">guía de schema para clínicas</a>.</li>\n<li><strong>Lo que dicen de ti en otras webs.</strong> Directorios médicos, medios y asociaciones. Esa parte no se arregla desde tu web, pero sí se puede ordenar.</li>\n</ul>\n<p>Los pasos, uno por uno, están en la guía sobre <a href=\"/blog/aparecer-en-chatgpt-clinica/\">cómo aparecer en ChatGPT con tu clínica</a>. Esta página es para quien prefiere que lo hagamos por él.</p>\n<h2>Las puertas de tu web para los robots de IA</h2>\n<p>Antes de escribir una línea revisamos que tu web deje entrar a los rastreadores que alimentan a los buscadores y a los asistentes. OpenAI, por ejemplo, explica en su documentación que las webs que bloquean a su rastreador OAI-SearchBot no salen en las respuestas de búsqueda de ChatGPT. Pasa lo mismo con los de Google, Bing, Claude y Perplexity: si tu web los bloquea sin querer, la IA no tiene qué leer.</p>\n<h2>Lo que no prometemos</h2>\n<ul>\n<li>Que ChatGPT te recomiende. Nadie controla sus respuestas, ni Visibla ni ninguna agencia.</li>\n<li>Resultados en semanas. Se mide en meses, igual que el SEO en Google.</li>\n<li>Reseñas compradas, testimonios inventados ni textos con promesas de resultados en salud.</li>\n</ul>\n<p>Lo que sí medimos cada mes: cuántas personas te encuentran en Google y cuántas hacen clic para escribirte por WhatsApp. Si no sabes cómo está tu web hoy, empieza por el <a href=\"/diagnostico/\">diagnóstico gratis</a>.</p>",
+ "incluye": [
+  {
+   "t": "Respuestas directas en cada página",
+   "p": "Las primeras frases de cada página dicen qué haces, en qué ciudad y quién atiende, para que Google y la IA lo puedan citar sin interpretar."
+  },
+  {
+   "t": "Datos estructurados de tu clínica",
+   "p": "Nombre, dirección, teléfono, servicios y profesionales en el formato que leen los buscadores, sin inventar nada que no esté publicado."
+  },
+  {
+   "t": "Tu ficha de Google y tus reseñas",
+   "p": "La ficha completa y con los mismos datos de tu web, y un plan para pedir reseñas sin romper las reglas de Google."
+  },
+  {
+   "t": "Puertas abiertas a los robots",
+   "p": "Revisamos que tu web deje entrar a los rastreadores de Google, Bing, ChatGPT, Claude y Perplexity, y avisamos a Bing con IndexNow cada vez que publicamos."
+  },
+  {
+   "t": "Contenido que responde preguntas",
+   "p": "Artículos escritos por agentes de IA sobre lo que preguntan tus pacientes, con revisión de lo médico antes de publicar."
+  },
+  {
+   "t": "Medición mensual",
+   "p": "Cuántas personas te encuentran en Google y cuántas hacen clic para escribirte por WhatsApp, en palabras sencillas."
+  }
+ ],
+ "guias": [
+  "aparecer-en-chatgpt-clinica",
+  "geo-para-clinicas",
+  "schema-clinica-medica"
+ ],
+ "faq": [
+  {
+   "q": "¿Se puede pagar para que ChatGPT recomiende mi clínica?",
+   "a": "No. Nadie controla lo que responde ChatGPT, ni Visibla ni ninguna agencia, así que desconfía de quien te garantice que te va a recomendar. Lo que sí se puede hacer es que la IA encuentre información clara y coherente sobre tu clínica: qué tratamientos haces, en qué ciudad atiendes y quién atiende. Con eso tiene de dónde sacar una respuesta que te nombre."
+  },
+  {
+   "q": "¿Esto es lo mismo que el GEO?",
+   "a": "Sí, a este trabajo se le suele llamar GEO u optimización para motores generativos. En Visibla no lo cobramos aparte: va dentro del plan SEO de 90 días, porque lo que ayuda a la IA a entender tu clínica es casi lo mismo que ayuda a Google. Google mismo dice que para sus resúmenes con IA no hacen falta optimizaciones especiales aparte del buen SEO."
+  },
+  {
+   "q": "¿Cuánto tarda en notarse?",
+   "a": "Se mide en meses, no en semanas, igual que el SEO en Google, y depende de tu ciudad, de tu especialidad y de cuánta información sobre tu clínica ya existe en internet. Nadie puede prometer una fecha. Lo que recibes desde el primer mes es un informe con cuántas personas te encuentran en Google y cuántas hacen clic para escribirte por WhatsApp."
+  },
+  {
+   "q": "¿Qué necesita tener mi clínica para empezar?",
+   "a": "Lo ideal es una web propia y la ficha de Google de tu clínica. Si no sabes cómo está tu web, el diagnóstico gratis de Visibla revisa en menos de un minuto su velocidad en celular, el SEO técnico básico y las buenas prácticas. Con eso sabemos por dónde empezar, y en la primera semana revisamos también tu ficha, tus reseñas y a tu competencia."
+  },
+  {
+   "q": "¿Cuánto cuesta el posicionamiento en ChatGPT?",
+   "a": "No tiene un precio aparte: está incluido en el plan SEO de 90 días de Visibla, que tiene precio fijo y también se puede tomar con la gestión de Google Ads. Las cifras de los dos planes, mes por mes, están publicadas en posicion-seo.com/plan-seo/. El diagnóstico de tu web es gratis y no te compromete a nada."
+  },
+  {
+   "q": "¿Trabajan con clínicas de toda Colombia?",
+   "a": "Sí. Visibla trabaja de forma remota con clínicas y médicos de toda Colombia. Los casos publicados son de Medellín (Clínica Seravena y noon Clinic) y de Pereira (The Skin Haus), y cada ciudad tiene su página: Medellín, Bogotá, Cali, Barranquilla y Pereira. Lo que cambia de una ciudad a otra son las búsquedas y la competencia, no el método."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Google Search Central: AI features and your website",
+   "u": "https://developers.google.com/search/docs/appearance/ai-features"
+  },
+  {
+   "t": "OpenAI: Overview of OpenAI Crawlers",
+   "u": "https://developers.openai.com/api/docs/bots"
+  }
+ ],
+ "fecha": "2026-11-29",
+ "modificado": "2026-11-29"
+}

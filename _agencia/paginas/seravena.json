@@ -1,7 +1,7 @@
 {
  "tipo": "caso",
  "fecha": "2026-10-02",
- "modificado": "2026-11-13",
+ "modificado": "2026-11-29",
  "corto": "Clínica Seravena",
  "cliente": {
   "nombre": "Clínica Seravena",
@@ -103,5 +103,6 @@
    "t": "Clínica Seravena · Blog",
    "u": "https://www.clinicaseravena.com/blog/"
   }
- ]
+ ],
+ "encorto": "Clínica Seravena es una clínica de lipedema, venas y obesidad en Medellín. Desde el 14 de julio de 2026, Visibla, la agencia de SEO para clínicas de Laura Mesa, le publica un artículo al día escrito por agentes de IA y con foco en Medellín; a 27 de octubre de 2026 llevaba 93. Los contactos por WhatsApp se miden, pero no se le atribuyen solo al SEO."
 }

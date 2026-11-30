@@ -3,7 +3,7 @@
 Fuente: _agencia/paginas/<slug>.json → salida /<slug>/index.html (o /casos/<slug>/ si "tipo" = "caso").
 
 Campos del JSON:
-  tipo        "especialidad" | "ciudad" | "caso"
+  tipo        "especialidad" | "ciudad" | "servicio" | "caso"
   titulo      <title> (≤ 60 car.)          meta     descripción (140–158 car.)
   kicker      texto pequeño sobre el H1      h1       titular: EMPIEZA con la palabra clave ("Agencia SEO para clínicas en X: …"), ≤ 75 car.
   sub         1–2 frases bajo el H1          keyword  palabra clave principal
@@ -14,6 +14,8 @@ Campos del JSON:
   guias       [slugs del blog] relacionadas (solo las que existan)
   faq         [{"q","a"}]     fuentes [{"t","u"}]
   fecha, modificado
+  encorto     (opcional) 2–4 frases que responden la pregunta principal de la página con marca + ciudad + servicio + quién
+              lo hace. Sale arriba del contenido como «En corto» (para Google y para las IA que citan respuestas directas).
 Solo casos (opcionales):
   corto       nombre corto (pie de página y tarjetas)
   cliente     {"nombre","url"} la clínica del caso (va en el schema Article como "about")
@@ -68,6 +70,10 @@ def render(pg, arts, h, pags=()):
             {"@type": "ListItem", "position": 1, "name": "Inicio", "item": h.DOMINIO + "/"},
             {"@type": "ListItem", "position": 2, "name": pg["h1"], "item": url}]},
     ]
+    esquemas.append({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#pagina", "url": url,
+                     "name": pg["h1"], "description": pg.get("encorto") or pg["meta"], "inLanguage": "es-CO",
+                     "datePublished": pg["fecha"], "dateModified": pg["modificado"],
+                     "isPartOf": {"@type": "WebSite", "@id": h.DOMINIO + "/#web"}, "publisher": {"@id": h.ORG_ID}})
     if pg["tipo"] == "caso":
         art = {"@context": "https://schema.org", "@type": "Article", "headline": pg["h1"], "description": pg["meta"],
                "datePublished": pg["fecha"], "dateModified": pg["modificado"], "inLanguage": "es-CO",
@@ -134,6 +140,10 @@ def render(pg, arts, h, pags=()):
     <a class="btn" href="/plan-seo/">Ver el plan y los precios <span class="ar">→</span></a>
   </div></section>"""
 
+    # «En corto»: la respuesta directa, lo primero que se lee después del encabezado
+    encorto = (f'<div class="art" style="padding-bottom:0"><div class="prosa"><p class="nota"><strong>En corto:</strong> '
+               f'{e(pg["encorto"])}</p></div></div>\n') if pg.get("encorto") else ""
+
     def resp(t):
         """Respuesta de una pregunta: la dirección del plan escrita en texto se vuelve enlace."""
         return e(t).replace("posicion-seo.com/plan-seo/", '<a href="/plan-seo/">posicion-seo.com/plan-seo/</a>')
@@ -158,9 +168,10 @@ def render(pg, arts, h, pags=()):
       <a class="btn" href="{link_wa}" target="_blank" rel="noopener">Hablar por WhatsApp <span class="ar">→</span></a>
       <a class="btn ghost" href="/diagnostico/">Diagnóstico gratis de mi web</a>
     </div>
+    <div class="meta mono">Visibla · Actualizado el {h.fecha_larga(pg['modificado'])}</div>
   </div>
 </header>
-{sec_dolores}
+{encorto}{sec_dolores}
 <main class="art"><article class="prosa">
 {pg.get('contexto', '')}
 </article></main>
