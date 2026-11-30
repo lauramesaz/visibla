@@ -1,0 +1,842 @@
+[
+ {
+  "id": "Q001",
+  "ciudad": "Bogotá",
+  "especialidad": "cirugia-plastica",
+  "tipo": "mejor",
+  "pregunta": "mejor cirujano plástico en Bogotá"
+ },
+ {
+  "id": "Q002",
+  "ciudad": "Bogotá",
+  "especialidad": "cirugia-plastica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse una mamoplastia de aumento en Bogotá"
+ },
+ {
+  "id": "Q003",
+  "ciudad": "Bogotá",
+  "especialidad": "cirugia-plastica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una liposucción en Bogotá"
+ },
+ {
+  "id": "Q004",
+  "ciudad": "Bogotá",
+  "especialidad": "medicina-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor clínica de medicina estética en Bogotá"
+ },
+ {
+  "id": "Q005",
+  "ciudad": "Bogotá",
+  "especialidad": "medicina-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde aplicarse bótox en Bogotá"
+ },
+ {
+  "id": "Q006",
+  "ciudad": "Bogotá",
+  "especialidad": "medicina-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el ácido hialurónico en labios en Bogotá"
+ },
+ {
+  "id": "Q007",
+  "ciudad": "Bogotá",
+  "especialidad": "odontologia-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor odontólogo estético en Bogotá"
+ },
+ {
+  "id": "Q008",
+  "ciudad": "Bogotá",
+  "especialidad": "odontologia-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse un diseño de sonrisa en Bogotá"
+ },
+ {
+  "id": "Q009",
+  "ciudad": "Bogotá",
+  "especialidad": "odontologia-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuestan las carillas dentales en Bogotá"
+ },
+ {
+  "id": "Q010",
+  "ciudad": "Bogotá",
+  "especialidad": "dermatologia",
+  "tipo": "mejor",
+  "pregunta": "mejor dermatólogo en Bogotá"
+ },
+ {
+  "id": "Q011",
+  "ciudad": "Bogotá",
+  "especialidad": "dermatologia",
+  "tipo": "donde",
+  "pregunta": "dónde tratar el acné con un dermatólogo en Bogotá"
+ },
+ {
+  "id": "Q012",
+  "ciudad": "Bogotá",
+  "especialidad": "dermatologia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con dermatólogo particular en Bogotá"
+ },
+ {
+  "id": "Q013",
+  "ciudad": "Bogotá",
+  "especialidad": "varices",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en várices en Bogotá"
+ },
+ {
+  "id": "Q014",
+  "ciudad": "Bogotá",
+  "especialidad": "varices",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse escleroterapia en Bogotá"
+ },
+ {
+  "id": "Q015",
+  "ciudad": "Bogotá",
+  "especialidad": "varices",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una cirugía de várices en Bogotá"
+ },
+ {
+  "id": "Q016",
+  "ciudad": "Bogotá",
+  "especialidad": "lipedema",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en lipedema en Bogotá"
+ },
+ {
+  "id": "Q017",
+  "ciudad": "Bogotá",
+  "especialidad": "lipedema",
+  "tipo": "donde",
+  "pregunta": "dónde tratan el lipedema en Bogotá"
+ },
+ {
+  "id": "Q018",
+  "ciudad": "Bogotá",
+  "especialidad": "lipedema",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el tratamiento del lipedema en Bogotá"
+ },
+ {
+  "id": "Q019",
+  "ciudad": "Bogotá",
+  "especialidad": "fisioterapia",
+  "tipo": "mejor",
+  "pregunta": "mejor centro de fisioterapia en Bogotá"
+ },
+ {
+  "id": "Q020",
+  "ciudad": "Bogotá",
+  "especialidad": "fisioterapia",
+  "tipo": "donde",
+  "pregunta": "dónde hacer rehabilitación de rodilla en Bogotá"
+ },
+ {
+  "id": "Q021",
+  "ciudad": "Bogotá",
+  "especialidad": "fisioterapia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una sesión de fisioterapia particular en Bogotá"
+ },
+ {
+  "id": "Q022",
+  "ciudad": "Bogotá",
+  "especialidad": "nutricion",
+  "tipo": "mejor",
+  "pregunta": "mejor nutricionista en Bogotá"
+ },
+ {
+  "id": "Q023",
+  "ciudad": "Bogotá",
+  "especialidad": "nutricion",
+  "tipo": "donde",
+  "pregunta": "dónde encontrar un nutricionista para bajar de peso en Bogotá"
+ },
+ {
+  "id": "Q024",
+  "ciudad": "Bogotá",
+  "especialidad": "nutricion",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con nutricionista en Bogotá"
+ },
+ {
+  "id": "Q025",
+  "ciudad": "Medellín",
+  "especialidad": "cirugia-plastica",
+  "tipo": "mejor",
+  "pregunta": "mejor cirujano plástico en Medellín"
+ },
+ {
+  "id": "Q026",
+  "ciudad": "Medellín",
+  "especialidad": "cirugia-plastica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse una mamoplastia de aumento en Medellín"
+ },
+ {
+  "id": "Q027",
+  "ciudad": "Medellín",
+  "especialidad": "cirugia-plastica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una liposucción en Medellín"
+ },
+ {
+  "id": "Q028",
+  "ciudad": "Medellín",
+  "especialidad": "medicina-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor clínica de medicina estética en Medellín"
+ },
+ {
+  "id": "Q029",
+  "ciudad": "Medellín",
+  "especialidad": "medicina-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde aplicarse bótox en Medellín"
+ },
+ {
+  "id": "Q030",
+  "ciudad": "Medellín",
+  "especialidad": "medicina-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el ácido hialurónico en labios en Medellín"
+ },
+ {
+  "id": "Q031",
+  "ciudad": "Medellín",
+  "especialidad": "odontologia-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor odontólogo estético en Medellín"
+ },
+ {
+  "id": "Q032",
+  "ciudad": "Medellín",
+  "especialidad": "odontologia-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse un diseño de sonrisa en Medellín"
+ },
+ {
+  "id": "Q033",
+  "ciudad": "Medellín",
+  "especialidad": "odontologia-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuestan las carillas dentales en Medellín"
+ },
+ {
+  "id": "Q034",
+  "ciudad": "Medellín",
+  "especialidad": "dermatologia",
+  "tipo": "mejor",
+  "pregunta": "mejor dermatólogo en Medellín"
+ },
+ {
+  "id": "Q035",
+  "ciudad": "Medellín",
+  "especialidad": "dermatologia",
+  "tipo": "donde",
+  "pregunta": "dónde tratar el acné con un dermatólogo en Medellín"
+ },
+ {
+  "id": "Q036",
+  "ciudad": "Medellín",
+  "especialidad": "dermatologia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con dermatólogo particular en Medellín"
+ },
+ {
+  "id": "Q037",
+  "ciudad": "Medellín",
+  "especialidad": "varices",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en várices en Medellín"
+ },
+ {
+  "id": "Q038",
+  "ciudad": "Medellín",
+  "especialidad": "varices",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse escleroterapia en Medellín"
+ },
+ {
+  "id": "Q039",
+  "ciudad": "Medellín",
+  "especialidad": "varices",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una cirugía de várices en Medellín"
+ },
+ {
+  "id": "Q040",
+  "ciudad": "Medellín",
+  "especialidad": "lipedema",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en lipedema en Medellín"
+ },
+ {
+  "id": "Q041",
+  "ciudad": "Medellín",
+  "especialidad": "lipedema",
+  "tipo": "donde",
+  "pregunta": "dónde tratan el lipedema en Medellín"
+ },
+ {
+  "id": "Q042",
+  "ciudad": "Medellín",
+  "especialidad": "lipedema",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el tratamiento del lipedema en Medellín"
+ },
+ {
+  "id": "Q043",
+  "ciudad": "Medellín",
+  "especialidad": "fisioterapia",
+  "tipo": "mejor",
+  "pregunta": "mejor centro de fisioterapia en Medellín"
+ },
+ {
+  "id": "Q044",
+  "ciudad": "Medellín",
+  "especialidad": "fisioterapia",
+  "tipo": "donde",
+  "pregunta": "dónde hacer rehabilitación de rodilla en Medellín"
+ },
+ {
+  "id": "Q045",
+  "ciudad": "Medellín",
+  "especialidad": "fisioterapia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una sesión de fisioterapia particular en Medellín"
+ },
+ {
+  "id": "Q046",
+  "ciudad": "Medellín",
+  "especialidad": "nutricion",
+  "tipo": "mejor",
+  "pregunta": "mejor nutricionista en Medellín"
+ },
+ {
+  "id": "Q047",
+  "ciudad": "Medellín",
+  "especialidad": "nutricion",
+  "tipo": "donde",
+  "pregunta": "dónde encontrar un nutricionista para bajar de peso en Medellín"
+ },
+ {
+  "id": "Q048",
+  "ciudad": "Medellín",
+  "especialidad": "nutricion",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con nutricionista en Medellín"
+ },
+ {
+  "id": "Q049",
+  "ciudad": "Cali",
+  "especialidad": "cirugia-plastica",
+  "tipo": "mejor",
+  "pregunta": "mejor cirujano plástico en Cali"
+ },
+ {
+  "id": "Q050",
+  "ciudad": "Cali",
+  "especialidad": "cirugia-plastica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse una mamoplastia de aumento en Cali"
+ },
+ {
+  "id": "Q051",
+  "ciudad": "Cali",
+  "especialidad": "cirugia-plastica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una liposucción en Cali"
+ },
+ {
+  "id": "Q052",
+  "ciudad": "Cali",
+  "especialidad": "medicina-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor clínica de medicina estética en Cali"
+ },
+ {
+  "id": "Q053",
+  "ciudad": "Cali",
+  "especialidad": "medicina-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde aplicarse bótox en Cali"
+ },
+ {
+  "id": "Q054",
+  "ciudad": "Cali",
+  "especialidad": "medicina-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el ácido hialurónico en labios en Cali"
+ },
+ {
+  "id": "Q055",
+  "ciudad": "Cali",
+  "especialidad": "odontologia-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor odontólogo estético en Cali"
+ },
+ {
+  "id": "Q056",
+  "ciudad": "Cali",
+  "especialidad": "odontologia-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse un diseño de sonrisa en Cali"
+ },
+ {
+  "id": "Q057",
+  "ciudad": "Cali",
+  "especialidad": "odontologia-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuestan las carillas dentales en Cali"
+ },
+ {
+  "id": "Q058",
+  "ciudad": "Cali",
+  "especialidad": "dermatologia",
+  "tipo": "mejor",
+  "pregunta": "mejor dermatólogo en Cali"
+ },
+ {
+  "id": "Q059",
+  "ciudad": "Cali",
+  "especialidad": "dermatologia",
+  "tipo": "donde",
+  "pregunta": "dónde tratar el acné con un dermatólogo en Cali"
+ },
+ {
+  "id": "Q060",
+  "ciudad": "Cali",
+  "especialidad": "dermatologia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con dermatólogo particular en Cali"
+ },
+ {
+  "id": "Q061",
+  "ciudad": "Cali",
+  "especialidad": "varices",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en várices en Cali"
+ },
+ {
+  "id": "Q062",
+  "ciudad": "Cali",
+  "especialidad": "varices",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse escleroterapia en Cali"
+ },
+ {
+  "id": "Q063",
+  "ciudad": "Cali",
+  "especialidad": "varices",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una cirugía de várices en Cali"
+ },
+ {
+  "id": "Q064",
+  "ciudad": "Cali",
+  "especialidad": "lipedema",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en lipedema en Cali"
+ },
+ {
+  "id": "Q065",
+  "ciudad": "Cali",
+  "especialidad": "lipedema",
+  "tipo": "donde",
+  "pregunta": "dónde tratan el lipedema en Cali"
+ },
+ {
+  "id": "Q066",
+  "ciudad": "Cali",
+  "especialidad": "lipedema",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el tratamiento del lipedema en Cali"
+ },
+ {
+  "id": "Q067",
+  "ciudad": "Cali",
+  "especialidad": "fisioterapia",
+  "tipo": "mejor",
+  "pregunta": "mejor centro de fisioterapia en Cali"
+ },
+ {
+  "id": "Q068",
+  "ciudad": "Cali",
+  "especialidad": "fisioterapia",
+  "tipo": "donde",
+  "pregunta": "dónde hacer rehabilitación de rodilla en Cali"
+ },
+ {
+  "id": "Q069",
+  "ciudad": "Cali",
+  "especialidad": "fisioterapia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una sesión de fisioterapia particular en Cali"
+ },
+ {
+  "id": "Q070",
+  "ciudad": "Cali",
+  "especialidad": "nutricion",
+  "tipo": "mejor",
+  "pregunta": "mejor nutricionista en Cali"
+ },
+ {
+  "id": "Q071",
+  "ciudad": "Cali",
+  "especialidad": "nutricion",
+  "tipo": "donde",
+  "pregunta": "dónde encontrar un nutricionista para bajar de peso en Cali"
+ },
+ {
+  "id": "Q072",
+  "ciudad": "Cali",
+  "especialidad": "nutricion",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con nutricionista en Cali"
+ },
+ {
+  "id": "Q073",
+  "ciudad": "Barranquilla",
+  "especialidad": "cirugia-plastica",
+  "tipo": "mejor",
+  "pregunta": "mejor cirujano plástico en Barranquilla"
+ },
+ {
+  "id": "Q074",
+  "ciudad": "Barranquilla",
+  "especialidad": "cirugia-plastica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse una mamoplastia de aumento en Barranquilla"
+ },
+ {
+  "id": "Q075",
+  "ciudad": "Barranquilla",
+  "especialidad": "cirugia-plastica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una liposucción en Barranquilla"
+ },
+ {
+  "id": "Q076",
+  "ciudad": "Barranquilla",
+  "especialidad": "medicina-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor clínica de medicina estética en Barranquilla"
+ },
+ {
+  "id": "Q077",
+  "ciudad": "Barranquilla",
+  "especialidad": "medicina-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde aplicarse bótox en Barranquilla"
+ },
+ {
+  "id": "Q078",
+  "ciudad": "Barranquilla",
+  "especialidad": "medicina-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el ácido hialurónico en labios en Barranquilla"
+ },
+ {
+  "id": "Q079",
+  "ciudad": "Barranquilla",
+  "especialidad": "odontologia-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor odontólogo estético en Barranquilla"
+ },
+ {
+  "id": "Q080",
+  "ciudad": "Barranquilla",
+  "especialidad": "odontologia-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse un diseño de sonrisa en Barranquilla"
+ },
+ {
+  "id": "Q081",
+  "ciudad": "Barranquilla",
+  "especialidad": "odontologia-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuestan las carillas dentales en Barranquilla"
+ },
+ {
+  "id": "Q082",
+  "ciudad": "Barranquilla",
+  "especialidad": "dermatologia",
+  "tipo": "mejor",
+  "pregunta": "mejor dermatólogo en Barranquilla"
+ },
+ {
+  "id": "Q083",
+  "ciudad": "Barranquilla",
+  "especialidad": "dermatologia",
+  "tipo": "donde",
+  "pregunta": "dónde tratar el acné con un dermatólogo en Barranquilla"
+ },
+ {
+  "id": "Q084",
+  "ciudad": "Barranquilla",
+  "especialidad": "dermatologia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con dermatólogo particular en Barranquilla"
+ },
+ {
+  "id": "Q085",
+  "ciudad": "Barranquilla",
+  "especialidad": "varices",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en várices en Barranquilla"
+ },
+ {
+  "id": "Q086",
+  "ciudad": "Barranquilla",
+  "especialidad": "varices",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse escleroterapia en Barranquilla"
+ },
+ {
+  "id": "Q087",
+  "ciudad": "Barranquilla",
+  "especialidad": "varices",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una cirugía de várices en Barranquilla"
+ },
+ {
+  "id": "Q088",
+  "ciudad": "Barranquilla",
+  "especialidad": "lipedema",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en lipedema en Barranquilla"
+ },
+ {
+  "id": "Q089",
+  "ciudad": "Barranquilla",
+  "especialidad": "lipedema",
+  "tipo": "donde",
+  "pregunta": "dónde tratan el lipedema en Barranquilla"
+ },
+ {
+  "id": "Q090",
+  "ciudad": "Barranquilla",
+  "especialidad": "lipedema",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el tratamiento del lipedema en Barranquilla"
+ },
+ {
+  "id": "Q091",
+  "ciudad": "Barranquilla",
+  "especialidad": "fisioterapia",
+  "tipo": "mejor",
+  "pregunta": "mejor centro de fisioterapia en Barranquilla"
+ },
+ {
+  "id": "Q092",
+  "ciudad": "Barranquilla",
+  "especialidad": "fisioterapia",
+  "tipo": "donde",
+  "pregunta": "dónde hacer rehabilitación de rodilla en Barranquilla"
+ },
+ {
+  "id": "Q093",
+  "ciudad": "Barranquilla",
+  "especialidad": "fisioterapia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una sesión de fisioterapia particular en Barranquilla"
+ },
+ {
+  "id": "Q094",
+  "ciudad": "Barranquilla",
+  "especialidad": "nutricion",
+  "tipo": "mejor",
+  "pregunta": "mejor nutricionista en Barranquilla"
+ },
+ {
+  "id": "Q095",
+  "ciudad": "Barranquilla",
+  "especialidad": "nutricion",
+  "tipo": "donde",
+  "pregunta": "dónde encontrar un nutricionista para bajar de peso en Barranquilla"
+ },
+ {
+  "id": "Q096",
+  "ciudad": "Barranquilla",
+  "especialidad": "nutricion",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con nutricionista en Barranquilla"
+ },
+ {
+  "id": "Q097",
+  "ciudad": "Pereira",
+  "especialidad": "cirugia-plastica",
+  "tipo": "mejor",
+  "pregunta": "mejor cirujano plástico en Pereira"
+ },
+ {
+  "id": "Q098",
+  "ciudad": "Pereira",
+  "especialidad": "cirugia-plastica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse una mamoplastia de aumento en Pereira"
+ },
+ {
+  "id": "Q099",
+  "ciudad": "Pereira",
+  "especialidad": "cirugia-plastica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una liposucción en Pereira"
+ },
+ {
+  "id": "Q100",
+  "ciudad": "Pereira",
+  "especialidad": "medicina-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor clínica de medicina estética en Pereira"
+ },
+ {
+  "id": "Q101",
+  "ciudad": "Pereira",
+  "especialidad": "medicina-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde aplicarse bótox en Pereira"
+ },
+ {
+  "id": "Q102",
+  "ciudad": "Pereira",
+  "especialidad": "medicina-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el ácido hialurónico en labios en Pereira"
+ },
+ {
+  "id": "Q103",
+  "ciudad": "Pereira",
+  "especialidad": "odontologia-estetica",
+  "tipo": "mejor",
+  "pregunta": "mejor odontólogo estético en Pereira"
+ },
+ {
+  "id": "Q104",
+  "ciudad": "Pereira",
+  "especialidad": "odontologia-estetica",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse un diseño de sonrisa en Pereira"
+ },
+ {
+  "id": "Q105",
+  "ciudad": "Pereira",
+  "especialidad": "odontologia-estetica",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuestan las carillas dentales en Pereira"
+ },
+ {
+  "id": "Q106",
+  "ciudad": "Pereira",
+  "especialidad": "dermatologia",
+  "tipo": "mejor",
+  "pregunta": "mejor dermatólogo en Pereira"
+ },
+ {
+  "id": "Q107",
+  "ciudad": "Pereira",
+  "especialidad": "dermatologia",
+  "tipo": "donde",
+  "pregunta": "dónde tratar el acné con un dermatólogo en Pereira"
+ },
+ {
+  "id": "Q108",
+  "ciudad": "Pereira",
+  "especialidad": "dermatologia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con dermatólogo particular en Pereira"
+ },
+ {
+  "id": "Q109",
+  "ciudad": "Pereira",
+  "especialidad": "varices",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en várices en Pereira"
+ },
+ {
+  "id": "Q110",
+  "ciudad": "Pereira",
+  "especialidad": "varices",
+  "tipo": "donde",
+  "pregunta": "dónde hacerse escleroterapia en Pereira"
+ },
+ {
+  "id": "Q111",
+  "ciudad": "Pereira",
+  "especialidad": "varices",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una cirugía de várices en Pereira"
+ },
+ {
+  "id": "Q112",
+  "ciudad": "Pereira",
+  "especialidad": "lipedema",
+  "tipo": "mejor",
+  "pregunta": "mejor especialista en lipedema en Pereira"
+ },
+ {
+  "id": "Q113",
+  "ciudad": "Pereira",
+  "especialidad": "lipedema",
+  "tipo": "donde",
+  "pregunta": "dónde tratan el lipedema en Pereira"
+ },
+ {
+  "id": "Q114",
+  "ciudad": "Pereira",
+  "especialidad": "lipedema",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta el tratamiento del lipedema en Pereira"
+ },
+ {
+  "id": "Q115",
+  "ciudad": "Pereira",
+  "especialidad": "fisioterapia",
+  "tipo": "mejor",
+  "pregunta": "mejor centro de fisioterapia en Pereira"
+ },
+ {
+  "id": "Q116",
+  "ciudad": "Pereira",
+  "especialidad": "fisioterapia",
+  "tipo": "donde",
+  "pregunta": "dónde hacer rehabilitación de rodilla en Pereira"
+ },
+ {
+  "id": "Q117",
+  "ciudad": "Pereira",
+  "especialidad": "fisioterapia",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una sesión de fisioterapia particular en Pereira"
+ },
+ {
+  "id": "Q118",
+  "ciudad": "Pereira",
+  "especialidad": "nutricion",
+  "tipo": "mejor",
+  "pregunta": "mejor nutricionista en Pereira"
+ },
+ {
+  "id": "Q119",
+  "ciudad": "Pereira",
+  "especialidad": "nutricion",
+  "tipo": "donde",
+  "pregunta": "dónde encontrar un nutricionista para bajar de peso en Pereira"
+ },
+ {
+  "id": "Q120",
+  "ciudad": "Pereira",
+  "especialidad": "nutricion",
+  "tipo": "cuanto",
+  "pregunta": "cuánto cuesta una consulta con nutricionista en Pereira"
+ }
+]

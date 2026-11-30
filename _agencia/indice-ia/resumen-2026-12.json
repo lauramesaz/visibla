@@ -1,0 +1,441 @@
+{
+ "preguntas": 120,
+ "fuentes": 2029,
+ "dominios": 154,
+ "duplicados_quitados": 0,
+ "categorias": {
+  "directorio": {
+   "fuentes": 1660,
+   "pct": 81.8,
+   "preguntas_con": 120,
+   "pct_preguntas": 100.0
+  },
+  "prestador": {
+   "fuentes": 73,
+   "pct": 3.6,
+   "preguntas_con": 35,
+   "pct_preguntas": 29.2
+  },
+  "medio": {
+   "fuentes": 103,
+   "pct": 5.1,
+   "preguntas_con": 43,
+   "pct_preguntas": 35.8
+  },
+  "academico": {
+   "fuentes": 100,
+   "pct": 4.9,
+   "preguntas_con": 34,
+   "pct_preguntas": 28.3
+  },
+  "info_salud": {
+   "fuentes": 58,
+   "pct": 2.9,
+   "preguntas_con": 27,
+   "pct_preguntas": 22.5
+  },
+  "redes": {
+   "fuentes": 2,
+   "pct": 0.1,
+   "preguntas_con": 2,
+   "pct_preguntas": 1.7
+  },
+  "otros": {
+   "fuentes": 33,
+   "pct": 1.6,
+   "preguntas_con": 19,
+   "pct_preguntas": 15.8
+  }
+ },
+ "cat_pais": {
+  "directorio|CO": 1403,
+  "directorio|INT": 195,
+  "info_salud|EXT": 55,
+  "prestador|CO": 19,
+  "otros|EXT": 20,
+  "medio|CO": 67,
+  "academico|CO": 30,
+  "medio|EXT": 36,
+  "info_salud|CO": 3,
+  "academico|EXT": 70,
+  "prestador|EXT": 54,
+  "otros|CO": 10,
+  "directorio|EXT": 62,
+  "otros|INT": 3,
+  "redes|INT": 2
+ },
+ "pais": {
+  "CO": {
+   "fuentes": 1532,
+   "pct": 75.5
+  },
+  "INT": {
+   "fuentes": 200,
+   "pct": 9.9
+  },
+  "EXT": {
+   "fuentes": 297,
+   "pct": 14.6
+  }
+ },
+ "top": [
+  {
+   "dominio": "doctoralia.co",
+   "fuentes": 1369,
+   "pct": 67.5,
+   "preguntas": 115,
+   "categoria": "directorio",
+   "pais": "CO"
+  },
+  {
+   "dominio": "whatclinic.com",
+   "fuentes": 47,
+   "pct": 2.3,
+   "preguntas": 24,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "flymedi.com",
+   "fuentes": 33,
+   "pct": 1.6,
+   "preguntas": 8,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "topdoctors.com.co",
+   "fuentes": 26,
+   "pct": 1.3,
+   "preguntas": 17,
+   "categoria": "directorio",
+   "pais": "CO"
+  },
+  {
+   "dominio": "eltiempo.com",
+   "fuentes": 25,
+   "pct": 1.2,
+   "preguntas": 19,
+   "categoria": "medio",
+   "pais": "CO"
+  },
+  {
+   "dominio": "agendapro.com",
+   "fuentes": 24,
+   "pct": 1.2,
+   "preguntas": 17,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "realself.com",
+   "fuentes": 23,
+   "pct": 1.1,
+   "preguntas": 14,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "topdoctors.es",
+   "fuentes": 23,
+   "pct": 1.1,
+   "preguntas": 8,
+   "categoria": "directorio",
+   "pais": "EXT"
+  },
+  {
+   "dominio": "quironsalud.com",
+   "fuentes": 23,
+   "pct": 1.1,
+   "preguntas": 17,
+   "categoria": "prestador",
+   "pais": "EXT"
+  },
+  {
+   "dominio": "fresha.com",
+   "fuentes": 19,
+   "pct": 0.9,
+   "preguntas": 6,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "placidway.com",
+   "fuentes": 15,
+   "pct": 0.7,
+   "preguntas": 10,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "cuantomecuesta.com",
+   "fuentes": 11,
+   "pct": 0.5,
+   "preguntas": 10,
+   "categoria": "directorio",
+   "pais": "INT"
+  },
+  {
+   "dominio": "elheraldo.co",
+   "fuentes": 11,
+   "pct": 0.5,
+   "preguntas": 10,
+   "categoria": "medio",
+   "pais": "CO"
+  },
+  {
+   "dominio": "doctoralia.es",
+   "fuentes": 11,
+   "pct": 0.5,
+   "preguntas": 9,
+   "categoria": "directorio",
+   "pais": "EXT"
+  },
+  {
+   "dominio": "tuasaude.com",
+   "fuentes": 10,
+   "pct": 0.5,
+   "preguntas": 6,
+   "categoria": "info_salud",
+   "pais": "EXT"
+  }
+ ],
+ "por_ciudad": {
+  "Barranquilla": {
+   "preguntas": 24,
+   "fuentes": 379,
+   "directorio": 83.6,
+   "doctoralia": 71.8,
+   "prestador_co": 0.0,
+   "prestador_co_n": 0,
+   "preg_con_prestador_co": 0,
+   "medio": 4.0,
+   "academico": 4.0,
+   "otro_pais": 12.9
+  },
+  "Bogotá": {
+   "preguntas": 24,
+   "fuentes": 409,
+   "directorio": 85.8,
+   "doctoralia": 63.1,
+   "prestador_co": 1.5,
+   "prestador_co_n": 6,
+   "preg_con_prestador_co": 5,
+   "medio": 5.6,
+   "academico": 2.9,
+   "otro_pais": 8.8
+  },
+  "Cali": {
+   "preguntas": 24,
+   "fuentes": 408,
+   "directorio": 82.1,
+   "doctoralia": 67.4,
+   "prestador_co": 1.7,
+   "prestador_co_n": 7,
+   "preg_con_prestador_co": 3,
+   "medio": 4.7,
+   "academico": 4.2,
+   "otro_pais": 13.5
+  },
+  "Medellín": {
+   "preguntas": 24,
+   "fuentes": 406,
+   "directorio": 84.5,
+   "doctoralia": 72.4,
+   "prestador_co": 1.0,
+   "prestador_co_n": 4,
+   "preg_con_prestador_co": 3,
+   "medio": 3.4,
+   "academico": 4.2,
+   "otro_pais": 12.6
+  },
+  "Pereira": {
+   "preguntas": 24,
+   "fuentes": 427,
+   "directorio": 73.5,
+   "doctoralia": 63.2,
+   "prestador_co": 0.5,
+   "prestador_co_n": 2,
+   "preg_con_prestador_co": 2,
+   "medio": 7.5,
+   "academico": 9.1,
+   "otro_pais": 24.8
+  }
+ },
+ "por_especialidad": {
+  "cirugia-plastica": {
+   "preguntas": 15,
+   "fuentes": 240,
+   "directorio": 85.4,
+   "doctoralia": 59.6,
+   "prestador_co": 4.2,
+   "prestador_co_n": 10,
+   "preg_con_prestador_co": 5,
+   "medio": 6.7,
+   "academico": 1.2,
+   "otro_pais": 4.6
+  },
+  "dermatologia": {
+   "preguntas": 15,
+   "fuentes": 197,
+   "directorio": 92.9,
+   "doctoralia": 86.8,
+   "prestador_co": 0.0,
+   "prestador_co_n": 0,
+   "preg_con_prestador_co": 0,
+   "medio": 3.0,
+   "academico": 2.0,
+   "otro_pais": 2.5
+  },
+  "fisioterapia": {
+   "preguntas": 15,
+   "fuentes": 278,
+   "directorio": 92.4,
+   "doctoralia": 84.9,
+   "prestador_co": 1.4,
+   "prestador_co_n": 4,
+   "preg_con_prestador_co": 3,
+   "medio": 0.4,
+   "academico": 4.3,
+   "otro_pais": 4.0
+  },
+  "lipedema": {
+   "preguntas": 15,
+   "fuentes": 259,
+   "directorio": 51.7,
+   "doctoralia": 18.5,
+   "prestador_co": 0.4,
+   "prestador_co_n": 1,
+   "preg_con_prestador_co": 1,
+   "medio": 11.6,
+   "academico": 11.2,
+   "otro_pais": 61.8
+  },
+  "medicina-estetica": {
+   "preguntas": 15,
+   "fuentes": 254,
+   "directorio": 79.9,
+   "doctoralia": 58.7,
+   "prestador_co": 0.8,
+   "prestador_co_n": 2,
+   "preg_con_prestador_co": 2,
+   "medio": 9.4,
+   "academico": 2.0,
+   "otro_pais": 8.7
+  },
+  "nutricion": {
+   "preguntas": 15,
+   "fuentes": 267,
+   "directorio": 99.3,
+   "doctoralia": 95.1,
+   "prestador_co": 0.0,
+   "prestador_co_n": 0,
+   "preg_con_prestador_co": 0,
+   "medio": 0.7,
+   "academico": 0.0,
+   "otro_pais": 0.4
+  },
+  "odontologia-estetica": {
+   "preguntas": 15,
+   "fuentes": 247,
+   "directorio": 87.0,
+   "doctoralia": 81.0,
+   "prestador_co": 0.4,
+   "prestador_co_n": 1,
+   "preg_con_prestador_co": 1,
+   "medio": 9.3,
+   "academico": 1.6,
+   "otro_pais": 2.8
+  },
+  "varices": {
+   "preguntas": 15,
+   "fuentes": 287,
+   "directorio": 69.0,
+   "doctoralia": 58.5,
+   "prestador_co": 0.3,
+   "prestador_co_n": 1,
+   "preg_con_prestador_co": 1,
+   "medio": 0.3,
+   "academico": 15.0,
+   "otro_pais": 27.9
+  }
+ },
+ "por_tipo": {
+  "cuanto": {
+   "preguntas": 40,
+   "fuentes": 666,
+   "directorio": 84.1,
+   "doctoralia": 66.5,
+   "prestador_co": 0.8,
+   "prestador_co_n": 5,
+   "preg_con_prestador_co": 4,
+   "medio": 5.9,
+   "academico": 2.0,
+   "otro_pais": 10.2
+  },
+  "donde": {
+   "preguntas": 40,
+   "fuentes": 667,
+   "directorio": 65.2,
+   "doctoralia": 49.6,
+   "prestador_co": 1.8,
+   "prestador_co_n": 12,
+   "preg_con_prestador_co": 7,
+   "medio": 7.9,
+   "academico": 11.4,
+   "otro_pais": 28.0
+  },
+  "mejor": {
+   "preguntas": 40,
+   "fuentes": 696,
+   "directorio": 95.5,
+   "doctoralia": 85.5,
+   "prestador_co": 0.3,
+   "prestador_co_n": 2,
+   "preg_con_prestador_co": 2,
+   "medio": 1.6,
+   "academico": 1.6,
+   "otro_pais": 6.0
+  }
+ },
+ "doctoralia_tipos": {
+  "listado": 390,
+  "perfil": 577,
+  "tratamiento": 224,
+  "clinica": 29,
+  "enfermedad": 142,
+  "enlace_corto": 6,
+  "pregunta": 1
+ },
+ "doctoralia_perfiles_distintos": 357,
+ "doctoralia_clinicas_distintas": 25,
+ "doctoralia_preguntas": 115,
+ "doctoralia_pos1": 88,
+ "pos1_categorias": {
+  "directorio": 100,
+  "prestador": 6,
+  "medio": 7,
+  "academico": 6,
+  "otros": 1
+ },
+ "prestadores_co": [
+  "bnv.nativatargets.com",
+  "bogotalaser.com",
+  "cafam.com.co",
+  "centrolab.com.co",
+  "daviddelgadocirujano.com",
+  "escanografia.com",
+  "hectorgarcia.squarespace.com",
+  "hptu.org",
+  "valledellili.org"
+ ],
+ "prestadores_co_fuentes": 19,
+ "preg_con_prestador_co": 13,
+ "prestadores_ext": 14,
+ "nuestras": [],
+ "redes_grandes": [],
+ "medios_co": 67,
+ "links_por_pregunta": 16.9,
+ "edicion": "2026-12",
+ "fecha_consulta": "2026-11-30"
+}

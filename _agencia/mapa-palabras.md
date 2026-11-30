@@ -136,6 +136,24 @@
 | agencia seo colombia | / | fuera de foco: genérica y muy competida, no se escribe para ella | — |
 | seo para oftalmólogos | /blog/seo-oftalmologos/ | informativa | — (publicada el 16-nov-2026) |
 
+## 2b. Estudio propio, prensa y páginas madre (30-nov-2026)
+
+| Búsqueda | Página dueña | Intención | Posición hoy |
+|---|---|---|---|
+| índice de visibilidad en ia clínicas colombia | /indice-visibilidad-ia-clinicas-colombia/ | informativa (datos propios) | — (publicada 30-nov-2026) |
+| qué fuentes usa chatgpt para recomendar clínicas | /indice-visibilidad-ia-clinicas-colombia/ | informativa | — |
+| visibla prensa / datos visibla | /prensa/ | marca | — |
+| guías de google maps y reseñas para clínicas | /blog/tema/google-maps-y-resenas/ | informativa (madre) | — |
+| guías de seo local para clínicas | /blog/tema/seo-local/ | informativa (madre) | — |
+| guías de ia y chatgpt para clínicas | /blog/tema/ia-y-buscadores/ | informativa (madre) | — |
+| medir el seo de una clínica | /blog/tema/medicion-y-resultados/ | informativa (madre) | — |
+| contenido y blog para clínicas | /blog/tema/contenido-y-blog/ | informativa (madre) | — |
+| normas de publicidad en salud (guías) | /blog/tema/normas-y-etica/ | informativa (madre) | — |
+| seo por especialidad médica (guías) | /blog/tema/seo-por-especialidad/ | informativa (madre) | — |
+| seo de clínicas por ciudad (guías) | /blog/tema/seo-por-ciudad/ | informativa (madre) | — |
+
+Las madres NO persiguen las búsquedas de compra de las páginas de venta ("seo para médicos", "agencia seo medellín"…): reúnen guías y enlazan a la venta.
+
 ## 3. Choques que hay hoy (se resuelven con otras tareas del plan)
 
 - **"seo para clínicas" (decisión del 13-nov-2026):** la dueña es el inicio (`/`), que es la página de venta. Google mostraba la guía porque 42 enlaces internos decían "guía de SEO para clínicas" y solo 1 apuntaba al inicio. Regla desde hoy: el texto exacto **"SEO para clínicas"** como enlace va SIEMPRE a `/`; la guía se enlaza como "guía completa de SEO para clínicas" o "guía paso a paso" (con la palabra "guía"). El pie de todas las páginas ya enlaza a `/` con "SEO para clínicas". No cambiar el título ni la keyword de la guía antes del 4-dic-2026: primero se mira en la foto de Search Console si Google ya muestra el inicio. Si para entonces sigue saliendo la guía, su título pasa a empezar por "Guía de SEO para clínicas…" y el primer párrafo enlaza a `/`.

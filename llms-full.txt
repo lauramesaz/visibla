@@ -78,6 +78,66 @@ Visibla la fundó Laura Mesa, que arma y posiciona las webs de las clínicas con
 
 Antes de escribirnos, si quieres entender cómo funciona el SEO para una clínica, empieza por la guía completa de SEO para clínicas (https://posicion-seo.com/blog/seo-para-clinicas/).
 
+## Kit de prensa (https://posicion-seo.com/prensa/)
+
+En corto: Visibla, agencia colombiana de SEO para clínicas, publica el Índice de visibilidad en IA de clínicas en Colombia: 120 preguntas de compra en 5 ciudades, hechas el 30 de noviembre de 2026. Los datos y el gráfico se pueden usar libremente con el crédito «Fuente: Índice de visibilidad en IA de Visibla, dic. 2026».
+
+### Los 5 hallazgos para citar
+
+Todas las cifras salen del Índice de visibilidad en IA de clínicas en Colombia (https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/), edición de diciembre de 2026: 120 preguntas de compra (5 ciudades × 8 especialidades × 3 tipos de pregunta) hechas el 30 de noviembre de 2026 al buscador web de un asistente de IA, con 2.029 fuentes anotadas.
+
+- De cada 100 fuentes que devolvió el buscador de la IA, 82 fueron directorios y plataformas de reserva; menos de 1 (0,9 %) fue la web propia de una clínica o un médico colombiano.
+
+- Doctoralia apareció en 115 de las 120 preguntas, fue la primera fuente en 88 y sumó 2 de cada 3 fuentes (67,5 %).
+
+- Solo 9 webs propias de clínicas, hospitales o médicos colombianos aparecieron, en 13 de las 120 preguntas; en Barranquilla no apareció ninguna.
+
+- En las preguntas «mejor [especialista] en [ciudad]», el 95,5 % de las fuentes fueron directorios.
+
+- En lipedema, el 61,8 % de las fuentes vino de webs de otros países: para ese tema el buscador no encuentra suficiente contenido hecho en Colombia.
+
+Lo que el índice no dice: no es el texto que responde ChatGPT ni otro asistente. Son las fuentes que devuelve el buscador que usa un asistente de IA para armar su respuesta. El método completo y las limitaciones están en la página del índice (https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/#metodo-y-limitaciones).
+
+### Cómo citarlo
+
+Fuente: Índice de visibilidad en IA de Visibla, dic. 2026.
+En medios digitales, con un enlace a https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/ en el nombre «Visibla» o en el del índice.
+
+### Gráfico libre para usar con crédito
+
+¿Qué fuentes devuelve el buscador de la IA cuando preguntas por clínicas en Colombia?
+Porcentaje de 2029 fuentes devueltas para 120 preguntas de compra en 5 ciudades. Directorios y plataformas de reserva: 81,8 %; Medios de comunicación: 5,1 %; Universidades y revistas científicas: 4,9 %; Portales de salud, sociedades y entidades: 2,9 %; Webs de clínicas de otros países: 2,7 %; Otros (tiendas, cursos, redes, blogs): 1,7 %; Webs de clínicas y médicos colombianos: 0,9 %.
+
+¿Qué fuentes devuelve el buscador de la IA
+cuando preguntas por clínicas en Colombia?
+% de 2.029 fuentes · 120 preguntas de compra · 5 ciudades · 8 especialidades · 30-11-2026
+Directorios y plataformas de reserva: 81,8 % (1660 de 2029 fuentes)Directorios y plataformas de reserva81,8 %
+Medios de comunicación: 5,1 % (103 de 2029 fuentes)Medios de comunicación5,1 %
+Universidades y revistas científicas: 4,9 % (100 de 2029 fuentes)Universidades y revistas científicas4,9 %
+Portales de salud, sociedades y entidades: 2,9 % (58 de 2029 fuentes)Portales de salud, sociedades y entidades2,9 %
+Webs de clínicas de otros países: 2,7 % (54 de 2029 fuentes)Webs de clínicas de otros países2,7 %
+Otros (tiendas, cursos, redes, blogs): 1,7 % (35 de 2029 fuentes)Otros (tiendas, cursos, redes, blogs)1,7 %
+Webs de clínicas y médicos colombianos: 0,9 % (19 de 2029 fuentes)Webs de clínicas y médicos colombianos0,9 %
+
+-
+Fuente: Índice de visibilidad en IA de Visibla, dic. 2026 · posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/ · Licencia CC BY 4.0
+
+El gráfico y los datos tienen licencia Creative Commons BY 4.0: puedes publicarlos, recortarlos o rehacerlos con tu diseño, incluso con fines comerciales, siempre que des el crédito de arriba. El crédito ya va escrito dentro de la imagen.
+
+- Descargar el gráfico (SVG) (https://posicion-seo.com/datos/indice-ia-2026-12-grafico.svg)
+
+- Datos completos (CSV, 2.029 filas) (https://posicion-seo.com/datos/indice-ia-2026-12.csv)
+
+- Resumen por dominio (CSV) (https://posicion-seo.com/datos/indice-ia-2026-12-dominios.csv)
+
+- Las 120 preguntas (CSV) (https://posicion-seo.com/datos/indice-ia-2026-12-preguntas.csv)
+
+### Sobre Visibla
+
+Visibla es una agencia colombiana de SEO para clínicas y médicos, fundada en 2026 por Laura Mesa. Su web es posicion-seo.com. Repite el índice cada trimestre con las mismas preguntas; la próxima medición es el lunes 4 de enero de 2027. Más en Quiénes somos (https://posicion-seo.com/quienes-somos/).
+
+Para entrevistas o datos por ciudad o especialidad, escríbenos por WhatsApp al 315 381 1567.
+
 ## Preguntas frecuentes sobre Visibla y el SEO para clínicas (https://posicion-seo.com/#preguntas)
 
 ### ¿Qué es el SEO para clínicas?
@@ -300,6 +360,192 @@ Qué incluye: Web con diseño fluido: Hecha según el manual de marca de The Ski
 - ¿Por qué empezar solo con medicina estética? The Skin Haus tiene dos áreas, estética y vascular. La estrategia SEO arrancó con una sola, medicina estética en Pereira, para concentrar las páginas nuevas y el blog en un mismo frente.
 - ¿Qué es el Policía humanizador? Es un agente de revisión cuyo único trabajo es que los textos no suenen a máquina. Busca frases de plantilla, cierres de póster y repeticiones típicas de la IA, y si el texto no pasa, se reescribe antes de publicar.
 - ¿Sirve para una clínica fuera de Pereira? Sí. Lo que cambia son las búsquedas, porque en cada ciudad la gente escribe distinto. El método es el mismo: escuchar cómo busca la paciente, darle a cada búsqueda su página y medir en Search Console.
+
+## Índice de visibilidad en IA de clínicas en Colombia 2026 (https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/)
+
+Hicimos 120 preguntas de compra sobre clínicas en Bogotá, Medellín, Cali, Barranquilla y Pereira al buscador web que usa un asistente de IA y anotamos las 2.029 fuentes que devolvió: 82 de cada 100 fueron directorios y menos de 1 fue la web propia de una clínica colombiana.
+
+En corto: el 30 de noviembre de 2026, Visibla hizo 120 preguntas de compra sobre clínicas en Bogotá, Medellín, Cali, Barranquilla y Pereira al buscador web que usa un asistente de IA. De las 2.029 fuentes que devolvió, el 81,8 % fueron directorios y plataformas de reserva, y solo el 0,9 % fueron webs propias de clínicas o médicos colombianos. Doctoralia apareció en 115 de las 120 preguntas.
+
+Cuando alguien le pregunta a una IA «¿cuál es el mejor dermatólogo en Cali?», el asistente no responde de memoria: busca en internet y arma la respuesta con lo que encuentra. Este índice mide justo eso, qué páginas encuentra ese buscador cuando la pregunta es de compra y es sobre una clínica en Colombia. Es la primera medición de este tipo que conocemos para clínicas de Latinoamérica, y los datos quedan abiertos para quien quiera revisarlos.
+
+### Los 5 hallazgos principales
+
+- De cada 100 fuentes, 82 fueron directorios y plataformas de reserva. Las webs propias de clínicas, hospitales o médicos colombianos fueron 19 de 2.029 fuentes: el 0,9 %.
+
+- Doctoralia domina. Salió en 115 de las 120 preguntas (96 %), fue la primera fuente en 88 (73 %) y sumó 1.369 de las 2.029 fuentes (67,5 %).
+
+- Muchos perfiles, muy pocas webs. En Doctoralia aparecieron 357 perfiles distintos de profesionales y 25 páginas de clínicas. Webs propias de prestadores colombianos aparecieron solo 9, en 13 de las 120 preguntas. En Barranquilla, ninguna.
+
+- Las preguntas de «mejor…» son de los directorios. En las 40 preguntas del tipo «mejor [especialista] en [ciudad]», el 95,5 % de las fuentes fueron directorios. Las webs de clínicas colombianas sumaron 2 fuentes en esas 40 preguntas.
+
+- En lipedema falta contenido colombiano. El 61,8 % de las fuentes sobre lipedema vinieron de webs de otros países (España, Alemania, Chile, Argentina, Uruguay, México, Brasil y Estados Unidos, entre otros). En várices fue el 27,9 %. Para esas preguntas el buscador no encuentra suficientes respuestas hechas en Colombia.
+
+¿Qué fuentes devuelve el buscador de la IA cuando preguntas por clínicas en Colombia?
+Porcentaje de 2029 fuentes devueltas para 120 preguntas de compra en 5 ciudades. Directorios y plataformas de reserva: 81,8 %; Medios de comunicación: 5,1 %; Universidades y revistas científicas: 4,9 %; Portales de salud, sociedades y entidades: 2,9 %; Webs de clínicas de otros países: 2,7 %; Otros (tiendas, cursos, redes, blogs): 1,7 %; Webs de clínicas y médicos colombianos: 0,9 %.
+
+¿Qué fuentes devuelve el buscador de la IA
+cuando preguntas por clínicas en Colombia?
+% de 2.029 fuentes · 120 preguntas de compra · 5 ciudades · 8 especialidades · 30-11-2026
+Directorios y plataformas de reserva: 81,8 % (1660 de 2029 fuentes)Directorios y plataformas de reserva81,8 %
+Medios de comunicación: 5,1 % (103 de 2029 fuentes)Medios de comunicación5,1 %
+Universidades y revistas científicas: 4,9 % (100 de 2029 fuentes)Universidades y revistas científicas4,9 %
+Portales de salud, sociedades y entidades: 2,9 % (58 de 2029 fuentes)Portales de salud, sociedades y entidades2,9 %
+Webs de clínicas de otros países: 2,7 % (54 de 2029 fuentes)Webs de clínicas de otros países2,7 %
+Otros (tiendas, cursos, redes, blogs): 1,7 % (35 de 2029 fuentes)Otros (tiendas, cursos, redes, blogs)1,7 %
+Webs de clínicas y médicos colombianos: 0,9 % (19 de 2029 fuentes)Webs de clínicas y médicos colombianos0,9 %
+
+-
+Fuente: Índice de visibilidad en IA de Visibla, dic. 2026 · posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/ · Licencia CC BY 4.0
+
+Gráfico con licencia CC BY 4.0. Descarga el SVG (https://posicion-seo.com/datos/indice-ia-2026-12-grafico.svg) o mira el kit de prensa (https://posicion-seo.com/prensa/) para usarlo con el crédito ya escrito.
+
+### Qué tipo de fuentes devuelve el buscador
+
+Contamos cada fuente devuelta (una página web) y la clasificamos por el tipo de sitio. La segunda columna dice en cuántas de las 120 preguntas apareció al menos una fuente de ese tipo.
+
+Tipo de fuente% de las fuentesPreguntas donde aparece
+
+Directorios y plataformas de reserva81,8 % (1.660)120 de 120
+
+Medios de comunicación5,1 % (103)43
+
+Universidades y revistas científicas4,9 % (100)34
+
+Webs propias de clínicas, hospitales o médicos (cualquier país)3,6 % (73)35
+
+· de ellas, de Colombia0,9 % (19)13
+
+Portales de información de salud, sociedades científicas y entidades2,9 % (58)27
+
+Otros (tiendas, cursos, financiación, redes y blogs)1,7 % (35)21
+
+Ninguna fuente fue de Instagram, Facebook, TikTok ni YouTube. LinkedIn y Medium aparecieron una vez cada uno.
+
+### Los 10 dominios que más aparecen
+
+#DominioTipoFuentesPreguntas
+
+1doctoralia.coDirectorio1.369 (67,5 %)115
+
+2whatclinic.comDirectorio internacional47 (2,3 %)24
+
+3flymedi.comTurismo médico33 (1,6 %)8
+
+4topdoctors.com.coDirectorio26 (1,3 %)17
+
+5eltiempo.comMedio25 (1,2 %)19
+
+6agendapro.comPlataforma de reservas24 (1,2 %)17
+
+7realself.comDirectorio internacional23 (1,1 %)14
+
+8topdoctors.esDirectorio de España23 (1,1 %)8
+
+9quironsalud.comHospital de España23 (1,1 %)17
+
+10fresha.comPlataforma de reservas19 (0,9 %)6
+
+De las 1.369 páginas de Doctoralia, 577 eran perfiles de profesionales, 390 listados por especialidad y ciudad, 224 páginas de tratamientos con precios de consulta, 142 páginas de enfermedades y 29 páginas de clínicas. En total aparecieron 154 dominios distintos; la lista completa está en el resumen por dominio (https://posicion-seo.com/datos/indice-ia-2026-12-dominios.csv).
+
+### Diferencias por ciudad
+
+CiudadDirectoriosDoctoraliaWebs de clínicas colombianasFuentes de otros países
+
+Bogotá85,8 %63,1 %6 fuentes en 5 preguntas8,8 %
+
+Medellín84,5 %72,4 %4 fuentes en 3 preguntas12,6 %
+
+Cali82,1 %67,4 %7 fuentes en 3 preguntas13,5 %
+
+Barranquilla83,6 %71,8 %ninguna12,9 %
+
+Pereira73,5 %63,2 %2 fuentes en 2 preguntas24,8 %
+
+Cada ciudad tuvo 24 preguntas. Pereira es la ciudad con menos directorios, pero no porque aparezcan más clínicas locales: allí una de cada cuatro fuentes vino de otro país. Varias de las pocas webs de prestadores que salieron ni siquiera eran de la ciudad de la pregunta: páginas de un prestador de Bogotá aparecieron en preguntas sobre Medellín, Cali y Pereira, y una de un hospital de Medellín en una pregunta sobre Cali.
+
+### Diferencias por especialidad
+
+EspecialidadDirectoriosDoctoraliaWebs de clínicas colombianasFuentes de otros países
+
+Nutrición99,3 %95,1 %ninguna0,4 %
+
+Dermatología92,9 %86,8 %ninguna2,5 %
+
+Fisioterapia92,4 %84,9 %4 fuentes en 3 preguntas4,0 %
+
+Odontología estética87,0 %81,0 %1 fuente2,8 %
+
+Cirugía plástica85,4 %59,6 %10 fuentes en 5 preguntas4,6 %
+
+Medicina estética79,9 %58,7 %2 fuentes en 2 preguntas8,7 %
+
+Várices69,0 %58,5 %1 fuente27,9 %
+
+Lipedema51,7 %18,5 %1 fuente61,8 %
+
+Cada especialidad tuvo 15 preguntas. En nutrición y dermatología el buscador casi solo devolvió directorios. Lipedema y várices son lo contrario: hay menos directorios y más artículos científicos (11,2 % y 15,0 % de las fuentes) y de prensa, pero sobre todo de otros países.
+
+### Diferencias por tipo de pregunta
+
+Tipo de preguntaDirectoriosDoctoraliaWebs de clínicas colombianas
+
+«Mejor [especialista] en [ciudad]»95,5 %85,5 %2 fuentes en 2 preguntas
+
+«Cuánto cuesta [tratamiento] en [ciudad]»84,1 %66,5 %5 fuentes en 4 preguntas
+
+«Dónde [hacerse un tratamiento] en [ciudad]»65,2 %49,6 %12 fuentes en 7 preguntas
+
+Cada tipo tuvo 40 preguntas. Las preguntas de «dónde» son las que más espacio dejan a las webs de clínicas, a los medios y a las universidades. Las de «mejor» casi no dejan espacio: el buscador responde con listas de perfiles.
+
+### Qué hacer si tienes una clínica
+
+- Revisa tu perfil en los directorios que la IA sí lee. Doctoralia salió en 115 de 120 preguntas. Si tu clínica tiene perfil, que diga el mismo nombre, dirección, teléfono y especialidades que tu web. La guía de directorios médicos (https://posicion-seo.com/blog/directorios-medicos-seo/) explica qué aportan y cómo evitar perfiles duplicados.
+
+- Dale a tu web lo que el directorio no tiene. Una página por tratamiento que diga qué incluye, quién atiende, cómo es el proceso y, si ya lo publicas, el precio «desde». Así la IA tiene una razón para citar tu web y no solo tu perfil. La guía de la página de servicio (https://posicion-seo.com/blog/pagina-servicio-clinica/) trae la estructura completa.
+
+- Escribe lo que nadie en Colombia está escribiendo. En lipedema y várices el buscador tuvo que ir a webs de otros países. Una clínica colombiana que explique esos temas con fuentes y con su ciudad tiene un hueco claro.
+
+- No te quedes solo en tu web. Los medios aparecieron en 43 de las 120 preguntas (El Tiempo en 19). Una nota con datos o una entrevista a tu especialista pesa en lo que la IA encuentra sobre ti.
+
+- Mide con tus propias preguntas. Haz cada mes las mismas preguntas que haría un paciente de tu ciudad y anota quién sale. La guía para aparecer en ChatGPT con tu clínica (https://posicion-seo.com/blog/aparecer-en-chatgpt-clinica/) trae una prueba de 10 preguntas.
+
+Si prefieres que lo hagamos por ti, así trabajamos el posicionamiento en ChatGPT para clínicas (https://posicion-seo.com/posicionamiento-chatgpt-clinicas/). No prometemos que ninguna IA te recomiende: nadie controla sus respuestas. Lo que sí hacemos es ordenar lo que la IA encuentra sobre tu clínica y medir cada mes si cambia.
+
+### Método y limitaciones
+
+- Fecha: todas las preguntas se hicieron el 30 de noviembre de 2026. Es la edición de diciembre de 2026.
+
+- Preguntas: 120 preguntas de compra, escritas como las haría un paciente: 5 ciudades (Bogotá, Medellín, Cali, Barranquilla y Pereira) × 8 especialidades (cirugía plástica, medicina estética, odontología estética, dermatología, várices, lipedema, fisioterapia y nutrición) × 3 tipos de pregunta («mejor…», «dónde…» y «cuánto cuesta…»). Están todas en el archivo de preguntas (https://posicion-seo.com/datos/indice-ia-2026-12-preguntas.csv).
+
+- Herramienta: la búsqueda web que usa el asistente de IA Claude, de Anthropic, en modo estándar. Una consulta por pregunta, con el texto exacto y sin cambiar nada.
+
+- Qué medimos: las fuentes (páginas web) que devolvió ese buscador, en su orden. No medimos el texto de la respuesta final de ningún asistente. Por eso esto no es lo que responde ChatGPT palabra por palabra: ChatGPT, Gemini, Perplexity y Copilot usan cada uno su propio buscador y pueden devolver otras fuentes.
+
+- Clasificación: revisamos a mano cada uno de los 154 dominios y le pusimos un tipo (directorio, medio, universidad o revista, web de clínica, portal de salud u otro) y un país. Una clínica que aparece dentro de un directorio cuenta como directorio. Cuando no era claro qué era un dominio, abrimos la página para confirmarlo.
+
+- Cómo contar: cada página devuelta cuenta como una fuente. Un mismo dominio puede sumar varias fuentes en una sola pregunta (Doctoralia suele traer varias páginas a la vez), por eso también damos en cuántas preguntas aparece cada tipo de fuente.
+
+- Limitaciones: el buscador funciona desde servidores fuera de Colombia, y eso puede explicar parte de las fuentes de otros países. Los resultados cambian de un día a otro, así que una sola medición es una foto, no una regla. Una IA que usa tu ubicación real, como Google en tu celular, puede mostrar otras fuentes.
+
+- Privacidad: los datos abiertos traen el dominio de cada fuente, no la dirección completa de cada página. No publicamos nombres de profesionales ni opinamos sobre ninguna clínica.
+
+### Datos abiertos y cómo citarlos
+
+Los datos de esta edición están libres para usar con licencia Creative Commons BY 4.0: puedes copiarlos, adaptarlos y publicarlos, incluso con fines comerciales, si das el crédito y enlazas esta página.
+
+- indice-ia-2026-12.csv (https://posicion-seo.com/datos/indice-ia-2026-12.csv): una fila por fuente (2.029 filas) con pregunta, ciudad, especialidad, posición, dominio, tipo y país.
+
+- indice-ia-2026-12-dominios.csv (https://posicion-seo.com/datos/indice-ia-2026-12-dominios.csv): los 154 dominios con su tipo, país, número de fuentes y en cuántas preguntas aparecen.
+
+- indice-ia-2026-12-preguntas.csv (https://posicion-seo.com/datos/indice-ia-2026-12-preguntas.csv): las 120 preguntas tal como se hicieron.
+
+Fuente: Índice de visibilidad en IA de Visibla, dic. 2026. https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/
+Para periodistas: los hallazgos listos para citar y el gráfico están en el kit de prensa (https://posicion-seo.com/prensa/).
+
+### Próxima medición
+
+El índice se repite cada trimestre, el primer lunes, con las mismas 120 preguntas. La próxima es el lunes 4 de enero de 2027. Publicaremos aquí la comparación con esta edición.
 
 ## Guías
 

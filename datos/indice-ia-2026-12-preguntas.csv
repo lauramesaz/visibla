@@ -1,0 +1,121 @@
+id_pregunta,ciudad,especialidad,tipo_pregunta,pregunta,fuentes_devueltas
+Q001,Bogotá,cirugia-plastica,mejor,mejor cirujano plástico en Bogotá,18
+Q002,Bogotá,cirugia-plastica,donde,dónde hacerse una mamoplastia de aumento en Bogotá,15
+Q003,Bogotá,cirugia-plastica,cuanto,cuánto cuesta una liposucción en Bogotá,15
+Q004,Bogotá,medicina-estetica,mejor,mejor clínica de medicina estética en Bogotá,17
+Q005,Bogotá,medicina-estetica,donde,dónde aplicarse bótox en Bogotá,18
+Q006,Bogotá,medicina-estetica,cuanto,cuánto cuesta el ácido hialurónico en labios en Bogotá,15
+Q007,Bogotá,odontologia-estetica,mejor,mejor odontólogo estético en Bogotá,17
+Q008,Bogotá,odontologia-estetica,donde,dónde hacerse un diseño de sonrisa en Bogotá,16
+Q009,Bogotá,odontologia-estetica,cuanto,cuánto cuestan las carillas dentales en Bogotá,12
+Q010,Bogotá,dermatologia,mejor,mejor dermatólogo en Bogotá,18
+Q011,Bogotá,dermatologia,donde,dónde tratar el acné con un dermatólogo en Bogotá,6
+Q012,Bogotá,dermatologia,cuanto,cuánto cuesta una consulta con dermatólogo particular en Bogotá,18
+Q013,Bogotá,varices,mejor,mejor especialista en várices en Bogotá,18
+Q014,Bogotá,varices,donde,dónde hacerse escleroterapia en Bogotá,23
+Q015,Bogotá,varices,cuanto,cuánto cuesta una cirugía de várices en Bogotá,17
+Q016,Bogotá,lipedema,mejor,mejor especialista en lipedema en Bogotá,19
+Q017,Bogotá,lipedema,donde,dónde tratan el lipedema en Bogotá,16
+Q018,Bogotá,lipedema,cuanto,cuánto cuesta el tratamiento del lipedema en Bogotá,18
+Q019,Bogotá,fisioterapia,mejor,mejor centro de fisioterapia en Bogotá,19
+Q020,Bogotá,fisioterapia,donde,dónde hacer rehabilitación de rodilla en Bogotá,20
+Q021,Bogotá,fisioterapia,cuanto,cuánto cuesta una sesión de fisioterapia particular en Bogotá,20
+Q022,Bogotá,nutricion,mejor,mejor nutricionista en Bogotá,18
+Q023,Bogotá,nutricion,donde,dónde encontrar un nutricionista para bajar de peso en Bogotá,19
+Q024,Bogotá,nutricion,cuanto,cuánto cuesta una consulta con nutricionista en Bogotá,17
+Q025,Medellín,cirugia-plastica,mejor,mejor cirujano plástico en Medellín,20
+Q026,Medellín,cirugia-plastica,donde,dónde hacerse una mamoplastia de aumento en Medellín,15
+Q027,Medellín,cirugia-plastica,cuanto,cuánto cuesta una liposucción en Medellín,14
+Q028,Medellín,medicina-estetica,mejor,mejor clínica de medicina estética en Medellín,16
+Q029,Medellín,medicina-estetica,donde,dónde aplicarse bótox en Medellín,18
+Q030,Medellín,medicina-estetica,cuanto,cuánto cuesta el ácido hialurónico en labios en Medellín,17
+Q031,Medellín,odontologia-estetica,mejor,mejor odontólogo estético en Medellín,16
+Q032,Medellín,odontologia-estetica,donde,dónde hacerse un diseño de sonrisa en Medellín,18
+Q033,Medellín,odontologia-estetica,cuanto,cuánto cuestan las carillas dentales en Medellín,16
+Q034,Medellín,dermatologia,mejor,mejor dermatólogo en Medellín,19
+Q035,Medellín,dermatologia,donde,dónde tratar el acné con un dermatólogo en Medellín,5
+Q036,Medellín,dermatologia,cuanto,cuánto cuesta una consulta con dermatólogo particular en Medellín,20
+Q037,Medellín,varices,mejor,mejor especialista en várices en Medellín,18
+Q038,Medellín,varices,donde,dónde hacerse escleroterapia en Medellín,17
+Q039,Medellín,varices,cuanto,cuánto cuesta una cirugía de várices en Medellín,17
+Q040,Medellín,lipedema,mejor,mejor especialista en lipedema en Medellín,16
+Q041,Medellín,lipedema,donde,dónde tratan el lipedema en Medellín,21
+Q042,Medellín,lipedema,cuanto,cuánto cuesta el tratamiento del lipedema en Medellín,16
+Q043,Medellín,fisioterapia,mejor,mejor centro de fisioterapia en Medellín,19
+Q044,Medellín,fisioterapia,donde,dónde hacer rehabilitación de rodilla en Medellín,19
+Q045,Medellín,fisioterapia,cuanto,cuánto cuesta una sesión de fisioterapia particular en Medellín,17
+Q046,Medellín,nutricion,mejor,mejor nutricionista en Medellín,18
+Q047,Medellín,nutricion,donde,dónde encontrar un nutricionista para bajar de peso en Medellín,15
+Q048,Medellín,nutricion,cuanto,cuánto cuesta una consulta con nutricionista en Medellín,19
+Q049,Cali,cirugia-plastica,mejor,mejor cirujano plástico en Cali,20
+Q050,Cali,cirugia-plastica,donde,dónde hacerse una mamoplastia de aumento en Cali,16
+Q051,Cali,cirugia-plastica,cuanto,cuánto cuesta una liposucción en Cali,12
+Q052,Cali,medicina-estetica,mejor,mejor clínica de medicina estética en Cali,17
+Q053,Cali,medicina-estetica,donde,dónde aplicarse bótox en Cali,16
+Q054,Cali,medicina-estetica,cuanto,cuánto cuesta el ácido hialurónico en labios en Cali,16
+Q055,Cali,odontologia-estetica,mejor,mejor odontólogo estético en Cali,18
+Q056,Cali,odontologia-estetica,donde,dónde hacerse un diseño de sonrisa en Cali,18
+Q057,Cali,odontologia-estetica,cuanto,cuánto cuestan las carillas dentales en Cali,15
+Q058,Cali,dermatologia,mejor,mejor dermatólogo en Cali,19
+Q059,Cali,dermatologia,donde,dónde tratar el acné con un dermatólogo en Cali,3
+Q060,Cali,dermatologia,cuanto,cuánto cuesta una consulta con dermatólogo particular en Cali,18
+Q061,Cali,varices,mejor,mejor especialista en várices en Cali,18
+Q062,Cali,varices,donde,dónde hacerse escleroterapia en Cali,19
+Q063,Cali,varices,cuanto,cuánto cuesta una cirugía de várices en Cali,19
+Q064,Cali,lipedema,mejor,mejor especialista en lipedema en Cali,16
+Q065,Cali,lipedema,donde,dónde tratan el lipedema en Cali,20
+Q066,Cali,lipedema,cuanto,cuánto cuesta el tratamiento del lipedema en Cali,16
+Q067,Cali,fisioterapia,mejor,mejor centro de fisioterapia en Cali,20
+Q068,Cali,fisioterapia,donde,dónde hacer rehabilitación de rodilla en Cali,19
+Q069,Cali,fisioterapia,cuanto,cuánto cuesta una sesión de fisioterapia particular en Cali,18
+Q070,Cali,nutricion,mejor,mejor nutricionista en Cali,18
+Q071,Cali,nutricion,donde,dónde encontrar un nutricionista para bajar de peso en Cali,18
+Q072,Cali,nutricion,cuanto,cuánto cuesta una consulta con nutricionista en Cali,19
+Q073,Barranquilla,cirugia-plastica,mejor,mejor cirujano plástico en Barranquilla,17
+Q074,Barranquilla,cirugia-plastica,donde,dónde hacerse una mamoplastia de aumento en Barranquilla,16
+Q075,Barranquilla,cirugia-plastica,cuanto,cuánto cuesta una liposucción en Barranquilla,14
+Q076,Barranquilla,medicina-estetica,mejor,mejor clínica de medicina estética en Barranquilla,15
+Q077,Barranquilla,medicina-estetica,donde,dónde aplicarse bótox en Barranquilla,18
+Q078,Barranquilla,medicina-estetica,cuanto,cuánto cuesta el ácido hialurónico en labios en Barranquilla,18
+Q079,Barranquilla,odontologia-estetica,mejor,mejor odontólogo estético en Barranquilla,18
+Q080,Barranquilla,odontologia-estetica,donde,dónde hacerse un diseño de sonrisa en Barranquilla,16
+Q081,Barranquilla,odontologia-estetica,cuanto,cuánto cuestan las carillas dentales en Barranquilla,15
+Q082,Barranquilla,dermatologia,mejor,mejor dermatólogo en Barranquilla,3
+Q083,Barranquilla,dermatologia,donde,dónde tratar el acné con un dermatólogo en Barranquilla,4
+Q084,Barranquilla,dermatologia,cuanto,cuánto cuesta una consulta con dermatólogo particular en Barranquilla,16
+Q085,Barranquilla,varices,mejor,mejor especialista en várices en Barranquilla,20
+Q086,Barranquilla,varices,donde,dónde hacerse escleroterapia en Barranquilla,19
+Q087,Barranquilla,varices,cuanto,cuánto cuesta una cirugía de várices en Barranquilla,19
+Q088,Barranquilla,lipedema,mejor,mejor especialista en lipedema en Barranquilla,13
+Q089,Barranquilla,lipedema,donde,dónde tratan el lipedema en Barranquilla,19
+Q090,Barranquilla,lipedema,cuanto,cuánto cuesta el tratamiento del lipedema en Barranquilla,15
+Q091,Barranquilla,fisioterapia,mejor,mejor centro de fisioterapia en Barranquilla,18
+Q092,Barranquilla,fisioterapia,donde,dónde hacer rehabilitación de rodilla en Barranquilla,17
+Q093,Barranquilla,fisioterapia,cuanto,cuánto cuesta una sesión de fisioterapia particular en Barranquilla,19
+Q094,Barranquilla,nutricion,mejor,mejor nutricionista en Barranquilla,17
+Q095,Barranquilla,nutricion,donde,dónde encontrar un nutricionista para bajar de peso en Barranquilla,18
+Q096,Barranquilla,nutricion,cuanto,cuánto cuesta una consulta con nutricionista en Barranquilla,15
+Q097,Pereira,cirugia-plastica,mejor,mejor cirujano plástico en Pereira,17
+Q098,Pereira,cirugia-plastica,donde,dónde hacerse una mamoplastia de aumento en Pereira,18
+Q099,Pereira,cirugia-plastica,cuanto,cuánto cuesta una liposucción en Pereira,13
+Q100,Pereira,medicina-estetica,mejor,mejor clínica de medicina estética en Pereira,18
+Q101,Pereira,medicina-estetica,donde,dónde aplicarse bótox en Pereira,16
+Q102,Pereira,medicina-estetica,cuanto,cuánto cuesta el ácido hialurónico en labios en Pereira,19
+Q103,Pereira,odontologia-estetica,mejor,mejor odontólogo estético en Pereira,18
+Q104,Pereira,odontologia-estetica,donde,dónde hacerse un diseño de sonrisa en Pereira,18
+Q105,Pereira,odontologia-estetica,cuanto,cuánto cuestan las carillas dentales en Pereira,16
+Q106,Pereira,dermatologia,mejor,mejor dermatólogo en Pereira,19
+Q107,Pereira,dermatologia,donde,dónde tratar el acné con un dermatólogo en Pereira,10
+Q108,Pereira,dermatologia,cuanto,cuánto cuesta una consulta con dermatólogo particular en Pereira,19
+Q109,Pereira,varices,mejor,mejor especialista en várices en Pereira,18
+Q110,Pereira,varices,donde,dónde hacerse escleroterapia en Pereira,27
+Q111,Pereira,varices,cuanto,cuánto cuesta una cirugía de várices en Pereira,18
+Q112,Pereira,lipedema,mejor,mejor especialista en lipedema en Pereira,16
+Q113,Pereira,lipedema,donde,dónde tratan el lipedema en Pereira,23
+Q114,Pereira,lipedema,cuanto,cuánto cuesta el tratamiento del lipedema en Pereira,15
+Q115,Pereira,fisioterapia,mejor,mejor centro de fisioterapia en Pereira,18
+Q116,Pereira,fisioterapia,donde,dónde hacer rehabilitación de rodilla en Pereira,19
+Q117,Pereira,fisioterapia,cuanto,cuánto cuesta una sesión de fisioterapia particular en Pereira,16
+Q118,Pereira,nutricion,mejor,mejor nutricionista en Pereira,19
+Q119,Pereira,nutricion,donde,dónde encontrar un nutricionista para bajar de peso en Pereira,19
+Q120,Pereira,nutricion,cuanto,cuánto cuesta una consulta con nutricionista en Pereira,18

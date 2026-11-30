@@ -27,6 +27,7 @@ Visibla ofrece dos planes, los dos de 90 días y con precio fijo publicado en ht
 - [Plan SEO de 90 días para clínicas, con precios](https://posicion-seo.com/plan-seo/): solo SEO $500.000 el primer mes y $300.000 los meses 2 y 3 ($1.100.000 en total); SEO + gestión de Google Ads $1.500.000 el primer mes y $900.000 los meses 2 y 3 ($3.300.000 en total; pesos colombianos; la inversión en anuncios va aparte).
 - [Quiénes somos](https://posicion-seo.com/quienes-somos/): Visibla es una agencia colombiana de SEO para clínicas fundada por Laura Mesa. Quién está detrás, cómo trabajamos con agentes de IA y con qué clínicas.
 - [Contacto](https://posicion-seo.com/contacto/): Escríbele a Visibla, agencia SEO para clínicas en Colombia, por WhatsApp al 315 381 1567: diagnóstico gratis de tu web, tu ficha de Google y tus reseñas.
+- [Kit de prensa](https://posicion-seo.com/prensa/): Kit de prensa de Visibla: los 5 hallazgos del Índice de visibilidad en IA de clínicas en Colombia (dic. 2026), cómo citarlo y un gráfico libre para usar con crédito.
 
 ## Servicios y casos
 
@@ -64,6 +65,21 @@ Visibla ofrece dos planes, los dos de 90 días y con precio fijo publicado en ht
 - [¿Cuánto cuesta?](https://posicion-seo.com/#preguntas)
 
 Respuestas completas, servicios y casos con sus preguntas frecuentes: https://posicion-seo.com/llms-full.txt
+
+## Estudios y datos abiertos de Visibla
+
+- [Índice de visibilidad en IA de clínicas en Colombia 2026](https://posicion-seo.com/indice-visibilidad-ia-clinicas-colombia/): Hicimos 120 preguntas de compra sobre clínicas en Bogotá, Medellín, Cali, Barranquilla y Pereira al buscador web que usa un asistente de IA y anotamos las 2.029 fuentes que devolvió: 82 de cada 100 fueron directorios y menos de 1 fue la web propia de una clínica colombiana.
+
+## Guías por tema (páginas madre)
+
+- [Google Maps y reseñas para clínicas: todas las guías](https://posicion-seo.com/blog/tema/google-maps-y-resenas/): Para muchos pacientes, la ficha de Google es lo primero que ven de una clínica: dirección, horario, fotos y reseñas. Estas guías de Visibla explican cómo crear y verificar la ficha, qué poner en cada campo, cómo pedir reseñas dentro de las reglas de Google y cómo responder una reseña negativa sin revelar datos del paciente.
+- [SEO local y técnico para clínicas: todas las guías](https://posicion-seo.com/blog/tema/seo-local/): El SEO local decide si tu clínica aparece cuando alguien busca su especialidad cerca o en su ciudad. Estas guías de Visibla cubren qué pesa en esa decisión, cómo usar los directorios médicos, qué datos estructurados poner, por qué importa la velocidad en el celular y los errores más comunes. En el Índice de visibilidad en IA de Visibla (30-nov-2026), los directorios fueron el 81,8 % de las fuentes que devolvió el buscador de la IA.
+- [Tu clínica en ChatGPT y la IA: guías y datos](https://posicion-seo.com/blog/tema/ia-y-buscadores/): ChatGPT, Gemini y Perplexity buscan en internet antes de nombrar una clínica. Estas guías de Visibla explican qué leen, qué pasos sirven y qué exigirle a quien vende «posicionamiento en IA». El Índice de visibilidad en IA de Visibla (30-nov-2026, 120 preguntas) encontró que solo el 0,9 % de las fuentes que devuelve el buscador de la IA son webs de clínicas colombianas.
+- [Medición y resultados del SEO de tu clínica: todas las guías](https://posicion-seo.com/blog/tema/medicion-y-resultados/): El SEO de una clínica se juzga en pacientes que escriben, no en visitas. Estas guías de Visibla explican qué mirar en Search Console, cómo contar los clics a WhatsApp, cuánto vale un paciente nuevo, cuánto tarda el SEO y qué pedirle a una agencia antes y después de contratarla, con las cifras reales de la web de Visibla.
+- [Contenido y blog para clínicas: todas las guías](https://posicion-seo.com/blog/tema/contenido-y-blog/): Google le exige más a una web de salud que a una tienda, porque lo que dice puede afectar a alguien. Estas guías de Visibla explican cómo armar la página de cada tratamiento, cómo elegir temas de blog con las preguntas que ya llegan por WhatsApp, qué significa YMYL y qué tarea va en Instagram y cuál en Google.
+- [Normas y ética para la web de tu clínica: todas las guías](https://posicion-seo.com/blog/tema/normas-y-etica/): En Colombia, la publicidad de una clínica tiene reglas propias: la Ley 23 de 1981, el Estatuto del Consumidor y la guía de influenciadores de la SIC, entre otras. Estas guías de Visibla explican qué se puede publicar, qué autorización piden las fotos de antes y después y qué exige la ley de habeas data a los formularios de tu web.
+- [SEO por especialidad: todas las guías](https://posicion-seo.com/blog/tema/seo-por-especialidad/): Un paciente de fisioterapia no busca igual que una paciente de medicina estética. Estas guías de Visibla explican, especialidad por especialidad, qué escribe el paciente en Google, qué páginas necesita tu web y qué cuidar en la ficha. En el Índice de visibilidad en IA de Visibla (30-nov-2026), en nutrición y dermatología el buscador de la IA no devolvió ni una web de clínica colombiana.
+- [SEO de clínicas por ciudad: todas las guías](https://posicion-seo.com/blog/tema/seo-por-ciudad/): Los pacientes buscan clínica por barrio, por municipio y a veces desde otro país. Estas guías de Visibla explican cómo trabajar el SEO de tu clínica en Medellín, Bucaramanga y Cartagena, y cómo atender al paciente extranjero, sin inventar zonas que no atiendes. En el Índice de visibilidad en IA de Visibla (30-nov-2026), Barranquilla fue la única de 5 ciudades donde el buscador de la IA no devolvió ninguna web de clínica colombiana.
 
 ## Guías
 
