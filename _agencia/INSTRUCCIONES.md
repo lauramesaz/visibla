@@ -120,6 +120,8 @@ Cada artículo es `_agencia/articulos/<slug>.html`:
 - Nunca borrar artículos. Si uno queda viejo o flojo: mejorar contenido, cambiar `modificado` a hoy, mantener slug.
 - Cambiar `modificado` SOLO si hubo un cambio real de contenido.
 
+> **Desde el 1-dic-2026 el ritmo de la semana y la REGLA DEL DATO PROPIO están en `_agencia/RUTINA.md` (manda sobre los días que nombran las secciones 8, 9 y 10).** Lo que dicen estas secciones sobre CÓMO mejorar, reforzar y enlazar sigue vigente.
+
 ## 8. Días de mejora (martes y jueves; también el miércoles 11-nov)
 
 Desde el 9-nov-2026 la agencia publica UNA guía nueva por semana (el lunes) y dedica el resto de la semana a mejorar, reforzar y enlazar lo que ya existe: un sitio nuevo crece más rápido si cada página es más útil que si hay más páginas. Hay 10 guías esperando que Google las guarde.

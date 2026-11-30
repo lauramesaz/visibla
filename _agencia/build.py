@@ -19,6 +19,8 @@ Salida (no editar a mano, se regenera):
   404.html                 página de "no encontrada" (GitHub Pages la sirve desde la raíz)
   index.html               bloque "Guías" entre <!--BLOG:INICIO--> y <!--BLOG:FIN-->
   sitemap.xml, robots.txt (con los robots de buscadores e IA), llms.txt y llms-full.txt
+  blog/tema/<tema>/index.html   página madre de cada tema (sale de _agencia/temas-madre.json; ver cargar_madres)
+  /<slug>/index.html       estudios propios (_agencia/estudios/<slug>.html, misma cabecera que una guía; ver cargar_estudios)
 
 Uso: python3 _agencia/build.py
 """
@@ -28,6 +30,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTES = RAIZ / "_agencia" / "articulos"
+ESTUDIOS = RAIZ / "_agencia" / "estudios"
+MADRES_JSON = RAIZ / "_agencia" / "temas-madre.json"
 INSTITUCIONAL = RAIZ / "_agencia" / "institucional"
 DOMINIO = "https://posicion-seo.com"
 ORG_ID = DOMINIO + "/#org"
@@ -66,6 +70,8 @@ VENTA = {
     "seo-clinica-vascular": "/seo-medicos/",
     "turismo-medico-seo": "/seo-cirujanos-plasticos/",
     "perfil-empresa-google-clinica": "/seo-medicos/",
+    # 30-nov-2026 (ronda 2): estudio propio
+    "indice-visibilidad-ia-clinicas-colombia": "/posicionamiento-chatgpt-clinicas/",
 }
 PILAR = "seo-para-clinicas"
 
@@ -115,9 +121,9 @@ def e(t):
     return html.escape(str(t), quote=True)
 
 
-def cargar():
+def cargar(carpeta=FUENTES):
     arts = []
-    for p in sorted(FUENTES.glob("*.html")):
+    for p in sorted(carpeta.glob("*.html")) if carpeta.exists() else []:
         txt = p.read_text(encoding="utf-8")
         m = re.match(r"\s*<!--(.*?)-->(.*)", txt, re.S)
         if not m:
@@ -130,6 +136,8 @@ def cargar():
         if faltan:
             sys.exit(f"ERROR {p.name}: faltan campos {faltan}")
         cab["slug"] = p.stem
+        if carpeta != FUENTES:
+            cab["ruta"] = f"/{p.stem}/"  # estudios: URL en la raíz, no en /blog/
         cab.setdefault("modificado", cab["fecha"])
         cab["cuerpo"] = m.group(2).strip()
         if cab["fecha"] > date.today().isoformat():
@@ -308,8 +316,18 @@ def caja_autora():
 </aside>"""
 
 
+def ruta_de(a):
+    return a.get("ruta") or f"/blog/{a['slug']}/"
+
+
+MADRES = {}  # categoría -> página madre (la llena main desde temas-madre.json)
+
+
 def pagina_articulo(a, todos):
-    url = f"{DOMINIO}/blog/{a['slug']}/"
+    ruta = ruta_de(a)
+    url = DOMINIO + ruta
+    estudio = "ruta" in a
+    madre = MADRES.get(a["categoria"]) if not estudio else None
     cuerpo, indice = toc(a["cuerpo"])
     cuerpo = insertar_cta(cuerpo, a)
     faq = a.get("faq") or []
@@ -318,7 +336,7 @@ def pagina_articulo(a, todos):
     rel = pilar + [b for b in todos if b["slug"] not in (a["slug"], PILAR) and b["categoria"] == a["categoria"]]
     rel += [b for b in todos if b["slug"] != a["slug"] and b not in rel]
     rel = rel[:3]
-    img = portada(f"blog/{a['slug']}/portada.jpg", a["titulo"], a["categoria"])
+    img = portada(ruta.strip("/") + "/portada.jpg", a["titulo"], a.get("kicker") or a["categoria"])
     if AUTORA:
         autor = {"@type": "Person", "@id": DOMINIO + "/quienes-somos/#" + AUTORA["id"], "name": AUTORA["nombre"],
                  "url": DOMINIO + "/quienes-somos/", "jobTitle": AUTORA["cargo"], "worksFor": {"@id": ORG_ID}}
@@ -326,18 +344,34 @@ def pagina_articulo(a, todos):
     else:
         autor, firma = {"@type": "Organization", "name": "Equipo Visibla", "url": DOMINIO + "/"}, "Equipo Visibla"
 
+    if estudio:
+        migas = [("Inicio", DOMINIO + "/"), (a["titulo"], url)]
+    else:
+        migas = [("Inicio", DOMINIO + "/"), ("Guías", DOMINIO + "/blog/")]
+        if madre:
+            migas.append((madre["nombre"], DOMINIO + madre["ruta"]))
+        migas.append((a["titulo"], url))
     esquemas = [
-        {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["titulo"],
+        {"@context": "https://schema.org", "@type": a.get("schema_tipo", "BlogPosting"), "headline": a["titulo"],
          "description": a["meta"], "datePublished": a["fecha"], "dateModified": a["modificado"],
          "inLanguage": "es-CO", "mainEntityOfPage": url,
          "author": autor, "publisher": ORG,
          "image": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630},
          "about": a.get("keyword", a["categoria"])},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": DOMINIO + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Guías", "item": DOMINIO + "/blog/"},
-            {"@type": "ListItem", "position": 3, "name": a["titulo"], "item": url}]},
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(migas, 1)]},
     ]
+    if madre:
+        esquemas[0]["isPartOf"] = {"@type": "CollectionPage", "@id": DOMINIO + madre["ruta"], "name": madre["nombre"]}
+    if a.get("dataset"):
+        ds = dict(a["dataset"])
+        ds.update({"@context": "https://schema.org", "@type": "Dataset", "url": url, "creator": ORG, "publisher": ORG,
+                   "inLanguage": "es-CO", "isAccessibleForFree": True, "dateModified": a["modificado"],
+                   "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": DOMINIO + d["u"],
+                                     "name": d["t"]} for d in ds.pop("archivos", [])]})
+        esquemas[0]["mainEntity"] = {"@id": url + "#datos"}
+        ds["@id"] = url + "#datos"
+        esquemas.append(ds)
     if faq:
         esquemas.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
@@ -358,12 +392,19 @@ def pagina_articulo(a, todos):
     if rel:
         rel_html = '<section class="rel wrap"><div class="mono">Sigue leyendo</div><div class="grid">' + "".join(tarjeta(b) for b in rel) + "</div></section>"
 
+    if estudio:
+        migas_html = f'<a href="/">Inicio</a> / {e(a.get("kicker") or "Estudio Visibla")}'
+    else:
+        migas_html = '<a href="/">Inicio</a> / <a href="/blog/">Guías</a> / ' + (
+            f'<a href="{madre["ruta"]}">{e(a["categoria"])}</a>' if madre else e(a["categoria"]))
+    parte = (f'<p class="siguiente">Esta guía es parte de <a href="{madre["ruta"]}">{e(madre["nombre"])}</a>, '
+             f'la página que reúne todas las guías del tema con su lista de chequeo.</p>') if madre else ""
     return cabeza(a["titulo"] + " | Visibla", a["meta"], url, extra, img) + NAV.format(
         wa=wa(f"Hola Visibla, estoy leyendo la guía «{a['titulo']}» y quiero hablar con ustedes")) + f"""
 <header class="art-head grain">
   <div class="blob b1"></div><div class="blob b2"></div><div class="frost"></div>
   <div class="art-head-in">
-    <div class="crumbs mono"><a href="/">Inicio</a> / <a href="/blog/">Guías</a> / {e(a['categoria'])}</div>
+    <div class="crumbs mono">{migas_html}</div>
     <h1>{e(a['titulo'])}</h1>
     <p class="lead">{e(a['resumen'])}</p>
     <div class="meta mono">{firma} · {fecha_larga(a['fecha'])}{act} · {a['lectura']} min de lectura</div>
@@ -376,6 +417,7 @@ def pagina_articulo(a, todos):
   </article>
   {faq_html}
   {caja_autora()}
+  {parte}
   {siguiente_paso(a)}
   {cta_box(a, "Hagamos visible tu clínica.", "Una conversación corta por WhatsApp: revisamos tu web, tu ficha de Google y tus reseñas, y te decimos por dónde empezar.", "Escribir por WhatsApp")}
   {fuentes_html}
@@ -390,7 +432,7 @@ def pagina_articulo(a, todos):
 
 
 def tarjeta(a):
-    return f"""<a class="post" href="/blog/{a['slug']}/" data-cat="{e(a['categoria'])}">
+    return f"""<a class="post" href="{ruta_de(a)}" data-cat="{e(a['categoria'])}">
   <span class="chip">{e(a['categoria'])}</span>
   <h3>{e(a['titulo'])}</h3>
   <p>{e(a['resumen'])}</p>
@@ -406,6 +448,10 @@ def pagina_listado(arts):
                "url": url, "inLanguage": "es-CO",
                "blogPost": [{"@type": "BlogPosting", "headline": a["titulo"], "url": f"{DOMINIO}/blog/{a['slug']}/",
                              "datePublished": a["fecha"]} for a in arts[:30]]}
+    temas_html = ""
+    if MADRES:
+        temas_html = ('<h2 class="lp-k mono" style="margin-bottom:14px">Guías por tema</h2>\n  <div class="tabs">' + "".join(
+            f'<a class="tab" href="{m["ruta"]}">{e(m["nombre"])}</a>' for m in MADRES.values()) + "</div>")
     titulo = "Guías de SEO para clínicas en Colombia | Visibla"
     meta = "Guías prácticas para que tu clínica aparezca en Google: ficha de Google, reseñas, contenido médico, medición y más. Escritas para dueños de clínicas."
     return cabeza(titulo, meta, url, ld(esquema)) + NAV.format(wa=wa("Hola Visibla, vengo de las guías de SEO para clínicas y quiero hablar con ustedes")) + f"""
@@ -422,6 +468,7 @@ def pagina_listado(arts):
     <span><b>¿Cómo está la web de tu clínica?</b> Mídela en menos de un minuto: velocidad en celular y SEO técnico, con datos de Google.</span>
     <span class="btn">Hacer el diagnóstico gratis <span class="ar">→</span></span>
   </a>
+  {temas_html}
   <h2 class="lp-k mono" style="margin-bottom:14px">Todas las guías de SEO para clínicas</h2>
   <div class="tabs" id="tabs">{chips}</div>
   <div class="grid" id="posts">
@@ -437,6 +484,83 @@ document.getElementById('tabs').addEventListener('click',ev=>{{
   document.querySelectorAll('#posts .post').forEach(p=>p.style.display=(!b.dataset.c||p.dataset.cat===b.dataset.c)?'':'none');
 }});
 </script>
+</body>
+</html>
+"""
+
+
+def cargar_madres():
+    """Páginas madre por tema: _agencia/temas-madre.json, una por categoría de guía.
+    Cada una: {"slug", "categoria" (igual a la de las guías), "nombre", "titulo", "meta", "h1", "sub", "encorto",
+    "fecha", "modificado", "chequeo": [{"slug": guía, "accion": "qué revisar, en una frase"}], "estudios": [slugs]}.
+    Todas las guías de esa categoría salen solas en la madre; cada guía enlaza de vuelta a su madre (migas y al final)."""
+    if not MADRES_JSON.exists():
+        return []
+    out = json.loads(MADRES_JSON.read_text(encoding="utf-8"))
+    for m in out:
+        faltan = [c for c in ("slug", "categoria", "nombre", "titulo", "meta", "h1", "encorto", "fecha") if not m.get(c)]
+        if faltan:
+            sys.exit(f"ERROR temas-madre.json ({m.get('slug')}): faltan campos {faltan}")
+        m["ruta"] = f"/blog/tema/{m['slug']}/"
+        m.setdefault("modificado", m["fecha"])
+    return out
+
+
+def pagina_madre(m, arts, estudios):
+    url = DOMINIO + m["ruta"]
+    hijas = [a for a in arts if a["categoria"] == m["categoria"]]
+    por_slug = {a["slug"]: a for a in hijas}
+    est = [x for x in estudios if x["slug"] in (m.get("estudios") or [])]
+    items = [c for c in m.get("chequeo") or [] if c["slug"] in por_slug]
+    img = portada(m["ruta"].strip("/") + "/portada.jpg", m["h1"], "Guías por tema")
+    esquemas = [
+        {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url, "name": m["h1"], "url": url,
+         "description": m["encorto"], "inLanguage": "es-CO", "dateModified": m["modificado"], "publisher": ORG,
+         "isPartOf": {"@type": "Blog", "@id": DOMINIO + "/blog/", "name": "Guías de SEO para clínicas · Visibla"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(hijas) + len(est), "itemListElement": [
+             {"@type": "ListItem", "position": i, "url": DOMINIO + ruta_de(a), "name": a["titulo"]}
+             for i, a in enumerate(est + hijas, 1)]}},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": DOMINIO + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Guías", "item": DOMINIO + "/blog/"},
+            {"@type": "ListItem", "position": 3, "name": m["nombre"], "item": url}]}]
+    chequeo = ""
+    if items:
+        chequeo = (f'<h2>Lista de chequeo: {e(m["nombre"])}</h2>\n<p>Una tarea por guía, en el orden en que conviene revisarlas. '
+                   'Si ya la tienes resuelta, pasa a la siguiente; si no, la guía explica cómo hacerla.</p>\n<ol>' + "".join(
+                       f'<li>{e(c["accion"])} <a href="{ruta_de(por_slug[c["slug"]])}">{e(por_slug[c["slug"]]["titulo"])}</a>.</li>'
+                       for c in items) + "</ol>")
+    est_html = ""
+    if est:
+        est_html = ("<h2>Datos propios de Visibla sobre este tema</h2>\n" + "".join(
+            f'<p><a href="{ruta_de(x)}"><strong>{e(x["titulo"])}</strong></a>. {e(x["resumen"])}</p>' for x in est))
+    otras = [x for x in MADRES.values() if x["slug"] != m["slug"]]
+    otras_html = ('<h2>Otros temas</h2>\n<p>' + " · ".join(f'<a href="{x["ruta"]}">{e(x["nombre"])}</a>' for x in otras) + "</p>") if otras else ""
+    sub = f'<p class="lead">{e(m["sub"])}</p>' if m.get("sub") else ""
+    tarjetas = "".join(tarjeta(a) for a in est + hijas)
+    return cabeza(m["titulo"], m["meta"], url, "\n".join(ld(x) for x in esquemas), img, "website") + NAV.format(
+        wa=wa(f"Hola Visibla, estoy leyendo las guías de «{m['nombre']}» y quiero hablar con ustedes")) + f"""
+<header class="art-head grain">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="frost"></div>
+  <div class="art-head-in">
+    <div class="crumbs mono"><a href="/">Inicio</a> / <a href="/blog/">Guías</a> / {e(m['nombre'])}</div>
+    <h1>{e(m['h1'])}</h1>
+    {sub}
+    <div class="meta mono">Visibla · {len(hijas)} guías · Actualizado el {fecha_larga(m['modificado'])}</div>
+  </div>
+</header>
+<main class="art">
+  <article class="prosa">
+<p class="nota"><strong>En corto:</strong> {e(m['encorto'])}</p>
+{chequeo}
+{est_html}
+{otras_html}
+  </article>
+</main>
+<section class="rel wrap"><div class="mono">Todas las guías de este tema</div><div class="grid">{tarjetas}</div></section>
+{FOOTER.format(anio=date.today().year)}
+{BARRA}
+{JS}
 </body>
 </html>
 """
@@ -535,6 +659,7 @@ def pagina_institucional(d):
 
 
 INST = []  # páginas institucionales cargadas (las llena main)
+ESTUDIOS_CARGADOS = []  # estudios propios (los llena main)
 
 
 def enlaces_footer(pags):
@@ -549,7 +674,8 @@ def enlaces_footer(pags):
     cols.append(f'<div><div class="mono">Precios</div><a href="{PLAN_SEO[0]}">{PLAN_SEO[1]}</a></div>')
     if INST:
         cols.append('<div><div class="mono">Visibla</div>' + "".join(
-            f'<a href="{d["ruta"]}">{e(d["corto"])}</a>' for d in INST) + '<a href="/blog/">Guías</a></div>')
+            f'<a href="{d["ruta"]}">{e(d["corto"])}</a>' for d in INST) + '<a href="/blog/">Guías</a>' + "".join(
+            f'<a href="{x["ruta"]}">{e(x.get("corto") or x["titulo"])}</a>' for x in ESTUDIOS_CARGADOS) + "</div>")
     return f'<div class="wrap foot-links">{"".join(cols)}</div>' if cols else ""
 
 
@@ -618,7 +744,7 @@ def faq_inicio():
     return []
 
 
-def llms_full(pags, arts):
+def llms_full(pags, arts, estudios=()):
     out = ["# Visibla · versión completa para asistentes de IA\n",
            "> Agencia de SEO con agentes de IA para clínicas y médicos en Colombia. Marca: Visibla. Web: https://posicion-seo.com "
            "(el dominio no es el nombre de la marca). Fundadora: Laura Mesa. Contacto: WhatsApp +57 315 381 1567. "
@@ -642,6 +768,8 @@ def llms_full(pags, arts):
             for f in p.get("faq") or []:
                 bloque.append(f"- {f['q']} {sin_cifras(f['a'])}")
             out.append("\n".join(bloque) + "\n")
+    for x in estudios:
+        out.append(f"## {x['titulo']} ({DOMINIO}{x['ruta']})\n\n{x['resumen']}\n\n" + texto_plano(x["cuerpo"]) + "\n")
     out.append("## Guías\n")
     for a in arts:
         bloque = [f"### {a['titulo']}", f"URL: {DOMINIO}/blog/{a['slug']}/", a["resumen"]]
@@ -671,9 +799,16 @@ def sobre_visibla(pags):
 
 
 def main():
-    global FOOTER, INST
+    global FOOTER, INST, ESTUDIOS_CARGADOS
     import paginas
     arts = cargar()
+    estudios = cargar(ESTUDIOS)
+    ESTUDIOS_CARGADOS = estudios
+    madres = cargar_madres()
+    MADRES.update({m["categoria"]: m for m in madres})
+    sin_madre = sorted({a["categoria"] for a in arts} - set(MADRES))
+    if madres and sin_madre:
+        print(f"aviso: categorías sin página madre en temas-madre.json: {sin_madre}")
     INST = cargar_institucional()
     previas = paginas.cargar(RAIZ)
     RUTAS_VENTA.update({p["ruta"]: ("SEO para " + p["corto"].lower()) if p["tipo"] == "especialidad" and p.get("corto")
@@ -683,6 +818,14 @@ def main():
         d = RAIZ / "blog" / a["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(pagina_articulo(a, arts), encoding="utf-8")
+    for x in estudios:
+        d = RAIZ / x["slug"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(pagina_articulo(x, arts), encoding="utf-8")
+    for m in madres:
+        d = RAIZ / m["ruta"].strip("/")
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(pagina_madre(m, arts, estudios), encoding="utf-8")
     (RAIZ / "blog" / "index.html").write_text(pagina_listado(arts), encoding="utf-8")
     for d in INST:
         (RAIZ / d["slug"]).mkdir(parents=True, exist_ok=True)
@@ -705,6 +848,8 @@ def main():
     ult = max([a["modificado"] for a in arts] or [hoy])
     urls = [(f"{DOMINIO}/", ult), (f"{DOMINIO}/blog/", ult)] + [(f"{DOMINIO}/blog/{a['slug']}/", a["modificado"]) for a in arts] + \
         [(DOMINIO + p["ruta"], p["modificado"]) for p in pags] + [(DOMINIO + d["ruta"], d["modificado"]) for d in INST] + \
+        [(DOMINIO + x["ruta"], x["modificado"]) for x in estudios] + \
+        [(DOMINIO + m["ruta"], max([m["modificado"]] + [a["modificado"] for a in arts if a["categoria"] == m["categoria"]])) for m in madres] + \
         [(f"{DOMINIO}/diagnostico/", ult), (DOMINIO + PLAN_SEO[0], PLAN_SEO[2])]
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -729,10 +874,15 @@ def main():
         "".join(f"- [{p['h1']}]({DOMINIO}{p['ruta']}): {p.get('encorto') or p['meta']}\n" for p in pags) +
         "\n## Preguntas frecuentes\n\n" + "".join(f"- [{q}]({DOMINIO}/#preguntas)\n" for q, _ in faq_inicio()) +
         f"\nRespuestas completas, servicios y casos con sus preguntas frecuentes: {DOMINIO}/llms-full.txt\n" +
+        ("\n## Estudios y datos abiertos de Visibla\n\n" + "".join(f"- [{x['titulo']}]({DOMINIO}{x['ruta']}): {x['resumen']}\n" for x in estudios)
+         if estudios else "") +
+        ("\n## Guías por tema (páginas madre)\n\n" + "".join(f"- [{m['h1']}]({DOMINIO}{m['ruta']}): {m['encorto']}\n" for m in madres)
+         if madres else "") +
         "\n## Guías\n\n" +
         "".join(f"- [{a['titulo']}]({DOMINIO}/blog/{a['slug']}/): {a['resumen']}\n" for a in arts), encoding="utf-8")
-    (RAIZ / "llms-full.txt").write_text(llms_full(pags, arts), encoding="utf-8")
-    print(f"OK · {len(arts)} artículos · {len(pags)} páginas · {len(INST)} institucionales · sitemap con {len(urls)} URLs")
+    (RAIZ / "llms-full.txt").write_text(llms_full(pags, arts, estudios), encoding="utf-8")
+    print(f"OK · {len(arts)} artículos · {len(estudios)} estudios · {len(madres)} madres · {len(pags)} páginas · "
+          f"{len(INST)} institucionales · sitemap con {len(urls)} URLs")
 
 
 if __name__ == "__main__":

@@ -1,3 +1,5 @@
+> **Reemplazado el 30-nov-2026 por `_agencia/RUTINA.md`.** Desde entonces la rutina de la nube solo dice «lee `_agencia/RUTINA.md` y síguelo». Esta copia queda como historia.
+
 # Prompt de la rutina diaria (nube)
 
 > Copia exacta de lo que corre en claude.ai/code/routines (trig_01LA1wMLhamjQsTsD5jL4tEh, "Visibla · 1 guía nueva + mejoras, refuerzo y enlazado (L-V)", lunes a viernes 8:00 Colombia, cron `0 13 * * 1-5` en UTC, modelo claude-sonnet-5-5, entorno env_016wZweHUZQg7NbBfxK2rsoo, repo lauramesaz/visibla). Si se cambia allá, actualizar aquí.
