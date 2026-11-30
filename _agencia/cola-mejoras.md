@@ -51,6 +51,7 @@ Leer cada norma citada en la fuente oficial (funcionpublica.gov.co, secretariase
 ## E. Páginas de venta (miércoles, desde el 18-nov)
 
 Solo textos de `_agencia/paginas/<slug>.json`: FAQ y párrafos. Nunca precios, estructura, diseño ni el orden de los bloques. Saltar la página si su `modificado` es de los últimos 30 días.
+Excepción (29-nov-2026): esa noche se agregó a casi todas las páginas solo el bloque «En corto» (campo `encorto`) y su `modificado` quedó en 2026-11-29. Ese cambio NO cuenta para la regla de los 30 días: para saltar o no una página, mira la fecha de su mejora anterior en `registro.md`. El `encorto` se puede ajustar si la mejora cambia el enfoque de la página, pero no se borra.
 En cada una: respuesta directa en las 2 primeras frases, FAQ con las búsquedas reales que el mapa le asigna, 1 o 2 enlaces a guías que la apoyen, y lo que diga `hechos.md` del caso relacionado (sin cifras que no estén ahí).
 
 19. [hecho 2026-11-13 · a mano, plan orgánico · sin notas de Juez ni Policía] seo-cirujanos-plasticos · 4 preguntas nuevas, 2 secciones (SEO/Instagram/Google Ads y qué revisar antes de contratar) y enlaces a capilares, médicos y Medellín. No tocar antes del 4-dic.
