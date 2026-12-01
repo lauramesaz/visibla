@@ -781,11 +781,12 @@ Lo que dicen OpenAI y Google sobre cómo eligen qué clínica nombrar, los 7 pas
 
 ### Ideas de blog para clínicas: 30 temas y cómo elegirlos
 URL: https://posicion-seo.com/blog/ideas-blog-clinicas/
-Tu equipo responde cada semana las mismas preguntas por WhatsApp. Con un filtro de cinco preguntas sabes cuáles merecen artículo, y hay 30 temas listos por especialidad.
+Tu equipo responde cada semana las mismas preguntas por WhatsApp. Un filtro de cinco preguntas separa las que merecen artículo, y el índice de Visibla muestra con qué preguntas la IA cita webs de clínicas.
 - ¿Cuántos artículos necesito para que el blog empiece a dar resultado? No hay un número que Google exija. Lo que se nota es la constancia y que cada artículo responda una pregunta que alguien busca. Empieza con diez que pasen el filtro de cinco preguntas antes de pensar en treinta.
 - ¿Puedo escribir sobre el caso real de un paciente? Solo con su autorización explícita. La Ley 1581 de 2012 cuenta los datos relativos a la salud como datos sensibles, y su tratamiento está prohibido salvo excepciones como la autorización explícita del titular. Pide ese permiso por escrito y guárdalo antes de publicar.
 - ¿Cómo evito que dos artículos de mi blog compitan por la misma búsqueda? Antes de escribir, busca en Google site:tuclinica.com seguido del tema y revisa en Search Console qué página ya recibe esa búsqueda. Si ya existe una, mejórala en lugar de escribir otra.
 - ¿Tengo que publicar todos los días? No. Un ritmo diario se puede sostener cuando hay un equipo y una revisión médica detrás, pero no es requisito. Con dos artículos al mes, revisados por alguien que sabe del tema, en un año tienes 24 guías.
+- ¿Qué preguntas de pacientes citan más a la web de una clínica? En la medición de Visibla del 30 de noviembre de 2026, las webs propias de clínicas y médicos colombianos salieron en 7 de 40 preguntas del tipo «dónde hacerse…» y en 4 de 40 del tipo «cuánto cuesta…», frente a 2 de 40 en las de «mejor…». Es una sola medición, así que sirve de orientación para elegir temas.
 - ¿Puedo usar inteligencia artificial para escribir los artículos? Sí, si el resultado es útil y lo revisa alguien que sabe del tema antes de publicar. Las políticas de spam de Google castigan generar muchas páginas con la finalidad principal de manipular el posicionamiento, sin importar cómo se crearon. Lo explicamos en la guía de contenido con IA y Google.
 
 ### SEO para clínicas en Bucaramanga y su área metropolitana

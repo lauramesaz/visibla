@@ -6,6 +6,9 @@
 
 ## Activas
 
+- 2026-12-01 · Redactor · Antítesis y negaciones de corrección otra vez (5 en una guía mejorada; reaparece multa del 27-oct, 11-nov y 24-nov) · "no un número de búsquedas" / "Ejemplo inventado, no es un cliente" · Decir solo la parte afirmativa ("Ejemplo inventado, sin ningún cliente detrás").
+- 2026-12-01 · Redactor · "sí" enfático en resumen y H2 para decir qué fuente cita a las clínicas (reaparece multa del 27-oct, 16 y 30-nov) · "qué preguntas de pacientes sí citan…" · Poner el verbo con su sujeto ("hacen que la IA cite…").
+- 2026-12-01 · Redactor · Párrafo de dato propio con cifra, salvedad y consejo en una sola frase de más de 60 palabras · "Son cifras de una sola medición, de modo que valen como orientación: si dudas…" · Una frase por idea: cifra, salvedad y consejo por separado.
 - 2026-10-27 · Antítesis "X, no Y" / "no A, sino B" como muletilla (hasta 10 en una guía, repetida entre resumen, cuerpo y FAQ) · "Meses, no semanas." / "se decide búsqueda por búsqueda, no para toda la clínica" / "con datos, no con una sensación" · Decir solo la parte afirmativa; máximo una antítesis por artículo contando la cabecera.
 - 2026-10-27 · Muletilla "lo que sí…" y "sí" enfático para corregir la frase anterior · "Lo que sí comparten es la página de destino" / "cuándo sí debes preocuparte" / "Entonces sí hay algo" · Ir directo al dato o a la instrucción ("Antes de pausar, revisa…").
 - 2026-10-27 · Plantilla repetida para presentar enlaces internos, que reaparece con otra forma al corregirla · "X está en [guía]" ×6 → "Si…, empieza por / sigue con [guía]" ×5 · Máximo 2 por artículo con la misma estructura; el resto, con verbo y motivo distintos ("lo explicamos en…", "mira…", "los nombres de cada estado se explican en…").
