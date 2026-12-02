@@ -58,7 +58,7 @@ En cada una: respuesta directa en las 2 primeras frases, FAQ con las búsquedas 
 
 Orden desde el 13-nov (plan orgánico): primero las de ciudad que ya salen en Google: 20 (Pereira), 29 (Barranquilla) y 28 (Cali). Después 25, 26, 27 y 30; y 21 a 24 cuando se cumpla su fecha.
 
-20. [pendiente] agencia-seo-clinicas-pereira · Meter con naturalidad "agencia seo pereira", "seo pereira" y "posicionamiento seo pereira".
+20. [hecho 2026-12-02 · SEO 90 · humanidad 7→9 / 9] agencia-seo-clinicas-pereira · Meter con naturalidad "agencia seo pereira", "seo pereira" y "posicionamiento seo pereira".
 21. [pendiente] seo-traumatologos · publicada el 7-nov: no antes del 7-dic.
 22. [pendiente] seo-medicos · publicada el 7-nov: no antes del 7-dic. FAQ con "agencia seo para médicos".
 23. [pendiente] seo-clinicas-capilares · publicada el 7-nov: no antes del 7-dic.

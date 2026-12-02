@@ -6,6 +6,8 @@
 
 ## Activas
 
+- 2026-12-02 · Redactor · Negaciones de corrección ("no solo", "y no") otra vez en página de venta (3 corregidas; reaparece multa del 1-dic) · "fotos de tu consultorio y no solo de la fachada" / "no las respuestas exactas de ChatGPT" · Afirmar solo lo que sí es ("fotos del consultorio por dentro además de la fachada").
+- 2026-12-02 · Redactor · Frase larga de dato propio con consejo encadenado en la sección de IA (reaparece multa del 1-dic) · "muestran dónde hay espacio: una página… que ya diga lo que preguntan, casi no tiene competencia…" · Cortar en frases: salvedad, hueco, qué hacer.
 - 2026-12-01 · Redactor · Antítesis y negaciones de corrección otra vez (5 en una guía mejorada; reaparece multa del 27-oct, 11-nov y 24-nov) · "no un número de búsquedas" / "Ejemplo inventado, no es un cliente" · Decir solo la parte afirmativa ("Ejemplo inventado, sin ningún cliente detrás").
 - 2026-12-01 · Redactor · "sí" enfático en resumen y H2 para decir qué fuente cita a las clínicas (reaparece multa del 27-oct, 16 y 30-nov) · "qué preguntas de pacientes sí citan…" · Poner el verbo con su sujeto ("hacen que la IA cite…").
 - 2026-12-01 · Redactor · Párrafo de dato propio con cifra, salvedad y consejo en una sola frase de más de 60 palabras · "Son cifras de una sola medición, de modo que valen como orientación: si dudas…" · Una frase por idea: cifra, salvedad y consejo por separado.
