@@ -83,6 +83,7 @@ Respuestas completas, servicios y casos con sus preguntas frecuentes: https://po
 
 ## Guías
 
+- [Cómo saber si ChatGPT recomienda tu clínica](https://posicion-seo.com/blog/saber-si-chatgpt-recomienda-tu-clinica/): Un método para medir cada mes si ChatGPT y Gemini nombran a tu clínica: qué preguntas hacer, cuántas veces, qué anotar en una hoja de registro y cómo leer quién sale en tu lugar.
 - [Marketing digital para clínicas estéticas en Colombia](https://posicion-seo.com/blog/marketing-digital-clinicas-esteticas/): Google, Instagram y pauta no hacen el mismo trabajo en una clínica estética. Una tabla para repartir tareas, las reglas de Colombia, Meta y Google que limitan tus anuncios, y cómo medir cuántas pacientes escriben.
 - [GEO para clínicas: qué es y qué exigirle a quien lo vende](https://posicion-seo.com/blog/geo-para-clinicas/): Qué significa GEO, de dónde salió el término, lo que Google dice de venderlo como servicio aparte y seis preguntas para exigirle pruebas a quien promete que ChatGPT recomiende tu clínica.
 - [SEO para oftalmólogos: cómo llenar la agenda de tu clínica](https://posicion-seo.com/blog/seo-oftalmologos/): Una clínica de ojos vende servicios que el paciente busca con nombres distintos: examen de la vista, cirugía refractiva, catarata. Qué página necesita cada uno y qué cuidar en la ficha de Google.

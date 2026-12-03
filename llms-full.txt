@@ -551,6 +551,14 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Cómo saber si ChatGPT recomienda tu clínica
+URL: https://posicion-seo.com/blog/saber-si-chatgpt-recomienda-tu-clinica/
+Un método para medir cada mes si ChatGPT y Gemini nombran a tu clínica: qué preguntas hacer, cuántas veces, qué anotar en una hoja de registro y cómo leer quién sale en tu lugar.
+- ¿Cómo sé si ChatGPT recomienda mi clínica? Hazle las mismas 12 preguntas de compra sobre tu especialidad y tu ciudad, cada una en un chat nuevo y tres veces, y anota en cuántas respuestas te nombra. Esa proporción es tu tasa de aparición. Una sola respuesta no dice nada, porque la misma pregunta puede dar listas distintas.
+- ¿Por qué ChatGPT me recomienda hoy y mañana no? Porque sus respuestas cambian de una vez a otra. Un estudio de SparkToro con 2.961 consultas encontró menos de 1 probabilidad en 100 de que ChatGPT o la IA de Google den la misma lista de marcas en dos respuestas. Por eso se mide el porcentaje de respuestas en las que apareces.
+- ¿Puedo ver de dónde sacó ChatGPT su respuesta? Cuando la respuesta usa búsqueda en la web, puede traer citas. Según OpenAI, abres el menú de más opciones de la respuesta y eliges «View sources». OpenAI avisa que las citas pueden estar incompletas, desactualizadas o incorrectas, así que abre cada una.
+- ¿Sirven las herramientas que prometen mi posición en ChatGPT? Desconfía de quien te prometa un puesto fijo en la IA: según SparkToro, una posición en esas respuestas casi no se repite. Mide una tasa de aparición sobre un grupo estable de preguntas y repítela cada mes.
+
 ### Marketing digital para clínicas estéticas en Colombia
 URL: https://posicion-seo.com/blog/marketing-digital-clinicas-esteticas/
 Google, Instagram y pauta no hacen el mismo trabajo en una clínica estética. Una tabla para repartir tareas, las reglas de Colombia, Meta y Google que limitan tus anuncios, y cómo medir cuántas pacientes escriben.

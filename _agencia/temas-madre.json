@@ -1,5 +1,8 @@
 [
- {"slug": "google-maps-y-resenas", "categoria": "Google Maps y reseñas", "nombre": "Google Maps y reseñas",
+ {
+  "slug": "google-maps-y-resenas",
+  "categoria": "Google Maps y reseñas",
+  "nombre": "Google Maps y reseñas",
   "titulo": "Google Maps y reseñas para clínicas: guías | Visibla",
   "meta": "Todas las guías de Visibla sobre la ficha de Google y las reseñas de tu clínica, con una lista de chequeo en orden: crearla, llenarla, pedir y responder reseñas.",
   "h1": "Google Maps y reseñas para clínicas: todas las guías",
@@ -7,38 +10,96 @@
   "encorto": "Para muchos pacientes, la ficha de Google es lo primero que ven de una clínica: dirección, horario, fotos y reseñas. Estas guías de Visibla explican cómo crear y verificar la ficha, qué poner en cada campo, cómo pedir reseñas dentro de las reglas de Google y cómo responder una reseña negativa sin revelar datos del paciente.",
   "fecha": "2026-11-30",
   "chequeo": [
-   {"slug": "como-aparecer-en-google-maps-clinica", "accion": "Reclama o crea la ficha de tu clínica y verifícala. Guía:"},
-   {"slug": "perfil-empresa-google-clinica", "accion": "Llena cada campo del perfil: categoría, zona de servicio, horario, servicios y fotos. Guía:"},
-   {"slug": "conseguir-resenas-google-clinica", "accion": "Pide reseñas con el enlace gratuito de Google, sin ofrecer nada a cambio. Guía:"},
-   {"slug": "responder-resenas-negativas-pacientes", "accion": "Responde las reseñas negativas sin confirmar que la persona es paciente ni dar datos de su salud. Guía:"}
-  ]},
- {"slug": "seo-local", "categoria": "SEO local", "nombre": "SEO local y técnico",
+   {
+    "slug": "como-aparecer-en-google-maps-clinica",
+    "accion": "Reclama o crea la ficha de tu clínica y verifícala. Guía:"
+   },
+   {
+    "slug": "perfil-empresa-google-clinica",
+    "accion": "Llena cada campo del perfil: categoría, zona de servicio, horario, servicios y fotos. Guía:"
+   },
+   {
+    "slug": "conseguir-resenas-google-clinica",
+    "accion": "Pide reseñas con el enlace gratuito de Google, sin ofrecer nada a cambio. Guía:"
+   },
+   {
+    "slug": "responder-resenas-negativas-pacientes",
+    "accion": "Responde las reseñas negativas sin confirmar que la persona es paciente ni dar datos de su salud. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "seo-local",
+  "categoria": "SEO local",
+  "nombre": "SEO local y técnico",
   "titulo": "SEO local y técnico para clínicas: guías | Visibla",
   "meta": "Guías de Visibla para que tu clínica salga cuando la buscan cerca: directorios médicos, datos estructurados, velocidad en el celular y errores comunes.",
   "h1": "SEO local y técnico para clínicas: todas las guías",
   "sub": "Lo que decide si tu clínica sale cuando alguien busca cerca de él, y lo que la web necesita por dentro para que Google y la IA la lean bien.",
   "encorto": "El SEO local decide si tu clínica aparece cuando alguien busca su especialidad cerca o en su ciudad. Estas guías de Visibla cubren qué pesa en esa decisión, cómo usar los directorios médicos, qué datos estructurados poner, por qué importa la velocidad en el celular y los errores más comunes. En el Índice de visibilidad en IA de Visibla (30-nov-2026), los directorios fueron el 81,8 % de las fuentes que devolvió el buscador de la IA.",
-  "fecha": "2026-11-30", "estudios": ["indice-visibilidad-ia-clinicas-colombia"],
+  "fecha": "2026-11-30",
+  "estudios": [
+   "indice-visibilidad-ia-clinicas-colombia"
+  ],
   "chequeo": [
-   {"slug": "errores-seo-clinicas", "accion": "Busca los errores pequeños que se suman: teléfonos repetidos entre sedes, categoría genérica, reseñas sin responder. Guía:"},
-   {"slug": "cerca-de-mi-clinica", "accion": "Entiende qué pesa cuando Google elige qué clínica mostrar cerca del paciente. Guía:"},
-   {"slug": "directorios-medicos-seo", "accion": "Deja tus perfiles en Doctoralia y otros directorios con los mismos datos que tu web, sin duplicados. Guía:"},
-   {"slug": "schema-clinica-medica", "accion": "Pon en tu web los datos estructurados de tu clínica, sin meter ahí tus reseñas de Google. Guía:"},
-   {"slug": "velocidad-web-celular", "accion": "Mide la velocidad de tu web en el celular y arregla primero lo que más pesa. Guía:"}
-  ]},
- {"slug": "ia-y-buscadores", "categoria": "IA y buscadores", "nombre": "IA y buscadores",
+   {
+    "slug": "errores-seo-clinicas",
+    "accion": "Busca los errores pequeños que se suman: teléfonos repetidos entre sedes, categoría genérica, reseñas sin responder. Guía:"
+   },
+   {
+    "slug": "cerca-de-mi-clinica",
+    "accion": "Entiende qué pesa cuando Google elige qué clínica mostrar cerca del paciente. Guía:"
+   },
+   {
+    "slug": "directorios-medicos-seo",
+    "accion": "Deja tus perfiles en Doctoralia y otros directorios con los mismos datos que tu web, sin duplicados. Guía:"
+   },
+   {
+    "slug": "schema-clinica-medica",
+    "accion": "Pon en tu web los datos estructurados de tu clínica, sin meter ahí tus reseñas de Google. Guía:"
+   },
+   {
+    "slug": "velocidad-web-celular",
+    "accion": "Mide la velocidad de tu web en el celular y arregla primero lo que más pesa. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "ia-y-buscadores",
+  "categoria": "IA y buscadores",
+  "nombre": "IA y buscadores",
   "titulo": "Clínicas en ChatGPT y la IA: guías y datos | Visibla",
   "meta": "Guías de Visibla para que la IA lea y cite a tu clínica: cómo aparecer en ChatGPT, qué es el GEO, contenido con IA que no castiga Google y datos propios.",
   "h1": "Tu clínica en ChatGPT y la IA: guías y datos",
   "sub": "Qué lee la IA antes de nombrar una clínica, cómo usar la IA para escribir sin que Google te castigue y qué medimos nosotros en 120 preguntas reales.",
   "encorto": "ChatGPT, Gemini y Perplexity buscan en internet antes de nombrar una clínica. Estas guías de Visibla explican qué leen, qué pasos sirven y qué exigirle a quien vende «posicionamiento en IA». El Índice de visibilidad en IA de Visibla (30-nov-2026, 120 preguntas) encontró que solo el 0,9 % de las fuentes que devuelve el buscador de la IA son webs de clínicas colombianas.",
-  "fecha": "2026-11-30", "estudios": ["indice-visibilidad-ia-clinicas-colombia"],
+  "fecha": "2026-12-03",
+  "estudios": [
+   "indice-visibilidad-ia-clinicas-colombia"
+  ],
   "chequeo": [
-   {"slug": "aparecer-en-chatgpt-clinica", "accion": "Sigue los 7 pasos en orden y haz cada mes la prueba de 10 preguntas. Guía:"},
-   {"slug": "contenido-ia-google", "accion": "Si usas IA para escribir, revisa cada texto antes de publicarlo y no publiques en masa. Guía:"},
-   {"slug": "geo-para-clinicas", "accion": "Antes de pagar por «GEO», pide pruebas con las seis preguntas de esta guía. Guía:"}
-  ]},
- {"slug": "medicion-y-resultados", "categoria": "Medición y resultados", "nombre": "Medición y resultados",
+   {
+    "slug": "aparecer-en-chatgpt-clinica",
+    "accion": "Sigue los 7 pasos en orden y haz cada mes la prueba de 10 preguntas. Guía:"
+   },
+   {
+    "slug": "contenido-ia-google",
+    "accion": "Si usas IA para escribir, revisa cada texto antes de publicarlo y no publiques en masa. Guía:"
+   },
+   {
+    "slug": "geo-para-clinicas",
+    "accion": "Antes de pagar por «GEO», pide pruebas con las seis preguntas de esta guía. Guía:"
+   },
+   {
+    "slug": "saber-si-chatgpt-recomienda-tu-clinica",
+    "accion": "Mide cada mes con 12 preguntas, tres intentos cada una y una hoja de registro si ChatGPT te nombra. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "medicion-y-resultados",
+  "categoria": "Medición y resultados",
+  "nombre": "Medición y resultados",
   "titulo": "Medir el SEO de tu clínica: guías | Visibla",
   "meta": "Guías de Visibla para medir si el SEO de tu clínica trae pacientes: Search Console, clics a WhatsApp, valor de un paciente, plazos y cómo evaluar a tu agencia.",
   "h1": "Medición y resultados del SEO de tu clínica: todas las guías",
@@ -46,16 +107,44 @@
   "encorto": "El SEO de una clínica se juzga en pacientes que escriben, no en visitas. Estas guías de Visibla explican qué mirar en Search Console, cómo contar los clics a WhatsApp, cuánto vale un paciente nuevo, cuánto tarda el SEO y qué pedirle a una agencia antes y después de contratarla, con las cifras reales de la web de Visibla.",
   "fecha": "2026-11-30",
   "chequeo": [
-   {"slug": "valor-de-un-paciente", "accion": "Calcula cuánto vale un paciente nuevo para tu clínica antes de decidir cuánto invertir. Guía:"},
-   {"slug": "medir-clics-whatsapp-web", "accion": "Cuenta los clics a WhatsApp desde tu web y sepáralos de los que trae la pauta. Guía:"},
-   {"slug": "search-console-para-principiantes", "accion": "Dedica media hora al mes a Search Console para ver si te encuentran pacientes nuevos. Guía:"},
-   {"slug": "mapa-de-calor-web-clinica", "accion": "Instala un mapa de calor gratis para ver dónde se pierden los pacientes en tu web. Guía:"},
-   {"slug": "cuanto-tarda-el-seo", "accion": "Compara tu avance con lo que es normal a cada altura del SEO. Guía:"},
-   {"slug": "seo-vs-google-ads-clinicas", "accion": "Decide búsqueda por búsqueda dónde conviene el SEO y dónde Google Ads. Guía:"},
-   {"slug": "como-elegir-agencia-seo-clinica", "accion": "Si vas a contratar, hazle a la agencia las 10 preguntas y pide los entregables por escrito. Guía:"},
-   {"slug": "saber-si-agencia-seo-funciona", "accion": "Si ya contrataste, revisa cada mes cuatro cifras, el trabajo hecho y los mensajes por WhatsApp. Guía:"}
-  ]},
- {"slug": "contenido-y-blog", "categoria": "Contenido y blog", "nombre": "Contenido y blog",
+   {
+    "slug": "valor-de-un-paciente",
+    "accion": "Calcula cuánto vale un paciente nuevo para tu clínica antes de decidir cuánto invertir. Guía:"
+   },
+   {
+    "slug": "medir-clics-whatsapp-web",
+    "accion": "Cuenta los clics a WhatsApp desde tu web y sepáralos de los que trae la pauta. Guía:"
+   },
+   {
+    "slug": "search-console-para-principiantes",
+    "accion": "Dedica media hora al mes a Search Console para ver si te encuentran pacientes nuevos. Guía:"
+   },
+   {
+    "slug": "mapa-de-calor-web-clinica",
+    "accion": "Instala un mapa de calor gratis para ver dónde se pierden los pacientes en tu web. Guía:"
+   },
+   {
+    "slug": "cuanto-tarda-el-seo",
+    "accion": "Compara tu avance con lo que es normal a cada altura del SEO. Guía:"
+   },
+   {
+    "slug": "seo-vs-google-ads-clinicas",
+    "accion": "Decide búsqueda por búsqueda dónde conviene el SEO y dónde Google Ads. Guía:"
+   },
+   {
+    "slug": "como-elegir-agencia-seo-clinica",
+    "accion": "Si vas a contratar, hazle a la agencia las 10 preguntas y pide los entregables por escrito. Guía:"
+   },
+   {
+    "slug": "saber-si-agencia-seo-funciona",
+    "accion": "Si ya contrataste, revisa cada mes cuatro cifras, el trabajo hecho y los mensajes por WhatsApp. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "contenido-y-blog",
+  "categoria": "Contenido y blog",
+  "nombre": "Contenido y blog",
   "titulo": "Contenido y blog para clínicas: guías | Visibla",
   "meta": "Guías de Visibla para escribir la web y el blog de tu clínica: páginas de servicio, temas de blog, lo que Google exige en salud (YMYL) e Instagram frente a Google.",
   "h1": "Contenido y blog para clínicas: todas las guías",
@@ -63,13 +152,32 @@
   "encorto": "Google le exige más a una web de salud que a una tienda, porque lo que dice puede afectar a alguien. Estas guías de Visibla explican cómo armar la página de cada tratamiento, cómo elegir temas de blog con las preguntas que ya llegan por WhatsApp, qué significa YMYL y qué tarea va en Instagram y cuál en Google.",
   "fecha": "2026-11-30",
   "chequeo": [
-   {"slug": "seo-para-clinicas", "accion": "Empieza por el mapa completo: ficha, web, páginas de servicio, blog, enlaces y medición. Guía:"},
-   {"slug": "ymyl-salud", "accion": "Haz que cada texto de salud lo revise o lo firme un profesional que trata a esos pacientes. Guía:"},
-   {"slug": "pagina-servicio-clinica", "accion": "Arma una página por tratamiento con la estructura completa y sin prometer resultados. Guía:"},
-   {"slug": "ideas-blog-clinicas", "accion": "Saca los temas del blog de las preguntas que tu equipo responde cada semana. Guía:"},
-   {"slug": "instagram-vs-google-clinica", "accion": "Reparte las tareas entre Instagram y Google según lo que hace bien cada uno. Guía:"}
-  ]},
- {"slug": "normas-y-etica", "categoria": "Normas y ética", "nombre": "Normas y ética",
+   {
+    "slug": "seo-para-clinicas",
+    "accion": "Empieza por el mapa completo: ficha, web, páginas de servicio, blog, enlaces y medición. Guía:"
+   },
+   {
+    "slug": "ymyl-salud",
+    "accion": "Haz que cada texto de salud lo revise o lo firme un profesional que trata a esos pacientes. Guía:"
+   },
+   {
+    "slug": "pagina-servicio-clinica",
+    "accion": "Arma una página por tratamiento con la estructura completa y sin prometer resultados. Guía:"
+   },
+   {
+    "slug": "ideas-blog-clinicas",
+    "accion": "Saca los temas del blog de las preguntas que tu equipo responde cada semana. Guía:"
+   },
+   {
+    "slug": "instagram-vs-google-clinica",
+    "accion": "Reparte las tareas entre Instagram y Google según lo que hace bien cada uno. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "normas-y-etica",
+  "categoria": "Normas y ética",
+  "nombre": "Normas y ética",
   "titulo": "Publicidad en salud y normas: guías | Visibla",
   "meta": "Guías de Visibla sobre lo que permite la norma colombiana en la web y redes de tu clínica: publicidad en salud, fotos de antes y después y habeas data.",
   "h1": "Normas y ética para la web de tu clínica: todas las guías",
@@ -77,36 +185,90 @@
   "encorto": "En Colombia, la publicidad de una clínica tiene reglas propias: la Ley 23 de 1981, el Estatuto del Consumidor y la guía de influenciadores de la SIC, entre otras. Estas guías de Visibla explican qué se puede publicar, qué autorización piden las fotos de antes y después y qué exige la ley de habeas data a los formularios de tu web.",
   "fecha": "2026-11-30",
   "chequeo": [
-   {"slug": "publicidad-servicios-salud-colombia", "accion": "Revisa tus textos con el semáforo de 10 frases comunes y reescribe las que prometen resultados. Guía:"},
-   {"slug": "fotos-antes-despues-clinica", "accion": "Antes de publicar una foto de antes y después, pide una autorización aparte y por escrito. Guía:"},
-   {"slug": "habeas-data-clinica", "accion": "Ajusta los formularios de contacto y de citas de tu web a las reglas de los datos sensibles. Guía:"}
-  ]},
- {"slug": "seo-por-especialidad", "categoria": "SEO por especialidad", "nombre": "SEO por especialidad",
+   {
+    "slug": "publicidad-servicios-salud-colombia",
+    "accion": "Revisa tus textos con el semáforo de 10 frases comunes y reescribe las que prometen resultados. Guía:"
+   },
+   {
+    "slug": "fotos-antes-despues-clinica",
+    "accion": "Antes de publicar una foto de antes y después, pide una autorización aparte y por escrito. Guía:"
+   },
+   {
+    "slug": "habeas-data-clinica",
+    "accion": "Ajusta los formularios de contacto y de citas de tu web a las reglas de los datos sensibles. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "seo-por-especialidad",
+  "categoria": "SEO por especialidad",
+  "nombre": "SEO por especialidad",
   "titulo": "SEO por especialidad médica: guías | Visibla",
   "meta": "Guías de Visibla para el SEO de cada especialidad: clínicas estéticas, vasculares, fisioterapia, nutrición y oftalmología, según cómo busca cada paciente.",
   "h1": "SEO por especialidad: todas las guías",
   "sub": "Cada especialidad tiene pacientes que buscan distinto. Estas guías parten de cómo escribe cada uno en Google.",
   "encorto": "Un paciente de fisioterapia no busca igual que una paciente de medicina estética. Estas guías de Visibla explican, especialidad por especialidad, qué escribe el paciente en Google, qué páginas necesita tu web y qué cuidar en la ficha. En el Índice de visibilidad en IA de Visibla (30-nov-2026), en nutrición y dermatología el buscador de la IA no devolvió ni una web de clínica colombiana.",
-  "fecha": "2026-11-30", "estudios": ["indice-visibilidad-ia-clinicas-colombia"],
+  "fecha": "2026-11-30",
+  "estudios": [
+   "indice-visibilidad-ia-clinicas-colombia"
+  ],
   "chequeo": [
-   {"slug": "seo-clinicas-esteticas", "accion": "Clínica estética: escribe con las palabras de la paciente, no solo con los nombres técnicos. Guía:"},
-   {"slug": "marketing-digital-clinicas-esteticas", "accion": "Clínica estética: reparte el trabajo entre Google, Instagram y pauta, dentro de las reglas. Guía:"},
-   {"slug": "seo-clinica-vascular", "accion": "Clínica vascular: escribe para quien busca el síntoma, como piernas pesadas o várices. Guía:"},
-   {"slug": "seo-fisioterapia", "accion": "Fisioterapia: escribe para quien llega con dolor y para quien llega con orden médica. Guía:"},
-   {"slug": "seo-nutricionista", "accion": "Nutrición: escribe para quien todavía busca la duda, no el servicio. Guía:"},
-   {"slug": "seo-oftalmologos", "accion": "Oftalmología: una página por servicio, con el nombre que usa el paciente. Guía:"}
-  ]},
- {"slug": "seo-por-ciudad", "categoria": "SEO por ciudad", "nombre": "SEO por ciudad",
+   {
+    "slug": "seo-clinicas-esteticas",
+    "accion": "Clínica estética: escribe con las palabras de la paciente, no solo con los nombres técnicos. Guía:"
+   },
+   {
+    "slug": "marketing-digital-clinicas-esteticas",
+    "accion": "Clínica estética: reparte el trabajo entre Google, Instagram y pauta, dentro de las reglas. Guía:"
+   },
+   {
+    "slug": "seo-clinica-vascular",
+    "accion": "Clínica vascular: escribe para quien busca el síntoma, como piernas pesadas o várices. Guía:"
+   },
+   {
+    "slug": "seo-fisioterapia",
+    "accion": "Fisioterapia: escribe para quien llega con dolor y para quien llega con orden médica. Guía:"
+   },
+   {
+    "slug": "seo-nutricionista",
+    "accion": "Nutrición: escribe para quien todavía busca la duda, no el servicio. Guía:"
+   },
+   {
+    "slug": "seo-oftalmologos",
+    "accion": "Oftalmología: una página por servicio, con el nombre que usa el paciente. Guía:"
+   }
+  ]
+ },
+ {
+  "slug": "seo-por-ciudad",
+  "categoria": "SEO por ciudad",
+  "nombre": "SEO por ciudad",
   "titulo": "SEO de clínicas por ciudad: guías | Visibla",
   "meta": "Guías de Visibla para el SEO de clínicas según la ciudad: Medellín, Bucaramanga, Cartagena y pacientes que llegan del exterior (turismo médico).",
   "h1": "SEO de clínicas por ciudad: todas las guías",
   "sub": "Cómo te buscan los pacientes en cada ciudad y desde otros países, sin copiar la misma página cambiando solo el nombre.",
   "encorto": "Los pacientes buscan clínica por barrio, por municipio y a veces desde otro país. Estas guías de Visibla explican cómo trabajar el SEO de tu clínica en Medellín, Bucaramanga y Cartagena, y cómo atender al paciente extranjero, sin inventar zonas que no atiendes. En el Índice de visibilidad en IA de Visibla (30-nov-2026), Barranquilla fue la única de 5 ciudades donde el buscador de la IA no devolvió ninguna web de clínica colombiana.",
-  "fecha": "2026-11-30", "estudios": ["indice-visibilidad-ia-clinicas-colombia"],
+  "fecha": "2026-11-30",
+  "estudios": [
+   "indice-visibilidad-ia-clinicas-colombia"
+  ],
   "chequeo": [
-   {"slug": "agencia-seo-clinicas-medellin", "accion": "Medellín: trabaja barrios y municipios del área sin copiar páginas. Guía:"},
-   {"slug": "seo-clinicas-bucaramanga", "accion": "Bucaramanga: atiende a pacientes de cuatro municipios con una sola dirección en la ficha. Guía:"},
-   {"slug": "seo-clinicas-cartagena", "accion": "Cartagena: llega a Bocagrande, Manga o Zona Norte sin inventar una zona que no atiendes. Guía:"},
-   {"slug": "turismo-medico-seo", "accion": "Pacientes del exterior: escribe para ellos sin pasar tu web por un traductor. Guía:"}
-  ]}
+   {
+    "slug": "agencia-seo-clinicas-medellin",
+    "accion": "Medellín: trabaja barrios y municipios del área sin copiar páginas. Guía:"
+   },
+   {
+    "slug": "seo-clinicas-bucaramanga",
+    "accion": "Bucaramanga: atiende a pacientes de cuatro municipios con una sola dirección en la ficha. Guía:"
+   },
+   {
+    "slug": "seo-clinicas-cartagena",
+    "accion": "Cartagena: llega a Bocagrande, Manga o Zona Norte sin inventar una zona que no atiendes. Guía:"
+   },
+   {
+    "slug": "turismo-medico-seo",
+    "accion": "Pacientes del exterior: escribe para ellos sin pasar tu web por un traductor. Guía:"
+   }
+  ]
+ }
 ]
