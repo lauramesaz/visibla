@@ -174,6 +174,13 @@ addEventListener('scroll',()=>{const h=document.documentElement;bar.style.transf
 </script>"""
 
 
+# Microsoft Clarity (proyecto "Visibla", 7-dic-2026): ver qué hacen las visitas (grabaciones y mapas de calor).
+CLARITY_ID = "zpfos9e39g"
+CLARITY = ('<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};'
+           't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];'
+           'y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","' + CLARITY_ID + '");</script>')
+
+
 def cabeza(titulo, meta, url, extra="", imagen=None, tipo="article"):
     if titulo.endswith(" | Visibla") and len(titulo) > 60:
         titulo = titulo[:-len(" | Visibla")]  # Google corta los títulos de más de ~60 caracteres
@@ -200,6 +207,7 @@ def cabeza(titulo, meta, url, extra="", imagen=None, tipo="article"):
 {ICONOS}
 {FONTS}
 <link rel="stylesheet" href="/blog/blog.css">
+{CLARITY}
 {extra}
 </head>
 <body>
