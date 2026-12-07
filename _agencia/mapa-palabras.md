@@ -86,6 +86,7 @@
 | agencia seo para dentistas | /seo-odontologos/ | compra | — |
 | cómo elegir agencia seo | /blog/como-elegir-agencia-seo-clinica/ | compra | — |
 | mejor agencia seo para clínicas | /blog/como-elegir-agencia-seo-clinica/ | compra | — |
+| qué incluye un servicio de seo | /blog/que-incluye-servicio-seo-clinicas/ | informativa | — (publicada 7-dic-2026; "servicio seo para clinicas medicas" sigue siendo de /) |
 | cuánto cuesta el seo clínica | /plan-seo/ | compra | — |
 | cuanto cuesta el posicionamiento seo en colombia | /plan-seo/ | compra | — |
 | plan seo | /plan-seo/ | compra | — |
