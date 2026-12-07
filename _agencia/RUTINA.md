@@ -44,6 +44,26 @@ Todo artículo nuevo o mejorado, y todo refuerzo de página de venta, trae al me
 - Al mejorar una guía: revisa que su línea del `chequeo` siga diciendo la verdad; si la guía cambió de enfoque, ajústala.
 - No crees madres nuevas ni categorías nuevas: eso lo decide Claude principal.
 
+## RECETA COPILOT (desde el 7-dic-2026, aprobada por Laura)
+
+Por qué: en Seravena, Copilot (la IA de Bing, el buscador que usa ChatGPT) citó 125 veces en 6 días los artículos que
+EXPLICAN con fuentes ("qué es", "causas", "cómo se lee", "diferencias"). Visibla vende justamente eso ("que la IA te
+nombre"), así que sus guías deben ser el mejor ejemplo. No cambia de dónde salen los temas (solo búsquedas reales);
+cambia la FORMA:
+1. **H1 y H2 en pregunta**, con las palabras que la gente escribe (autocompletado de Google Colombia del 7-dic: "que es
+   aeo y geo", "seo vs sem diferencias", "que es google search console y para que sirve", "que es una landing page y para
+   que sirve", "que es seo local en marketing"). Cada H2 empieza con la respuesta en una frase.
+2. **Debajo del H1, 2 o 3 líneas que responden completo**, sin rodeos: es el párrafo que la IA copia.
+3. **Al menos 3 fuentes serias** (ayuda oficial de Google, Microsoft/Bing, Search Central, SIC, Minsalud, estudios con
+   fecha) enlazadas en el texto y listadas al final en `<h2>Fuentes</h2>`.
+4. **Una tabla o lista que ordene** (comparación, pasos, señales) y **3 a 5 preguntas frecuentes** al final.
+5. **En el primer tercio, el enlace a la página de venta** que le da `mapa-palabras.md`; al final, un párrafo corto de
+   cuándo conviene el diagnóstico de Visibla (`/diagnostico/`), sin prometer posiciones.
+- El **Juez SEO** baja la nota a menos de 85 si una guía nueva no tiene los puntos 1 a 4.
+- **Martes (mejora):** primero la sección "0. Forma Copilot" de `cola-mejoras.md`. Darle la forma a una guía que ya está
+  en Google NO cambia su slug, su keyword ni su `fecha`; solo convierte los H2 en preguntas, pone la respuesta directa
+  arriba y completa fuentes, tabla y preguntas frecuentes.
+
 ## Temas
 
 Solo búsquedas reales de Colombia (Search Console, autocompletado de Google Colombia) o preguntas de compra que la gente le hace a la IA. Para elegir, sirven las 120 preguntas del índice (`_agencia/indice-ia/preguntas.json`) y lo que muestren sus fuentes: por ejemplo, en lipedema y várices el buscador de la IA casi no encuentra contenido colombiano, pero Visibla escribe para dueños de clínicas, no para pacientes.

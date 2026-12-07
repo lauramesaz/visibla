@@ -14,6 +14,14 @@
 - 1 enlace dentro del texto a la página de venta que le da `mapa-palabras.md`, la pilar y 2 o 3 guías hermanas. Comprobar que cada fuente sigue abriendo.
 - No cambiar la keyword si la guía ya está en Google. Se conserva el slug y la `fecha`; `modificado` = hoy.
 
+## 0. Forma Copilot (desde el 7-dic-2026, va PRIMERO los martes; ver RECETA COPILOT en `RUTINA.md`)
+
+H2 en pregunta, respuesta directa arriba, 3+ fuentes, tabla y 3 a 5 preguntas frecuentes. Sin cambiar slug, keyword ni `fecha`.
+
+0a. [pendiente] geo-para-clinicas · Sumar el H2 "¿Qué es AEO y en qué se diferencia del GEO?" (autocompletado Colombia 7-dic: "que es aeo y geo", "que es el geo en marketing digital"). Hoy sus H2 no son preguntas.
+0b. [pendiente] seo-vs-google-ads-clinicas · H2 en pregunta con "SEO vs SEM: ¿cuál es la diferencia?" (autocompletado: "seo vs sem diferencias"). Conserva la tabla.
+0c. [pendiente] search-console-para-principiantes · Respuesta directa arriba a "¿Qué es Google Search Console y para qué sirve?" (autocompletado: "que es google search console y para que sirve").
+
 ## A. Guías que siguen fuera de Google
 
 Primero las que además tienen clínica inventada.
