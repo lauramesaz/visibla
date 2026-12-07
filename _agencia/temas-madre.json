@@ -105,7 +105,7 @@
   "h1": "Medición y resultados del SEO de tu clínica: todas las guías",
   "sub": "Cómo saber, con números, si tu web trae pacientes nuevos y si la agencia que contrataste está moviendo algo.",
   "encorto": "El SEO de una clínica se juzga en pacientes que escriben, no en visitas. Estas guías de Visibla explican qué mirar en Search Console, cómo contar los clics a WhatsApp, cuánto vale un paciente nuevo, cuánto tarda el SEO y qué pedirle a una agencia antes y después de contratarla, con las cifras reales de la web de Visibla.",
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-07",
   "chequeo": [
    {
     "slug": "valor-de-un-paciente",
@@ -138,6 +138,10 @@
    {
     "slug": "saber-si-agencia-seo-funciona",
     "accion": "Si ya contrataste, revisa cada mes cuatro cifras, el trabajo hecho y los mensajes por WhatsApp. Guía:"
+   },
+   {
+    "slug": "que-incluye-servicio-seo-clinicas",
+    "accion": "Si tienes una cotización en la mano, marca en la lista de 10 entregables cuáles vienen por escrito. Guía:"
    }
   ]
  },

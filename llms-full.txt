@@ -551,6 +551,15 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Qué incluye un servicio de SEO para clínicas: lista de 10
+URL: https://posicion-seo.com/blog/que-incluye-servicio-seo-clinicas/
+Una lista de 10 entregables de un servicio de SEO para clínicas, con la forma de comprobar cada uno y una tabla para comparar dos cotizaciones.
+- ¿Qué incluye un servicio de SEO para una clínica? Un diagnóstico inicial de la web y de la ficha de Google, la medición instalada, arreglos técnicos, páginas por tratamiento, contenido nuevo con un calendario, ficha de Google y reseñas, un informe mensual y acceso tuyo a tus propias cuentas. Si la cotización no separa estas piezas, pide que las separen.
+- ¿Qué debe traer el informe mensual de un servicio de SEO? Impresiones, clics y posición de tu propio Search Console, cuántas páginas guarda Google, qué se hizo ese mes y cuántos mensajes llegaron a tu WhatsApp. Si solo trae un puesto promedio, pide el resto.
+- ¿Una agencia puede garantizarme el primer lugar en Google? No. Google lo dice en su propia guía: nadie puede garantizar el primer puesto. Una cotización que lo promete deja de ser comparable con las demás.
+- ¿El SEO incluye los anuncios de Google Ads? Son servicios distintos. El SEO trabaja la web y la ficha para que te encuentren sin pagar por clic. Los anuncios se pagan por clic y se gestionan aparte. Si una cotización junta ambos, pide cada uno con su lista de entregables.
+- ¿Qué pido si la cotización dice solo gestión SEO mensual? Pide por escrito la lista de tareas de cada mes, quién las hace y con qué cuentas. Sin esa lista no hay forma de comprobar si el mes se cumplió.
+
 ### Cómo saber si ChatGPT recomienda tu clínica
 URL: https://posicion-seo.com/blog/saber-si-chatgpt-recomienda-tu-clinica/
 Un método para medir cada mes si ChatGPT y Gemini nombran a tu clínica: qué preguntas hacer, cuántas veces, qué anotar en una hoja de registro y cómo leer quién sale en tu lugar.
