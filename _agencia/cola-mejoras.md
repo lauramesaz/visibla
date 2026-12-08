@@ -18,7 +18,7 @@
 
 H2 en pregunta, respuesta directa arriba, 3+ fuentes, tabla y 3 a 5 preguntas frecuentes. Sin cambiar slug, keyword ni `fecha`.
 
-0a. [pendiente] geo-para-clinicas · Sumar el H2 "¿Qué es AEO y en qué se diferencia del GEO?" (autocompletado Colombia 7-dic: "que es aeo y geo", "que es el geo en marketing digital"). Hoy sus H2 no son preguntas.
+0a. [hecho 2026-12-08 · SEO 86 · humanidad 8→9 / 9] geo-para-clinicas · Sumar el H2 "¿Qué es AEO y en qué se diferencia del GEO?" (autocompletado Colombia 7-dic: "que es aeo y geo", "que es el geo en marketing digital"). Hoy sus H2 no son preguntas.
 0b. [pendiente] seo-vs-google-ads-clinicas · H2 en pregunta con "SEO vs SEM: ¿cuál es la diferencia?" (autocompletado: "seo vs sem diferencias"). Conserva la tabla.
 0c. [pendiente] search-console-para-principiantes · Respuesta directa arriba a "¿Qué es Google Search Console y para qué sirve?" (autocompletado: "que es google search console y para que sirve").
 

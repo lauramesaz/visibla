@@ -6,6 +6,8 @@
 
 ## Activas
 
+- 2026-12-08 · Redactor · Antítesis y aclaraciones en negativo en una guía mejorada (reaparece multa del 27-oct, 3 y 7-dic) · "no una medición independiente" / "no las respuestas exactas de ChatGPT" · Decir solo la parte afirmativa y poner el límite como hecho ("quedan fuera de esa medición").
+
 - 2026-12-07 · Redactor · Enlaces internos presentados con "está en / están en la guía" (3 en una guía nueva; reaparece multa del 5, 17 y 3-dic) · "El detalle del tiempo está en la guía de…" / "Las 10 preguntas… están en la guía sobre…" · Verbo y motivo distintos por enlace ("recorre", "se cuentan como enseña", "reúne").
 - 2026-12-07 · Redactor · Antítesis "X, no Y" en celdas de tabla y cuerpo (4; reaparece multa del 27-oct y 4-dic) · "como propietario, no como invitado" / "cifras de tu Search Console, no capturas" · Afirmar solo lo que sí es ("figura con el rol de propietario").
 - 2026-12-07 · Redactor · Párrafos que cierran con moraleja ("las diferencias salen solas", "ya tienes la respuesta") y cierre que pega la guía pilar a una orden (reaparece multa del 27-oct y 11-nov) · "Pon el plan… y las diferencias salen solas" · Cerrar con la acción concreta y dejar el enlace en su propia frase.
