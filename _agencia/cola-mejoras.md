@@ -75,7 +75,7 @@ Orden desde el 13-nov (plan orgánico): primero las de ciudad que ya salen en Go
 26. [pendiente] agencia-seo-clinicas-esteticas
 27. [pendiente] agencia-seo-clinicas-bogota
 28. [pendiente] agencia-seo-clinicas-cali
-29. [pendiente] agencia-seo-clinicas-barranquilla
+29. [hecho 2026-12-09 · SEO 89 · humanidad 7→9 / 9] agencia-seo-clinicas-barranquilla
 30. [pendiente] seo-odontologos
 
 ## F. Cuando se acabe la lista de guías

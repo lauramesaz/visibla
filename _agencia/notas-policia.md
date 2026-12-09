@@ -6,6 +6,9 @@
 
 ## Activas
 
+- 2026-12-09 · Redactor · Enlaces internos con "lo explica / está en la guía" y dos enlaces pegados en un párrafo de dato propio (página de venta; reaparece multa del 7-dic y 3-dic) · "Cómo lograr que las IA te citen lo explica la guía de…" / "La lista completa… está en la guía de…" · Un enlace por párrafo y verbo distinto ("recorre", "se detallan", "trae").
+- 2026-12-09 · Redactor · Frase de dato propio con salvedad, hueco y consejo encadenados con dos puntos (reaparece multa del 1, 2 y 3-dic) · "Aun así, muestra dónde hay espacio: una página… encaja justo en…" · Una frase por idea: salvedad, hueco, qué hacer.
+
 - 2026-12-08 · Redactor · Antítesis y aclaraciones en negativo en una guía mejorada (reaparece multa del 27-oct, 3 y 7-dic) · "no una medición independiente" / "no las respuestas exactas de ChatGPT" · Decir solo la parte afirmativa y poner el límite como hecho ("quedan fuera de esa medición").
 
 - 2026-12-07 · Redactor · Enlaces internos presentados con "está en / están en la guía" (3 en una guía nueva; reaparece multa del 5, 17 y 3-dic) · "El detalle del tiempo está en la guía de…" / "Las 10 preguntas… están en la guía sobre…" · Verbo y motivo distintos por enlace ("recorre", "se cuentan como enseña", "reúne").
