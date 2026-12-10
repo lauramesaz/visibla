@@ -136,6 +136,7 @@
 | seo para clinicas veterinarias | ninguna | fuera de foco | — |
 | agencia seo colombia | / | fuera de foco: genérica y muy competida, no se escribe para ella | — |
 | seo para oftalmólogos | /blog/seo-oftalmologos/ | informativa | — (publicada el 16-nov-2026) |
+| cómo conseguir pacientes para mi consultorio | /blog/conseguir-pacientes-consultorio-particular/ | informativa | — (publicada el 10-dic-2026; autocompletado de Google Colombia) |
 
 ## 2b. Estudio propio, prensa y páginas madre (30-nov-2026)
 

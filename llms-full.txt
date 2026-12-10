@@ -553,6 +553,15 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Cómo conseguir pacientes para tu consultorio particular
+URL: https://posicion-seo.com/blog/conseguir-pacientes-consultorio-particular/
+Los cuatro canales que sostienen un consultorio particular, qué exige Google a un médico independiente y qué mostró el Índice de visibilidad en IA de Visibla sobre los perfiles individuales de Doctoralia.
+- ¿Puedo tener una ficha de Google si atiendo en un consultorio compartido? Sí, si cumples las condiciones de Google para profesionales independientes: prestar un servicio público y poder ser contactado directamente en la ubicación verificada durante el horario indicado. Un espacio de trabajo compartido o una oficina virtual sin atención real al público no califica. Revisa las reglas vigentes en la ayuda oficial antes de pedir la verificación.
+- ¿Cuántas fichas de Google puedo tener si tengo dos especialidades? Una. Google dice que un profesional no debe tener varios perfiles para cada una de sus especializaciones. Las dos especialidades se describen en la misma ficha, en los servicios y en la descripción.
+- ¿Es obligatorio estar en Doctoralia para conseguir pacientes? No es obligatorio, pero en el Índice de visibilidad en IA de Visibla los perfiles individuales de Doctoralia fueron 577 de las 2.029 fuentes que devolvió el buscador. Un perfil completo y con los mismos datos que tu web es una forma de estar donde ya se mira.
+- ¿Puedo regalar algo a un paciente a cambio de una reseña en Google? No. Google considera que ofrecer regalos, productos o descuentos a cambio de opiniones es participación falsa y lo prohíbe. Puedes pedirla, con un enlace o un código QR, a quien ya fue atendido.
+- ¿Cuánto tarda un consultorio nuevo en recibir pacientes por Google? No hay una fecha fija, y quien la prometa está adivinando. El tiempo depende de la competencia de tu especialidad y ciudad, y varía más con una web propia que con una ficha o un perfil de directorio. Mientras tanto, los referidos sostienen la agenda.
+
 ### Qué incluye un servicio de SEO para clínicas: lista de 10
 URL: https://posicion-seo.com/blog/que-incluye-servicio-seo-clinicas/
 Una lista de 10 entregables de un servicio de SEO para clínicas, con la forma de comprobar cada uno y una tabla para comparar dos cotizaciones.

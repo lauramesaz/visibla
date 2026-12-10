@@ -37,7 +37,7 @@
   "h1": "SEO local y técnico para clínicas: todas las guías",
   "sub": "Lo que decide si tu clínica sale cuando alguien busca cerca de él, y lo que la web necesita por dentro para que Google y la IA la lean bien.",
   "encorto": "El SEO local decide si tu clínica aparece cuando alguien busca su especialidad cerca o en su ciudad. Estas guías de Visibla cubren qué pesa en esa decisión, cómo usar los directorios médicos, qué datos estructurados poner, por qué importa la velocidad en el celular y los errores más comunes. En el Índice de visibilidad en IA de Visibla (30-nov-2026), los directorios fueron el 81,8 % de las fuentes que devolvió el buscador de la IA.",
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-10",
   "estudios": [
    "indice-visibilidad-ia-clinicas-colombia"
   ],
@@ -61,6 +61,10 @@
    {
     "slug": "velocidad-web-celular",
     "accion": "Mide la velocidad de tu web en el celular y arregla primero lo que más pesa. Guía:"
+   },
+   {
+    "slug": "conseguir-pacientes-consultorio-particular",
+    "accion": "Ordena los cuatro canales de un consultorio particular: ficha de Google, directorio, reseñas y referidos. Guía:"
    }
   ]
  },
