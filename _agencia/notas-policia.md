@@ -6,6 +6,9 @@
 
 ## Activas
 
+- 2026-12-11 · Redactor · Cierre "Haz esto hoy en 10 minutos" más moraleja ("Eso es lo que pesa frente a Google…") y tres enlaces pegados en el último párrafo (guía antigua; reaparece multa del 7-nov y 11-nov) · "Haz esto hoy en 10 minutos" / "Eso es lo que pesa frente a Google y frente a quien compara tu clínica" · Titular el paso con lo que se prepara ("Prepara el enlace y el mensaje para recepción") y repartir los enlaces por las secciones donde pegan.
+- 2026-12-11 · Redactor · Antítesis y negaciones de corrección en cuerpo (6 en una guía antigua; reaparece multa del 27-oct y 8-dic) · "No es que los pacientes no quieran… Es que nadie…" / "No midas solo la calificación" / "no solo a quien sale contento" · Decir solo la parte afirmativa ("La calificación general cambia poco mes a mes").
+- 2026-12-11 · Redactor · Clínica hipotética sin rótulo "Ejemplo" y enlace presentado con "lo explicamos completo en" (reaparece multa del 3-dic y 4-dic) · "Una clínica de estética en Laureles, Medellín, puede mandar…" / "lo explicamos completo en la guía…" · Rotular "Ejemplo inventado:" en el mismo párrafo y usar verbo distinto por enlace ("recorre").
 - 2026-12-09 · Redactor · Enlaces internos con "lo explica / está en la guía" y dos enlaces pegados en un párrafo de dato propio (página de venta; reaparece multa del 7-dic y 3-dic) · "Cómo lograr que las IA te citen lo explica la guía de…" / "La lista completa… está en la guía de…" · Un enlace por párrafo y verbo distinto ("recorre", "se detallan", "trae").
 - 2026-12-09 · Redactor · Frase de dato propio con salvedad, hueco y consejo encadenados con dos puntos (reaparece multa del 1, 2 y 3-dic) · "Aun así, muestra dónde hay espacio: una página… encaja justo en…" · Una frase por idea: salvedad, hueco, qué hacer.
 

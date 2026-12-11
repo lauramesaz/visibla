@@ -831,7 +831,7 @@ Tus pacientes llegan de cuatro municipios y tu ficha tiene una sola dirección. 
 ### Cómo conseguir más reseñas en Google para tu clínica
 URL: https://posicion-seo.com/blog/conseguir-resenas-google-clinica/
 El enlace para pedir reseñas existe y es gratis, pero casi ninguna clínica lo usa bien. Esto es lo que Google permite, lo que prohíbe y cómo responder sin romper el secreto profesional.
-- ¿Puedo dar un descuento a cambio de una reseña en Google? No. La política de contenido de Google Maps considera los incentivos (pagos, descuentos, tratamientos gratis) a cambio de una reseña como interacción falsa, y la reseña se puede retirar junto con sanciones a la ficha.
+- ¿Puedo dar un descuento a cambio de una reseña en Google? No. La política de contenido de Google Maps considera los incentivos (pagos, descuentos, tratamientos gratis) a cambio de una reseña como interacción falsa, y la reseña se puede retirar.
 - ¿Puedo pedirle reseña solo a los pacientes que salen contentos? No deberías. La misma política de Google trata como manipulación pedir reseñas solo a una parte de tus clientes, en lugar de pedirla a todos por igual.
 - ¿Las reseñas sirven solo para el paciente o también para el SEO? Las dos cosas. Google explica que la popularidad de tu ficha (uno de los tres factores del ranking local) depende en parte de cuántas reseñas tienes, además de lo que decide el paciente que las lee antes de escribir.
 

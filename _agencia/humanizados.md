@@ -11,7 +11,7 @@ Si una guía `[pendiente]` aparece mejorada en `registro.md` en los últimos 30 
 - [humanizado 2026-11-20 · nota 5→9] medir-clics-whatsapp-web · Cómo medir los clics a WhatsApp desde tu web (publicada 2026-10-03)
 - [humanizado 2026-11-27 · nota 5→8] ymyl-salud · YMYL en salud: qué le exige Google a la web de tu clínica (publicada 2026-10-04)
 - [humanizado 2026-12-04 · nota 5→9] seo-clinica-vascular · SEO para clínica vascular: cómo llenar tu agenda (publicada 2026-10-06)
-- [pendiente] conseguir-resenas-google-clinica · Cómo conseguir más reseñas en Google para tu clínica (publicada 2026-10-08)
+- [humanizado 2026-12-11 · nota 4→9] conseguir-resenas-google-clinica · Cómo conseguir más reseñas en Google para tu clínica (publicada 2026-10-08)
 - [pendiente] contenido-ia-google · Contenido con IA en tu blog: qué castiga Google (publicada 2026-10-17)
 - [pendiente] seo-clinicas-cartagena · SEO para clínicas en Cartagena: ficha, reseñas y contenido (publicada 2026-10-18)
 - [pendiente] velocidad-web-celular · Velocidad web en el celular: por qué pierdes pacientes (publicada 2026-10-19)
