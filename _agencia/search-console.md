@@ -59,6 +59,65 @@ Revisadas una por una: todas tienen canonical a sí mismas, ninguna tiene noinde
 4. ¿Cuántas de las 12 páginas ya están en Google?
 5. Lo que no se arregla desde la web: el dominio es nuevo y casi ninguna otra web lo enlaza. Mientras eso no cambie, las búsquedas de compra seguirán lejos (puesto 60 a 90).
 
+## Foto del 2026-12-14 (últimos 28 días: 15-nov a 12-dic)
+
+**Totales:** 0 clics · 353 apariciones en Google · CTR 0.0% · posición media 33.5
+
+### Países (top 10)
+país | clics | impresiones | posición
+---|---|---|---
+COL | 0 | 151 | 27.7
+ESP | 0 | 108 | 63.7
+USA | 0 | 36 | 7.2
+PER | 0 | 8 | 13.9
+DEU | 0 | 7 | 11.7
+ARG | 0 | 6 | 6.3
+MEX | 0 | 6 | 8.2
+CHL | 0 | 5 | 4.8
+VEN | 0 | 5 | 8.8
+AUT | 0 | 3 | 15.3
+
+### Búsquedas (top 10)
+búsqueda | clics | impresiones | posición
+---|---|---|---
+seo para clinicas oftalmologicas | 0 | 39 | 78.4
+seravena clinica | 0 | 21 | 8.9
+seo para clinicas esteticas | 0 | 19 | 72.9
+seo para clínicas | 0 | 10 | 65.4
+agencia seo para médicos | 0 | 9 | 83.6
+marketing para clínicas estéticas | 0 | 7 | 92.1
+publicidad para médicos en colombia | 0 | 7 | 43.0
+seo para cirugia capilar | 0 | 6 | 71.3
+seo für augenärzte | 0 | 4 | 2.0
+seravena | 0 | 4 | 11.0
+
+### Páginas (top 10)
+página | clics | impresiones | posición
+---|---|---|---
+/blog/publicidad-servicios-salud-colombia/ | 0 | 79 | 8.5
+/blog/seo-oftalmologos/ | 0 | 58 | 60.9
+/casos/seravena/ | 0 | 42 | 8.3
+/blog/seo-clinicas-esteticas/ | 0 | 32 | 68.2
+/blog/como-aparecer-en-google-maps-clinica/ | 0 | 20 | 7.1
+/ (inicio) | 0 | 17 | 43.6
+/blog/ymyl-salud/ | 0 | 14 | 4.6
+/seo-clinicas-capilares/ | 0 | 14 | 55.6
+/blog/fotos-antes-despues-clinica/ | 0 | 11 | 7.7
+/blog/tema/contenido-y-blog/ | 0 | 9 | 67.0
+
+### Salen pero nadie abre (puesto ≤ 20, ≥ 10 apariciones)
+- /blog/publicidad-servicios-salud-colombia/ · 79 apariciones · puesto 8,5
+- /casos/seravena/ · 42 · puesto 8,3
+- /blog/como-aparecer-en-google-maps-clinica/ · 20 · puesto 7,1
+- /blog/ymyl-salud/ · 14 · puesto 4,6
+- /blog/fotos-antes-despues-clinica/ · 11 · puesto 7,7
+
+### Indexación
+- **66 en Google**, 7 todavía no (de 73 en el sitemap): 4 "descubierta, sin indexar" y 3 "rastreada, sin indexar".
+- Sin indexar: aparecer-en-chatgpt-clinica, ideas-blog-clinicas, cuanto-tarda-el-seo, /blog/tema/seo-local/ (descubiertas); saber-si-chatgpt-recomienda-tu-clinica, instagram-vs-google-clinica, search-console-para-principiantes (rastreadas).
+
+**Lectura:** Frente a la foto del 7-dic: apariciones 282 → 353, clics 0 → 0. Colombia 136 → 151 (puesto 26,2 → 27,7). España subió de 43 a 108 apariciones en puesto ~64 (ruido que no sirve: no es mercado). Posición media 28,8 → 33,5 (empeoró porque entran más búsquedas lejanas). Páginas en Google: 64 → 66; quedan 7 esperando (las "rastreadas" ya las leyó Google y no le convencen: contenido flojo o muy parecido a otra; las "descubiertas" aún ni las lee). El inicio sigue sin ganar "seo para clínicas" (puesto 65 la búsqueda, inicio en 44 con 17 apariciones). Nuevo: "seo para clínicas estéticas" (19 apariciones, puesto 73) y "marketing para clínicas estéticas" (puesto 92) suben; la guía /blog/seo-clinicas-esteticas/ tiene 32 apariciones. Búsqueda a atacar: "seo para clínicas oftalmológicas" (39 apariciones, la más grande, puesto 78) con /blog/seo-oftalmologos/ (58 apariciones, puesto 61): reforzarla y enlazarla desde más páginas; y "publicidad para médicos en Colombia" (puesto 43; la guía sale en 8,5 con 79 apariciones pero sin clics: revisar su título). Lo que no se arregla desde la web: casi ninguna otra web enlaza al dominio.
+
 ## Foto del 2026-12-07 (últimos 28 días: 8-nov a 5-dic)
 
 **Totales:** 0 clics · 282 apariciones en Google · CTR 0.0% · posición media 28.8
