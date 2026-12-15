@@ -792,14 +792,14 @@ El paciente de fisioterapia no busca igual que el de una clínica estética: uno
 - ¿Qué puede decir el anuncio de un fisioterapeuta según la ley colombiana? La Ley 528 de 1999, que regula la profesión, pone la vigilancia de los anuncios de los fisioterapeutas en manos de su Consejo Profesional. En la práctica, eso significa lo mismo que para cualquier profesión de la salud en Colombia: nombre real, formación real y nada que prometa un resultado que no puedes garantizar.
 - ¿Cuánto tarda el SEO en traer pacientes a un centro de fisioterapia? Se cuenta en meses, no en semanas. La ficha de Google bien llena puede moverse rápido si antes estaba vacía o mal categorizada; las páginas de servicio y el contenido sobre cada tipo de dolor necesitan más tiempo porque Google tiene que encontrarlas, leerlas y confiar en ellas.
 
-### Search Console para principiantes: guía del dueño de clínica
+### Search Console para principiantes: qué es y para qué sirve
 URL: https://posicion-seo.com/blog/search-console-para-principiantes/
-Media hora al mes en Search Console alcanza para saber si te encuentran pacientes nuevos o solo quienes ya te conocen. Lo mostramos con la foto real de Search Console de posicion-seo.com.
+Search Console es gratis y muestra con qué búsquedas aparece tu clínica y si Google guardó tus páginas. Media hora al mes alcanza, y lo mostramos con la foto real de posicion-seo.com.
+- ¿Qué es Google Search Console y para qué sirve? Es una herramienta gratuita de Google que muestra cómo rinde tu web en la Búsqueda: con qué consultas apareces, cuántos clics recibes y si Google tiene guardadas tus páginas. También avisa por correo si encuentra un problema nuevo. Sirve para diagnosticar; tu posición solo cambia con lo que hagas en tus páginas.
 - ¿Search Console cuesta algo? No. Es un servicio gratuito de Google. Necesitas una cuenta de Google y verificar que la web es tuya, un trámite corto para quien administra tu dominio o tu página.
 - ¿Search Console y Google Analytics son lo mismo? No. Search Console muestra lo que pasa en Google antes del clic: con qué búsquedas apareciste, en qué posición y cuántos hicieron clic. Analytics muestra lo que pasa dentro de tu web después del clic, como cuántas personas tocaron el botón de WhatsApp, si ese clic está configurado para medirse. Se usan juntas.
 - ¿Cada cuánto debo revisar Search Console? Una vez al mes basta. Es lo que recomienda Google en su guía para empezar, además de entrar cuando hagas cambios en el contenido del sitio. Si aparece un problema nuevo, Google te escribe al correo.
 - Mi página dice "Rastreada: actualmente sin indexar". ¿Qué hago? Que Google ya la visitó y por ahora no la guardó. Puede guardarla más adelante. Mientras tanto, ponla al lado de tus otras páginas: si repite a una de ellas, únelas; si no, dale una respuesta que solo esa página tenga, y vuelve a mirar en un mes.
-- ¿Puedo ver en Search Console de qué ciudad me buscan? No. El informe de rendimiento llega hasta el país. Para ver tu zona, filtra las búsquedas que llevan el nombre de tu ciudad o de tus barrios cercanos, como "cedritos" o "usaquén".
 
 ### Cómo aparecer en ChatGPT y que recomiende tu clínica
 URL: https://posicion-seo.com/blog/aparecer-en-chatgpt-clinica/
