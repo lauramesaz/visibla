@@ -6,6 +6,10 @@
 
 ## Activas
 
+- 2026-12-16 · Redactor · Antítesis "X y no Y" en sección y negaciones de corrección (3 en la sección de directorios; reaparece multa del 27-oct y 15-dic) · "Esas preguntas son de fisioterapia y no de ortopedia" / "el dato que el directorio no da" · Decir solo lo afirmativo ("Las cinco preguntas eran de fisioterapia, una especialidad vecina").
+- 2026-12-16 · Redactor · Párrafo de recomendación con tres órdenes encadenadas en una sola frase de más de 50 palabras (reaparece multa del 1, 3 y 9-dic) · "la lectura práctica es completar el perfil…, que la web diga lo mismo y que cada página… tenga el dato…" · Una frase por orden y enlace con su propio verbo ("recorre").
+- 2026-12-16 · Redactor · Conclusión de fondo no respaldada por la cifra, en FAQ (nuevo) · "indica que el perfil de directorio pesa tanto como tu web" · Dar el consejo como recomendación ("conviene cuidar…") y no como lo que la muestra demuestra.
+
 - 2026-12-15 · Redactor · Entrada que vuelve a abrir con definición de enciclopedia (reaparece multa del 11-nov) · "Google Search Console es una herramienta gratuita de Google que muestra…" · Abrir con lo que ve el dueño ("Entras a Search Console, ves gráficas… y no sabes qué hacer") y meter la definición después.
 - 2026-12-15 · Redactor · Antítesis en FAQ y "la decisión es X" tras un dato (reaparece multa del 11-nov y 27-oct) · "No sirve para pagar anuncios ni cambia por sí sola tu posición: es una herramienta para diagnosticar" / "y la decisión es escribir páginas…" · Decir solo la parte afirmativa y la acción en frase propia ("Toca escribir páginas…").
 - 2026-12-15 · Redactor · Dos enlaces internos en un mismo párrafo de cierre (reaparece multa del 5, 9 y 11-nov) · "cuánto tarda el SEO… explica…, y la guía completa… cubre…" · Un enlace por párrafo, con verbo distinto.
