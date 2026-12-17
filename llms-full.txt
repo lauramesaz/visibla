@@ -555,6 +555,15 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Qué debe tener la página web de una clínica: lista de 12
+URL: https://posicion-seo.com/blog/pagina-web-para-clinica/
+Una lista de 12 puntos para revisar la web de tu clínica antes de pagar SEO, con la norma de datos personales y lo que Google pide en el celular.
+- ¿Qué debe tener la página web de una clínica? Datos de contacto y ubicación iguales a los de tu ficha de Google, una página por cada servicio, las personas que atienden, una política de tratamiento de datos, un botón de WhatsApp que funcione y una versión de celular con el mismo contenido que la de computador.
+- ¿Necesito una página web si ya tengo Instagram y ficha de Google? Conviene tenerla. La ficha y las redes son de plataformas ajenas, y en la prueba de Visibla las respuestas de la IA se apoyaron sobre todo en directorios y casi nada en webs propias de clínicas. Una web con páginas por servicio es el lugar donde tú controlas lo que se dice.
+- ¿La web de mi clínica necesita política de datos personales? Si recoges datos de pacientes por formularios, WhatsApp o agendamiento, la Ley 1581 de 2012 y el Decreto 1377 de 2013 te piden una política de tratamiento que los titulares puedan conocer. El decreto fija qué debe incluir, como el responsable, los derechos y el procedimiento para reclamar.
+- ¿Cuánto cuesta una página web para una clínica? Depende del alcance y varía mucho entre proveedores; en esta guía no damos una cifra sin fuente. Pide la lista de lo que incluye y compárala con los 12 puntos de la tabla.
+- ¿Primero la web o primero el SEO? Primero revisa la web, porque el SEO trabaja sobre lo que ya existe. Si faltan las páginas por servicio o el celular falla, el SEO no tiene sobre qué construir.
+
 ### Cómo conseguir pacientes para tu consultorio particular
 URL: https://posicion-seo.com/blog/conseguir-pacientes-consultorio-particular/
 Los cuatro canales que sostienen un consultorio particular, qué exige Google a un médico independiente y qué mostró el Índice de visibilidad en IA de Visibla sobre los perfiles individuales de Doctoralia.

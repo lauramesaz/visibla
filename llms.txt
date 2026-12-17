@@ -83,6 +83,7 @@ Respuestas completas, servicios y casos con sus preguntas frecuentes: https://po
 
 ## Guías
 
+- [Qué debe tener la página web de una clínica: lista de 12](https://posicion-seo.com/blog/pagina-web-para-clinica/): Una lista de 12 puntos para revisar la web de tu clínica antes de pagar SEO, con la norma de datos personales y lo que Google pide en el celular.
 - [Cómo conseguir pacientes para tu consultorio particular](https://posicion-seo.com/blog/conseguir-pacientes-consultorio-particular/): Los cuatro canales que sostienen un consultorio particular, qué exige Google a un médico independiente y qué mostró el Índice de visibilidad en IA de Visibla sobre los perfiles individuales de Doctoralia.
 - [Qué incluye un servicio de SEO para clínicas: lista de 10](https://posicion-seo.com/blog/que-incluye-servicio-seo-clinicas/): Una lista de 10 entregables de un servicio de SEO para clínicas, con la forma de comprobar cada uno y una tabla para comparar dos cotizaciones.
 - [Cómo saber si ChatGPT recomienda tu clínica](https://posicion-seo.com/blog/saber-si-chatgpt-recomienda-tu-clinica/): Un método para medir cada mes si ChatGPT y Gemini nombran a tu clínica: qué preguntas hacer, cuántas veces, qué anotar en una hoja de registro y cómo leer quién sale en tu lugar.

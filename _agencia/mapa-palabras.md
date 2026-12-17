@@ -118,6 +118,7 @@
 | ymyl salud | /blog/ymyl-salud/ | informativa | — |
 | ideas de blog para clínicas | /blog/ideas-blog-clinicas/ | informativa | — |
 | página de servicio clínica | /blog/pagina-servicio-clinica/ | informativa | — |
+| página web para clínica | /blog/pagina-web-para-clinica/ | informativa | — (publicada 17-dic-2026; autocompletado de Google Colombia del 17-dic: "pagina web para clinica") |
 | schema clínica médica | /blog/schema-clinica-medica/ | informativa | — |
 | velocidad web celular | /blog/velocidad-web-celular/ | informativa | — |
 | errores de seo en clínicas | /blog/errores-seo-clinicas/ | informativa | — |
