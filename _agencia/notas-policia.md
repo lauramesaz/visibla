@@ -6,6 +6,10 @@
 
 ## Activas
 
+- 2026-12-18 · Redactor · Guía antigua con cierre "Qué hacer hoy en 10 minutos" y remate de venta tras la lista de chequeo (reaparece multa del 7-nov, 11-nov y 11-dic) · "Si prefieres que alguien revise el blog completo contigo, ahí tienes el método de Visibla" · Titular con lo que se revisa y dejar el enlace de venta en la sección donde cuenta el método.
+- 2026-12-18 · Redactor · Antítesis encadenadas "no está en X: está en Y" / "no significa… significa" (6 en una guía antigua; reaparece multa del 27-oct y 11-dic) · "La diferencia no está en la herramienta: está en si responde algo real" · Decir solo lo afirmativo.
+- 2026-12-18 · Redactor · Párrafo de dato propio que junta fecha, cifras, salvedad y conclusión en una frase de más de 60 palabras (reaparece multa del 1, 3 y 16-dic) · "El blog de Clínica Seravena… Esa cifra no se puede atribuir… Lo que sí muestra es…" · Un párrafo para el caso y otro para la cifra con su salvedad.
+
 - 2026-12-17 · Redactor · Enlaces internos con "lo cuenta / lo trata / está en la guía de" y varios enlaces pegados en un párrafo (reaparece multa del 5, 17 y 26-nov y 3-dic) · "Cómo armar cada una lo cuenta la guía de…" / "El código listo para copiar está en la guía de…" · Verbo y motivo distintos por enlace ("recorre", "usa", "lee") y un enlace por párrafo.
 - 2026-12-17 · Redactor · Frase que anuncia la tabla y "sí" enfático (reaparece multa del 12-nov y 27-oct) · "Esta tabla es una lista de chequeo…" / "cuando sí llegue a él" · Ir directo ("Marca cada fila…") y decir solo el hecho.
 - 2026-12-17 · Redactor · Apertura de sección con "No todo se arregla desde…" y "Y ninguna web promete…" (negación como arranque; reaparece multa del 27-oct) · "No todo se arregla desde la web." · Abrir con lo que sí ocurre ("Arreglar la web no cubre todo" o el dato directo).
