@@ -164,3 +164,5 @@ Las madres NO persiguen las búsquedas de compra de las páginas de venta ("seo 
 - `/blog/seo-clinicas-esteticas/` tiene como keyword "seo para clínicas estéticas", que es de `/agencia-seo-clinicas-esteticas/`. VIS-10 le cambia la keyword a "qué tratamientos de tu clínica estética necesitan página propia".
 - Resuelto el 7-nov: `/blog/agencia-seo-clinicas-medellin/` pasó a "seo para clínicas en Medellín" (informativa) y "agencia seo clínicas medellín" es de `/agencia-seo-clinicas-medellin/`. Conserva la URL vieja para no perder lo ganado.
 - Resuelto el 13-nov: `/casos/seravena/` salía en el puesto 6-8 cuando alguien busca la clínica por su nombre. Su title ahora es "Caso de SEO: Clínica Seravena, Medellín | Visibla" y el segundo párrafo manda a clinicaseravena.com a quien busca la clínica. No se persigue ese clic.
+
+| perfil de empresa suspendido google | /blog/perfil-empresa-suspendido-google-clinica/ | informativa | publicada 2026-12-21 (autocompletado de Google Colombia: «perfil de empresa suspendido google») |

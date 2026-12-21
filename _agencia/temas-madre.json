@@ -8,7 +8,7 @@
     "h1": "Google Maps y reseñas para clínicas: todas las guías",
     "sub": "La ficha de Google suele ser lo primero que un paciente ve de tu clínica. Aquí están, en orden, las guías para tenerla completa y bien cuidada.",
     "encorto": "Para muchos pacientes, la ficha de Google es lo primero que ven de una clínica: dirección, horario, fotos y reseñas. Estas guías de Visibla explican cómo crear y verificar la ficha, qué poner en cada campo, cómo pedir reseñas dentro de las reglas de Google y cómo responder una reseña negativa sin revelar datos del paciente.",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-21",
     "chequeo": [
       {
         "slug": "como-aparecer-en-google-maps-clinica",
@@ -25,6 +25,10 @@
       {
         "slug": "responder-resenas-negativas-pacientes",
         "accion": "Responde las reseñas negativas sin confirmar que la persona es paciente ni dar datos de su salud. Guía:"
+      },
+      {
+        "slug": "perfil-empresa-suspendido-google-clinica",
+        "accion": "Si Google suspendió tu ficha, corrige la causa y apela una sola vez. Guía:"
       }
     ]
   },

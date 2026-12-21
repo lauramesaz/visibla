@@ -555,6 +555,15 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Perfil de empresa suspendido en Google: cómo recuperarlo
+URL: https://posicion-seo.com/blog/perfil-empresa-suspendido-google-clinica/
+Qué hacer cuando Google suspende la ficha de tu clínica: las causas que describe su ayuda, una lista de 10 puntos para revisar antes de apelar y los pasos de la apelación.
+- ¿Por qué suspendieron el perfil de empresa de mi clínica? Google dice que puede suspender o inhabilitar los perfiles que no cumplen sus lineamientos, o todos los de una cuenta si esa cuenta queda restringida. En su ayuda aparecen como causas el nombre con datos de más, una dirección que es un apartado postal u oficina virtual, varios perfiles para el mismo negocio y un negocio que no existe en la ubicación indicada. La notificación de la herramienta de apelaciones muestra la política que se te atribuye.
+- ¿Cuánto tarda Google en responder una apelación? La página de ayuda no da un plazo. Dice que Google revisa la apelación y envía la decisión por correo electrónico, y que el estado se ve en la herramienta de apelaciones como enviada, aprobada o no aprobada.
+- ¿Puedo crear un perfil nuevo mientras el otro está suspendido? No lo hagas. Google pide expresamente no crear un nuevo Perfil de Negocio para la misma empresa, y la política indica que solo debe haber un perfil por empresa.
+- ¿Puedo apelar más de una vez? La ayuda de Google dice que las apelaciones solo se pueden enviar una vez. Si la rechazan, indica que puedes pedir una revisión adicional con evidencia nueva. Por eso conviene corregir primero y apelar después.
+- ¿Una clínica con varios médicos puede tener varios perfiles? Puede tener uno para la clínica y uno por cada profesional que atienda al público en esa ubicación, con el nombre del profesional sin el de la organización. Un mismo profesional no debe tener varios perfiles, uno por cada especialidad.
+
 ### Qué debe tener la página web de una clínica: lista de 12
 URL: https://posicion-seo.com/blog/pagina-web-para-clinica/
 Una lista de 12 puntos para revisar la web de tu clínica antes de pagar SEO, con la norma de datos personales y lo que Google pide en el celular.
