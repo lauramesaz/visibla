@@ -36,7 +36,7 @@ Primero las que además tienen clínica inventada.
 
 ## B. Fisioterapia frente a nutrición
 
-8. [pendiente] seo-fisioterapia · Subtítulos distintos de los de seo-nutricionista (hoy se parecen demasiado; VIS-10). "seo para traumatologos" es de /seo-traumatologos/ (publicada el 7-nov): no atacarla aquí; enlazarla una vez.
+8. [hecho 2026-12-22 · SEO 88 · humanidad 6→8,5 / 9] seo-fisioterapia · Subtítulos distintos de los de seo-nutricionista (hoy se parecen demasiado; VIS-10). "seo para traumatologos" es de /seo-traumatologos/ (publicada el 7-nov): no atacarla aquí; enlazarla una vez.
 
 ## C. Revisión legal contra la norma oficial
 
