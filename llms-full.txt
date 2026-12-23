@@ -217,6 +217,7 @@ Qué incluye: Ficha de Maps sin errores: Nombre real, pin en la entrada correcta
 - ¿Trabajan con clínicas de Cali aunque no tengan oficina allá? Sí. Trabajamos de forma remota con clínicas de toda Colombia. La revisión, el contenido y los informes son en línea, y hablamos por WhatsApp o videollamada.
 - ¿Vale la pena hacer páginas en inglés? Solo si tu clínica ya atiende extranjeros y alguien del equipo puede responderles en su idioma. Si no, conviene empezar por las búsquedas de tu zona en español.
 - Tengo una sede en el sur y otra en el norte, ¿qué hago con Google? Una ficha por cada sede real, cada una con su dirección, horario, fotos y reseñas, y una página en la web para cada sede. Así cada una compite en su polo.
+- ¿Aparece mi clínica cuando alguien le pregunta a una IA por un especialista en Cali? Depende de lo que el buscador encuentre. En nuestra medición del 30 de noviembre de 2026, las 24 preguntas sobre Cali devolvieron 408 fuentes y solo 7 eran webs propias de clínicas u hospitales colombianos. Con una página por tratamiento y una ficha de Google sin errores le das al buscador algo que citar, aunque nadie puede asegurar que una IA te nombre.
 - ¿Cuánto cuesta? Los precios están publicados en https://posicion-seo.com/plan-seo/ (plan de 90 días con precio fijo).
 
 ### Agencia SEO para clínicas estéticas: que te elijan cuando buscan botox
