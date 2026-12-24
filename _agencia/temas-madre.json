@@ -162,7 +162,7 @@
     "h1": "Contenido y blog para clínicas: todas las guías",
     "sub": "Qué escribir en la web de tu clínica, en qué orden y cómo hacerlo para que Google confíe en un contenido de salud.",
     "encorto": "Google le exige más a una web de salud que a una tienda, porque lo que dice puede afectar a alguien. Estas guías de Visibla explican cómo armar la página de cada tratamiento, cómo elegir temas de blog con las preguntas que ya llegan por WhatsApp, qué significa YMYL y qué tarea va en Instagram y cuál en Google.",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-24",
     "chequeo": [
       {
         "slug": "seo-para-clinicas",
@@ -179,6 +179,10 @@
       {
         "slug": "pagina-servicio-clinica",
         "accion": "Arma una página por tratamiento con la estructura completa y sin prometer resultados. Guía:"
+      },
+      {
+        "slug": "landing-page-clinicas",
+        "accion": "Arma la página a la que llegan los clics de tu anuncio con una sola acción y el mismo mensaje. Guía:"
       },
       {
         "slug": "ideas-blog-clinicas",

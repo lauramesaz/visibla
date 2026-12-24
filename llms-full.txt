@@ -555,6 +555,15 @@ El índice se repite cada trimestre, el primer lunes, con las mismas 120 pregunt
 
 ## Guías
 
+### Landing page para clínicas: qué lleva para que te escriban
+URL: https://posicion-seo.com/blog/landing-page-clinicas/
+La landing page de una clínica es la página a la que llega quien hace clic en tu anuncio. Incluye la lista de 10 puntos de Visibla, lo que Google mide de ella y lo que la norma colombiana exige a la publicidad.
+- ¿Qué es una landing page para una clínica? Es una página hecha para un solo anuncio y un solo tratamiento. Repite lo que prometió el anuncio y ofrece una acción clara, normalmente escribir por WhatsApp o pedir una valoración.
+- ¿Puedo mandar el anuncio a la página de inicio de mi web? Se puede, pero la página de inicio habla de todos tus servicios a la vez. Quien hizo clic en un anuncio de un tratamiento concreto necesita ver ese tratamiento al llegar. Google recomienda que la página de destino tenga lo que la persona buscaba y que el mensaje se mantenga igual del anuncio a la página.
+- ¿Qué debe tener la landing page de una clínica estética? Un titular igual al del anuncio, para quién es el tratamiento, cómo es el proceso, quién lo hace, el botón de WhatsApp a la vista, las dudas más frecuentes y la política de datos junto al formulario. Nada que prometa un resultado que no puedas sostener.
+- ¿La landing page ayuda al SEO? Una landing hecha para pauta cumple un trabajo distinto al de la página de servicio que aparece en Google sin pagar. Si la creas solo para la pauta, conviene no tratarla como la página que posiciona el tratamiento. Para posicionar un tratamiento en Google se usa su página de servicio.
+- ¿Cuánto tarda en saberse si la landing funciona? Cuando ya reciba clics suficientes para comparar. Mide cuántos hacen clic en WhatsApp sobre el total de visitas y compara contra otra versión. Con pocos clics, la cifra puede ser ruido.
+
 ### Perfil de empresa suspendido en Google: cómo recuperarlo
 URL: https://posicion-seo.com/blog/perfil-empresa-suspendido-google-clinica/
 Qué hacer cuando Google suspende la ficha de tu clínica: las causas que describe su ayuda, una lista de 10 puntos para revisar antes de apelar y los pasos de la apelación.

@@ -83,6 +83,7 @@ Respuestas completas, servicios y casos con sus preguntas frecuentes: https://po
 
 ## Guías
 
+- [Landing page para clínicas: qué lleva para que te escriban](https://posicion-seo.com/blog/landing-page-clinicas/): La landing page de una clínica es la página a la que llega quien hace clic en tu anuncio. Incluye la lista de 10 puntos de Visibla, lo que Google mide de ella y lo que la norma colombiana exige a la publicidad.
 - [Perfil de empresa suspendido en Google: cómo recuperarlo](https://posicion-seo.com/blog/perfil-empresa-suspendido-google-clinica/): Qué hacer cuando Google suspende la ficha de tu clínica: las causas que describe su ayuda, una lista de 10 puntos para revisar antes de apelar y los pasos de la apelación.
 - [Qué debe tener la página web de una clínica: lista de 12](https://posicion-seo.com/blog/pagina-web-para-clinica/): Una lista de 12 puntos para revisar la web de tu clínica antes de pagar SEO, con la norma de datos personales y lo que Google pide en el celular.
 - [Cómo conseguir pacientes para tu consultorio particular](https://posicion-seo.com/blog/conseguir-pacientes-consultorio-particular/): Los cuatro canales que sostienen un consultorio particular, qué exige Google a un médico independiente y qué mostró el Índice de visibilidad en IA de Visibla sobre los perfiles individuales de Doctoralia.
