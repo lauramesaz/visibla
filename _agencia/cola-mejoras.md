@@ -68,7 +68,7 @@ Orden desde el 13-nov (plan orgánico): primero las de ciudad que ya salen en Go
 
 20. [hecho 2026-12-02 · SEO 90 · humanidad 7→9 / 9] agencia-seo-clinicas-pereira · Meter con naturalidad "agencia seo pereira", "seo pereira" y "posicionamiento seo pereira".
 21. [hecho 2026-12-16 · SEO 88 · humanidad 7→8 / 9] seo-traumatologos · publicada el 7-nov: no antes del 7-dic.
-22. [pendiente] seo-medicos · publicada el 7-nov: no antes del 7-dic. FAQ con "agencia seo para médicos".
+22. [hecho 2026-12-30 · SEO 89 · humanidad 6→8,5 / 8,5] seo-medicos · publicada el 7-nov: no antes del 7-dic. FAQ con "agencia seo para médicos".
 23. [pendiente] seo-clinicas-capilares · publicada el 7-nov: no antes del 7-dic.
 24. [pendiente] agencia-seo-clinicas-medellin · publicada el 7-nov: no antes del 7-dic.
 25. [pendiente] seo-dermatologos
