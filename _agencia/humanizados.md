@@ -14,7 +14,7 @@ Si una guía `[pendiente]` aparece mejorada en `registro.md` en los últimos 30 
 - [humanizado 2026-12-11 · nota 4→9] conseguir-resenas-google-clinica · Cómo conseguir más reseñas en Google para tu clínica (publicada 2026-10-08)
 - [humanizado 2026-12-18 · nota 5→9] contenido-ia-google · Contenido con IA en tu blog: qué castiga Google (publicada 2026-10-17)
 - [humanizado 2026-12-25 · nota 5→10] seo-clinicas-cartagena · SEO para clínicas en Cartagena: ficha, reseñas y contenido (publicada 2026-10-18)
-- [pendiente] velocidad-web-celular · Velocidad web en el celular: por qué pierdes pacientes (publicada 2026-10-19)
+- [humanizado 2027-01-01 · nota 5→9] velocidad-web-celular · Velocidad web en el celular: por qué pierdes pacientes (publicada 2026-10-19)
 - [pendiente] pagina-servicio-clinica · Página de servicio de tu clínica: guía para que convierta (publicada 2026-10-21)
 - [pendiente] seo-nutricionista · SEO para nutricionistas y clínicas de obesidad (publicada 2026-10-22)
 - [pendiente] cerca-de-mi-clinica · Búsquedas cerca de mí: cómo ganarlas con tu clínica (publicada 2026-10-23)

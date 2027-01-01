@@ -762,12 +762,12 @@ El formulario de contacto o de citas de tu web recoge datos de salud, y esos son
 
 ### Velocidad web en el celular: por qué pierdes pacientes
 URL: https://posicion-seo.com/blog/velocidad-web-celular/
-Google clasifica tu web usando la versión que se ve en el celular, no la del computador de tu oficina. Esta guía te muestra cómo medir la velocidad gratis en dos minutos, qué la hace lenta en las webs de clínicas y qué arreglar primero.
-- ¿Qué tan rápida debe ser mi web en el celular? Google considera buena una página cuando el elemento principal se ve en 2,5 segundos o menos, responde a un toque en 200 milisegundos o menos y casi no se mueve mientras carga. Lo mides gratis en PageSpeed Insights; no necesitas memorizar las cifras, solo mirar si tu página sale en verde.
-- ¿La velocidad de mi web afecta mi posición en Google? Es una de las señales de la experiencia de página que Google usa. Una web lenta no te saca del mapa si el contenido es bueno, porque Google prioriza la relevancia; pero entre dos páginas con contenido parecido, la más rápida tiene ventaja para aparecer más arriba.
+Google clasifica tu web con la versión que carga en el celular. Aquí ves cómo medir la velocidad gratis en dos minutos, qué la vuelve lenta en las webs de clínicas y qué arreglar primero.
+- ¿Qué tan rápida debe ser mi web en el celular? Google considera buena una página cuando el elemento principal se ve en 2,5 segundos o menos, responde a un toque en 200 milisegundos o menos y casi no se mueve mientras carga. Lo mides gratis en PageSpeed Insights y basta con mirar si tu página sale en verde.
+- ¿La velocidad de mi web afecta mi posición en Google? Es una de las señales de la experiencia de página que Google usa. Con buen contenido, una web lenta sigue apareciendo, porque Google prioriza la relevancia. Cuando hay mucho contenido útil sobre lo mismo, una buena experiencia de página puede ayudarte a destacar.
 - ¿Cómo mido la velocidad de mi web gratis? Entra a pagespeed.web.dev, pega la URL de tu página y pulsa analizar. En unos segundos te da un puntaje para celular y otro para computador, más una lista de oportunidades con el tiempo que ahorrarías arreglando cada una.
-- ¿Por qué mi web es lenta en el celular si en la computadora de mi consultorio se ve rápida? Porque Google y tus pacientes la evalúan en condiciones distintas a las de tu oficina: una red 4G o 5G variable en vez de wifi fijo, y un procesador de celular en vez del de un computador. Revisa siempre el puntaje de 'Mobile' en PageSpeed Insights, no el de escritorio.
-- ¿Cuánto cuesta arreglar la velocidad de mi web? Depende de la causa: comprimir fotos o quitar un widget duplicado puede resolverlo en una tarde de trabajo; migrar de hosting o rehacer la plantilla toma más tiempo. No hay una cifra única sin revisar primero qué está pesando tu página.
+- ¿Por qué mi web es lenta en el celular si en la computadora de mi consultorio se ve rápida? Porque Google y tus pacientes la ven con una red 4G o 5G variable y un procesador de celular, muy lejos del wifi fijo y el computador de tu oficina. Revisa siempre el puntaje de 'Mobile' en PageSpeed Insights.
+- ¿Cuánto cuesta arreglar la velocidad de mi web? Depende de la causa: comprimir fotos o quitar un widget duplicado puede resolverlo en una tarde de trabajo, y migrar de hosting o rehacer la plantilla toma más tiempo. No hay una cifra única sin revisar primero qué está pesando tu página.
 
 ### SEO para clínicas en Cartagena: ficha, reseñas y contenido
 URL: https://posicion-seo.com/blog/seo-clinicas-cartagena/

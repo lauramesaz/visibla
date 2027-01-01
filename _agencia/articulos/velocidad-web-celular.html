@@ -3,17 +3,17 @@
   "titulo": "Velocidad web en el celular: por qué pierdes pacientes",
   "meta": "Cómo saber si la velocidad de tu web en el celular te quita pacientes y posiciones en Google, con la herramienta gratuita y qué arreglar primero.",
   "fecha": "2026-10-19",
-  "modificado": "2026-10-19",
+  "modificado": "2027-01-01",
   "categoria": "SEO local",
   "keyword": "velocidad web celular",
   "lectura": 6,
-  "resumen": "Google clasifica tu web usando la versión que se ve en el celular, no la del computador de tu oficina. Esta guía te muestra cómo medir la velocidad gratis en dos minutos, qué la hace lenta en las webs de clínicas y qué arreglar primero.",
+  "resumen": "Google clasifica tu web con la versión que carga en el celular. Aquí ves cómo medir la velocidad gratis en dos minutos, qué la vuelve lenta en las webs de clínicas y qué arreglar primero.",
   "faq": [
-    {"q": "¿Qué tan rápida debe ser mi web en el celular?", "a": "Google considera buena una página cuando el elemento principal se ve en 2,5 segundos o menos, responde a un toque en 200 milisegundos o menos y casi no se mueve mientras carga. Lo mides gratis en PageSpeed Insights; no necesitas memorizar las cifras, solo mirar si tu página sale en verde."},
-    {"q": "¿La velocidad de mi web afecta mi posición en Google?", "a": "Es una de las señales de la experiencia de página que Google usa. Una web lenta no te saca del mapa si el contenido es bueno, porque Google prioriza la relevancia; pero entre dos páginas con contenido parecido, la más rápida tiene ventaja para aparecer más arriba."},
+    {"q": "¿Qué tan rápida debe ser mi web en el celular?", "a": "Google considera buena una página cuando el elemento principal se ve en 2,5 segundos o menos, responde a un toque en 200 milisegundos o menos y casi no se mueve mientras carga. Lo mides gratis en PageSpeed Insights y basta con mirar si tu página sale en verde."},
+    {"q": "¿La velocidad de mi web afecta mi posición en Google?", "a": "Es una de las señales de la experiencia de página que Google usa. Con buen contenido, una web lenta sigue apareciendo, porque Google prioriza la relevancia. Cuando hay mucho contenido útil sobre lo mismo, una buena experiencia de página puede ayudarte a destacar."},
     {"q": "¿Cómo mido la velocidad de mi web gratis?", "a": "Entra a pagespeed.web.dev, pega la URL de tu página y pulsa analizar. En unos segundos te da un puntaje para celular y otro para computador, más una lista de oportunidades con el tiempo que ahorrarías arreglando cada una."},
-    {"q": "¿Por qué mi web es lenta en el celular si en la computadora de mi consultorio se ve rápida?", "a": "Porque Google y tus pacientes la evalúan en condiciones distintas a las de tu oficina: una red 4G o 5G variable en vez de wifi fijo, y un procesador de celular en vez del de un computador. Revisa siempre el puntaje de 'Mobile' en PageSpeed Insights, no el de escritorio."},
-    {"q": "¿Cuánto cuesta arreglar la velocidad de mi web?", "a": "Depende de la causa: comprimir fotos o quitar un widget duplicado puede resolverlo en una tarde de trabajo; migrar de hosting o rehacer la plantilla toma más tiempo. No hay una cifra única sin revisar primero qué está pesando tu página."}
+    {"q": "¿Por qué mi web es lenta en el celular si en la computadora de mi consultorio se ve rápida?", "a": "Porque Google y tus pacientes la ven con una red 4G o 5G variable y un procesador de celular, muy lejos del wifi fijo y el computador de tu oficina. Revisa siempre el puntaje de 'Mobile' en PageSpeed Insights."},
+    {"q": "¿Cuánto cuesta arreglar la velocidad de mi web?", "a": "Depende de la causa: comprimir fotos o quitar un widget duplicado puede resolverlo en una tarde de trabajo, y migrar de hosting o rehacer la plantilla toma más tiempo. No hay una cifra única sin revisar primero qué está pesando tu página."}
   ],
   "fuentes": [
     {"t": "Google Search Central · Preguntas frecuentes sobre indexación mobile-first", "u": "https://developers.google.com/search/mobile-sites/faq"},
@@ -25,38 +25,48 @@
   ],
  "cta": {"titulo": "¿Cuánto tarda tu web en abrir en un celular? Mídelo gratis"}}
 -->
-<p>Si tu web tarda varios segundos en abrir en el celular, la velocidad sí te está costando pacientes: una parte se va antes de leer una palabra. Y Google no mira la versión que se ve en la pantalla grande de tu oficina, sino la que carga en un celular con datos móviles. Una web lenta ahí te pesa doble: en pacientes que se cansan de esperar y en cómo te clasifica el buscador.</p>
+<p>Alguien busca "dermatólogo cerca de mí", toca el resultado de tu clínica y la pantalla del celular sigue en blanco varios segundos. Una parte de esas visitas se va antes de leer una palabra. Además, Google clasifica tu web con la versión que carga en un celular con datos móviles, así que la velocidad de tu web en el celular pesa doble: en pacientes que se cansan de esperar y en cómo te ubica el buscador.</p>
 
-<p>Esta guía es para el dueño o la gerente que ya tiene web y quiere saber si la velocidad le juega en contra. No es para quien recién va a construirla. Si todavía no tienes resueltos los básicos de SEO, empieza por la <a href="/blog/seo-para-clinicas/">guía completa de SEO para clínicas</a> y vuelve aquí cuando quieras revisar la velocidad.</p>
+<p>Esta guía es para el dueño o la gerente que ya tiene web y quiere saber si la velocidad le juega en contra. Si todavía faltan los básicos de SEO, empieza por la <a href="/blog/seo-para-clinicas/">guía completa de SEO para clínicas</a> y vuelve aquí para revisar la velocidad.</p>
 
 <h2>Qué tan lenta es "lenta", según Google</h2>
 
-<p>Google mide tres cosas concretas para decidir si una página carga bien, y las llama Core Web Vitals. La primera es cuánto tarda en verse el elemento más grande de la pantalla, casi siempre la foto de portada. Por debajo de 2,5 segundos se considera buena; por encima de 4, ya es un problema. La segunda es qué tan rápido responde la página cuando alguien toca un botón: 200 milisegundos o menos está bien, más de 500 es demasiado. La tercera mide cuánto se mueven los elementos mientras la página sigue cargando, por ejemplo cuando el botón de WhatsApp salta de lugar justo cuando ibas a tocarlo. Por debajo de 0,1 en esa escala está bien. Google explica estos umbrales con detalle en la <a href="https://web.dev/articles/defining-core-web-vitals-thresholds">documentación de Core Web Vitals</a>, y los mide con datos de usuarios reales de Chrome, no solo en un laboratorio. Según la <a href="https://developers.google.com/search/docs/appearance/page-experience">guía oficial de experiencia de página</a>, Google siempre prioriza el contenido más relevante aunque la experiencia de esa página no sea perfecta. Pero entre dos páginas con contenido parecido, la que carga mejor tiene ventaja para aparecer más arriba.</p>
+<p>Google mide tres cosas concretas para decidir si una página carga bien, y las llama Core Web Vitals. La primera es cuánto tarda en verse el elemento más grande de la pantalla, casi siempre la foto de portada. Por debajo de 2,5 segundos se considera buena; por encima de 4, ya es un problema.</p>
 
-<h2>Por qué a Google le importa la versión de celular y no la del computador de tu oficina</h2>
+<p>La segunda es qué tan rápido responde la página cuando alguien toca un botón: 200 milisegundos o menos está bien, más de 500 es demasiado. La tercera mide cuánto se mueven los elementos mientras la página sigue cargando, por ejemplo cuando el botón de WhatsApp salta de lugar justo cuando ibas a tocarlo. Por debajo de 0,1 en esa escala está bien.</p>
 
-<p>Desde hace varios años, Google usa lo que llama indexación mobile-first. Rastrea y clasifica tu web con la versión que ve un celular, aunque tú la revises siempre desde el computador del consultorio. Lo explica así la <a href="https://developers.google.com/search/mobile-sites/faq">documentación oficial sobre indexación mobile-first</a>: el contenido se recopila con el rastreador de celular. Es esa versión la que entra al índice y decide tu posición.</p>
+<p>Google detalla estos umbrales en la <a href="https://web.dev/articles/defining-core-web-vitals-thresholds">documentación de Core Web Vitals</a> y los comprobó con datos de usuarios reales de Chrome.</p>
 
-<p>Eso importa más en Colombia de lo que parece. Al cierre del primer trimestre de 2025, el país tenía 49,1 millones de accesos móviles a internet. La cobertura llegaba al 92 % de la población, según el <a href="https://mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/404518:Colombia-cerro-el-primer-trimestre-de-2025-con-mas-de-49-millones-de-accesos-moviles-a-Internet">reporte del Ministerio TIC</a>. La mayoría de quienes buscan "dermatólogo cerca de mí" o "clínica de várices en Medellín" lo hacen con el celular en la mano, no sentados frente a un monitor.</p>
+<p>Según la <a href="https://developers.google.com/search/docs/appearance/page-experience">guía oficial de experiencia de página</a>, Google siempre prioriza el contenido más relevante aunque la experiencia de esa página sea mejorable. Cuando hay mucho contenido útil sobre lo mismo, una buena experiencia de página puede ayudarte a destacar.</p>
+
+<h2>Por qué Google usa la versión de celular de tu web</h2>
+
+<p>Desde hace varios años, Google usa lo que llama indexación mobile-first. Rastrea y clasifica tu web con la versión que ve un celular, aunque tú la revises desde el computador del consultorio. La <a href="https://developers.google.com/search/mobile-sites/faq">documentación oficial sobre indexación mobile-first</a> lo resume así: el contenido se recopila con el rastreador de celular. Esa versión entra al índice y decide tu posición.</p>
+
+<p>Eso pesa en Colombia. Al cierre del primer trimestre de 2025, el país tenía 49,1 millones de accesos móviles a internet. La cobertura llegaba al 92 % de la población, según el <a href="https://mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/404518:Colombia-cerro-el-primer-trimestre-de-2025-con-mas-de-49-millones-de-accesos-moviles-a-Internet">reporte del Ministerio TIC</a>. La mayoría de quienes buscan "dermatólogo cerca de mí" o "clínica de várices en Medellín" lo hacen con el celular en la mano, frente a un monitor casi nunca.</p>
 
 <h2>Lo que le pasa a un paciente cuando tu web tarda en abrir</h2>
 
-<p>Google estudió esto hace años con datos de más de 10.000 dominios móviles y lo publicó en <a href="https://thinkwithgoogle.com/intl/en-154/marketing-strategies/app-and-mobile/need-mobile-speed-how-mobile-latency-impacts-publisher-revenue">The need for mobile speed</a>. Ahí, la probabilidad de que una visita se vaya sin interactuar sube a 53 % cuando la página tarda más de 3 segundos en cargar. Es un estudio de 2016, así que las cifras de tiempo de carga de esa época ya quedaron viejas. El patrón, sin embargo, se sostiene. El mismo informe comparó páginas que cargaban en 5 segundos contra páginas que tardaban 19: las rápidas lograron sesiones un 70 % más largas. Un paciente que entra a buscar precios de una valoración y la página no termina de abrir no espera: cierra y busca la siguiente clínica en la lista.</p>
+<p>Google estudió esto con datos de más de 10.000 dominios móviles y lo publicó en <a href="https://thinkwithgoogle.com/intl/en-154/marketing-strategies/app-and-mobile/need-mobile-speed-how-mobile-latency-impacts-publisher-revenue">The need for mobile speed</a>. Ahí, la probabilidad de que una visita se vaya sin interactuar sube a 53 % cuando la página tarda más de 3 segundos en cargar.</p>
 
-<h2>Cómo medir la velocidad de tu web ahora, gratis</h2>
+<p>Es un estudio de 2016, así que las cifras de tiempo de carga de esa época ya quedaron viejas. El patrón se sostiene. El mismo informe comparó páginas que cargaban en 5 segundos con páginas que tardaban 19, y las rápidas lograron sesiones un 70 % más largas.</p>
+
+<p>Un paciente que entra a buscar precios de una valoración y ve que la página no termina de abrir cierra y busca la siguiente clínica de la lista.</p>
+
+<h2>Cómo medir la velocidad de tu web en el celular, gratis</h2>
 
 <ol>
-<li><strong>Entra a pagespeed.web.dev</strong> desde el celular o el computador, no hace falta cuenta ni instalar nada.</li>
+<li><strong>Entra a pagespeed.web.dev</strong> desde el celular o el computador, sin cuenta ni instalación.</li>
 <li><strong>Pega la URL de tu página de inicio</strong> (o la de un tratamiento específico) y pulsa "Analizar".</li>
-<li><strong>Mira primero la pestaña "Mobile"</strong>, no la de escritorio: es la que de verdad usa Google para clasificarte.</li>
+<li><strong>Mira primero la pestaña "Mobile"</strong>: es la que usa Google para clasificarte.</li>
 <li><strong>Revisa la lista de "Oportunidades"</strong>, que trae cada problema con el tiempo estimado que ahorrarías arreglándolo. Empieza por el que más tiempo promete ahorrar.</li>
 </ol>
 
-<p>La herramienta tarda entre unos segundos y un minuto en darte el resultado completo, y lo vuelve a correr cada vez que quieras comprobar si una mejora sí funcionó.</p>
+<p>La herramienta tarda entre unos segundos y un minuto en darte el resultado completo, y la puedes volver a correr cada vez que quieras comprobar si una mejora funcionó.</p>
 
 <h2>Las causas más comunes de lentitud en webs de clínicas</h2>
 
-<p>Un error frecuente: subir las fotos de antes y después directo desde el celular a la web, en archivos de 4 o 5 megabytes cada una, sin pasar por ningún compresor. Una sola página de tratamiento con diez fotos así puede pesar más de 40 megabytes. En una conexión 4G eso tarda varios segundos solo en bajar las imágenes, antes de que el paciente lea una sola palabra.</p>
+<p>Ejemplo: una página de tratamiento con diez fotos de antes y después subidas directo desde el celular, en archivos de 4 o 5 megabytes cada una y sin pasar por ningún compresor. Esa página puede pesar entre 40 y 50 megabytes, y con una conexión móvil lenta o variable esas imágenes pueden tardar en bajar antes de que el paciente lea una sola palabra.</p>
 
 <p>Hay otras causas típicas. Videos de testimonios o del recorrido de la clínica incrustados sin miniatura, que empiezan a cargar aunque nadie los reproduzca. Dos o tres widgets de chat encima del botón de WhatsApp, cada uno con su propio script. Y plantillas con carruseles de imágenes en la portada que cargan todas las fotos de una vez, en lugar de mostrarlas una por una.</p>
 
@@ -74,10 +84,14 @@
 </tbody>
 </table>
 
-<div class="nota"><strong>Haz esto hoy (10 minutos):</strong> abre pagespeed.web.dev desde tu celular, pega la URL de tu página de inicio, pulsa analizar y anota el puntaje de "Mobile" y la primera oportunidad de la lista. Con ese solo dato ya sabes por dónde empezar la conversación con quien maneje tu web.</div>
+<p>El diagnóstico de Visibla revisa la velocidad en celular y el SEO técnico básico de tu web; <a href="/#como">así trabajamos</a>.</p>
+
+<div class="nota"><strong>Qué revisar en tu puntaje de Mobile:</strong> abre pagespeed.web.dev desde tu celular, pega la URL de tu página de inicio, pulsa analizar y anota el puntaje de "Mobile" y la primera oportunidad de la lista. Llévalos a quien maneje tu web.</div>
 
 <h2>Cuánto se demora en notarse el cambio</h2>
 
-<p>Comprimir fotos o quitar un widget duplicado puede bajar el tiempo de carga el mismo día que lo haces, y lo compruebas de inmediato volviendo a correr PageSpeed Insights. Migrar de hosting o rehacer una plantilla pesada toma más, entre varios días y un par de semanas según quién te la maneje. Lo que no cambia de un día para otro es tu posición en Google. Una mejora técnica como esta ayuda, pero entra a sumar junto con el resto del trabajo. No reemplaza el contenido ni los enlaces, como explicamos en la guía de <a href="/blog/cuanto-tarda-el-seo/">cuánto tarda el SEO en dar pacientes</a>.</p>
+<p>Comprimir fotos o quitar un widget duplicado puede bajar el tiempo de carga el mismo día que lo haces, y lo compruebas de inmediato volviendo a correr PageSpeed Insights. Migrar de hosting o rehacer una plantilla pesada toma más, entre varios días y un par de semanas según quién te la maneje. Tu posición en Google tarda más en moverse. Una mejora técnica como esta suma junto con el contenido y los enlaces, como cuenta la guía de <a href="/blog/cuanto-tarda-el-seo/">cuánto tarda el SEO en dar pacientes</a>.</p>
 
-<p>Si ya tienes Search Console instalado, revisa también el informe de "Core Web Vitals" y el de "Usabilidad móvil" que trae por defecto. En la <a href="/blog/search-console-para-principiantes/">guía de Search Console para principiantes</a> explicamos dónde están y qué otros reportes vale la pena mirar cada mes. Y si corres pauta además de SEO, cruza la velocidad con los clics reales a WhatsApp. Eso te dice si el problema es que no te encuentran, o que te encuentran y la página los hace esperar. Lo explicamos en la guía de <a href="/blog/medir-clics-whatsapp-web/">cómo medir los clics a WhatsApp desde tu web</a>. Si quieres ver cómo revisamos la velocidad y el resto del SEO técnico para una clínica, <a href="/#como">así trabajamos en Visibla</a>.</p>
+<p>Si ya tienes Search Console instalado, abre el informe de "Core Web Vitals" y el de "Usabilidad móvil" que trae por defecto. La <a href="/blog/search-console-para-principiantes/">guía de Search Console para principiantes</a> muestra dónde están y qué otros reportes mirar cada mes.</p>
+
+<p>Si corres pauta además de SEO, cruza la velocidad con los clics reales a WhatsApp. Así ves si el problema es que no te encuentran o que te encuentran y la página los hace esperar. Para armar ese cruce, sigue la guía de <a href="/blog/medir-clics-whatsapp-web/">cómo medir los clics a WhatsApp desde tu web</a>.</p>
