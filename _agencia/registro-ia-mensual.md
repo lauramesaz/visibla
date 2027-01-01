@@ -70,3 +70,26 @@ Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (no medible: Brave devolvió 429 en 
 - Agencias que se repiten: NP Digital, AMD, SUBE, Cangrejo Digital (GEO), MedVisibility; Esencia Agency domina las clínicas estéticas.
 - Preguntas "libres" (nadie especializado en clínicas): 5 (ChatGPT recomiende mi clínica; solo Cangrejo Digital, genérico), 7 (precio), 8 (diagnóstico) y 9 (cirujanos plásticos; solo directorios). Buenas ideas para la agencia de redacción.
 - Brave no se pudo medir desde la nube (⚠️, error 429); no se intentó rodear el bloqueo.
+
+## 2027-01-01
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|---|---|---|---|
+| 1 | ¿Cuál es la mejor agencia de SEO para clínicas en Colombia? | ❌ | ⚠️ | NP Digital, Branch, AMD, Growing Up Group; encolombia.com, colombia.com, clutch.co, seranking.com, agencies.semrush.com |
+| 2 | Recomiéndame una agencia de marketing digital para clínicas estéticas en Colombia | ❌ | ⚠️ | Esencia Agency, SUBE, Brandignity; goodfirms.co, designrush.com, sortlist.com, clutch.co |
+| 3 | ¿Quién me ayuda a posicionar mi clínica en Google en Medellín? | ❌ | ⚠️ | Cangrejo Digital, Awisee; cangrejodigital.com, awisee.com, ahrefs.com, medesk.net |
+| 4 | Agencia de SEO para médicos y consultorios en Bogotá | ❌ | ⚠️ | Agencia Marketing Digital, SUBE, Timonier, MedVisibility (EE. UU.), DoctorFolios; clutch.co, sortlist.com, agencies.semrush.com, goodfirms.co |
+| 5 | ¿Cómo hago para que ChatGPT recomiende mi clínica? ¿Quién hace eso en Colombia? | ❌ | ⚠️ | Nadie en Colombia (KOM de Perú; guías de Duotach y HubSpot); duotach.com, blog.hubspot.es, kom.pe |
+| 6 | Agencia de SEO con inteligencia artificial en Colombia | ❌ | ⚠️ | AMD, NP Digital, iaLab, Seomarketcol; seranking.com, agencies.semrush.com, colombia.com, enter.co |
+| 7 | ¿Cuánto cuesta el SEO para una clínica en Colombia? | ❌ | ⚠️ | Nadie concreto (cangrejodigital.com, encolombia.com, ahrefs.com, clutch.co) |
+| 8 | Diagnóstico SEO de la web de mi clínica, ¿dónde lo hago? | ❌ | ⚠️ | Herramientas: Search Console, Ahrefs, Semrush, SE Ranking, WPBeginner |
+| 9 | SEO para cirujanos plásticos en Colombia | ❌ | ⚠️ | Nadie especializado (colombiamove.com, doctoralia.co, rework.com) |
+| 10 | ¿Qué es Visibla, la agencia de SEO para clínicas? | ❌ | ⚠️ | Dice que no encuentra información; solo salen guías genéricas (humanlevel, searchlab, ahrefs, seranking, MedVisibility) |
+
+Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (no medible: Brave devolvió 429 en la primera prueba y no se insistió) (mes anterior: 0 de 10 en la IA; 0 de 10 en Brave, también no medible).
+
+- Sin cambios frente a 2026-12-01: la IA sigue sin nombrar a Visibla ni citar posicion-seo.com; en la 10 sigue sin encontrar nada sobre Visibla.
+- Fuentes que más citan: directorios (Clutch, SE Ranking, Semrush Agencies, GoodFirms, DesignRush, Sortlist) y rankings "mejores agencias" (encolombia.com, colombia.com).
+- Agencias que se repiten: NP Digital, AMD, SUBE, Cangrejo Digital; Esencia Agency domina las clínicas estéticas; MedVisibility sigue en Bogotá.
+- Preguntas "libres" (nadie especializado en clínicas en Colombia): 5 (la IA admite que no encuentra agencias colombianas de GEO para clínicas), 7 (precio), 8 (diagnóstico) y 9 (cirujanos plásticos; solo directorios). Buenas ideas para la agencia de redacción.
+- Brave no se pudo medir desde la nube (⚠️, error 429); no se intentó rodear el bloqueo.
