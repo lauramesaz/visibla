@@ -457,7 +457,7 @@ nav .btn::after,.tab::after{content:"";position:absolute;left:0;right:0;top:50%;
             <li class="typing"><b id="typed" style="font-weight:400"></b><i class="caret"></i><span>escribiendo…</span></li>
             <li>¿Cuánto dura la recuperación de una lipo? <span>hoy</span></li>
             <li>Várices en el embarazo: qué hacer <span>ayer</span></li>
-            <li>Botox vs. ácido hialurónico <span>hace 2 días</span></li>
+            <li>Dermapen vs. peeling para cicatrices <span>hace 2 días</span></li>
             <li>Lipedema: señales para no ignorar <span>hace 3 días</span></li>
           </ul>
         </div>
@@ -620,7 +620,7 @@ splitWords(document.getElementById('h1'),.35,.09);
 splitWords(document.getElementById('ctah'),0,.08);
 
 // cinta de búsquedas reales de pacientes
-const qs=['lipo en medellín precio','botox cerca de mí','tratamiento de várices','mejor clínica estética','ácido hialurónico labios','qué es el lipedema','depilación láser bogotá','cirujano plástico recomendado','manchas en la cara tratamiento','clínica de venas'];
+const qs=['lipo en medellín precio','dermapen cerca de mí','tratamiento de várices','mejor clínica estética','ácido hialurónico labios','qué es el lipedema','depilación láser bogotá','cirujano plástico recomendado','manchas en la cara tratamiento','clínica de venas'];
 document.getElementById('track').innerHTML=[...qs,...qs].map(q=>`<span class="q">${q}</span>`).join('');
 
 // barra de progreso + menú que se esconde al bajar
@@ -657,7 +657,7 @@ watchNums();
 new MutationObserver(watchNums).observe(cards,{childList:true});
 
 // el agente "escribiendo" en el panel
-const titles=['¿El botox duele? Lo que nadie te cuenta','Lipo vs. lipotransferencia: diferencias','5 señales de que tienes várices'];
+const titles=['¿La depilación láser duele? Lo que nadie te cuenta','Lipo vs. lipotransferencia: diferencias','5 señales de que tienes várices'];
 const typed=document.getElementById('typed');let ti=0;
 function typeNext(){const t=titles[ti++%titles.length];let i=0;
   (function step(){typed.textContent=t.slice(0,++i);if(i<t.length)setTimeout(step,45+Math.random()*50);else setTimeout(()=>{(function del(){typed.textContent=typed.textContent.slice(0,-1);if(typed.textContent)setTimeout(del,18);else setTimeout(typeNext,400)})()},2200)})();}

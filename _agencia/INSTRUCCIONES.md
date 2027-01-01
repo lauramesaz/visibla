@@ -24,7 +24,7 @@ El propio blog es la prueba del producto: si Visibla posiciona su blog, demuestr
 ## 2. Voz
 
 - Español de Colombia, tuteo, frases cortas. Cálido pero directo, como un colega que sabe del tema.
-- Explica con ejemplos de clínicas ("si alguien en Laureles busca 'botox cerca de mí'…").
+- Explica con ejemplos de clínicas ("si alguien en Laureles busca 'depilación láser cerca de mí'…").
 - Cero jerga sin traducir. Si usas un término (SERP, backlink, E-E-A-T), explícalo en la misma frase o no lo uses.
 - Honesto: el SEO tarda meses, no hay garantías de posición, y lo decimos.
 - Nada de promesas tipo "primer lugar en 30 días", "garantizado", "100 % seguro".
